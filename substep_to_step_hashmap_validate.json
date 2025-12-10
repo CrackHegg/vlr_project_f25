@@ -1,0 +1,1152 @@
+{
+  "stir_fry scallops": [
+    "stir_fry scallops",
+    "regulate heat"
+  ],
+  "check pasta": [
+    "stir pasta",
+    "taste pasta"
+  ],
+  "add vegetable": [
+    "stir_fry scallops",
+    "add spinach"
+  ],
+  "add salt": [
+    "add salt",
+    "stir spinach"
+  ],
+  "add pasta": [
+    "regulate heat",
+    "add pasta",
+    "stir pasta"
+  ],
+  "add chili_flakes": [
+    "add chili_flakes",
+    "stir pasta"
+  ],
+  "serve pasta": [
+    "turn_off cooker",
+    "serve pasta"
+  ],
+  "arrange items": [
+    "arrange ingredients",
+    "collect spice_paste"
+  ],
+  "reduce onions": [
+    "remove parts",
+    "reduce onions"
+  ],
+  "add onions": [
+    "slice onions",
+    "add onions",
+    "remove peels",
+    "dice onions"
+  ],
+  "stir_fry onion": [
+    "regulate heat",
+    "stir onion"
+  ],
+  "wash pot_lid": [
+    "wash lid",
+    "dry hands"
+  ],
+  "reduce mushrooms": [
+    "remove stem",
+    "reduce mushrooms",
+    "slice mushrooms"
+  ],
+  "reduce bell_pepper": [
+    "remove seeds",
+    "cut bell_pepper"
+  ],
+  "clean countertop": [
+    "wipe countertop",
+    "dispose wipe",
+    "return spoon",
+    "arrange countertop"
+  ],
+  "add seasonings": [
+    "mix pepper",
+    "mix salt",
+    "add pepper",
+    "add salt"
+  ],
+  "simmer mushrooms": [
+    "stir onion",
+    "add mushrooms"
+  ],
+  "prepare tea": [
+    "add water",
+    "add tea_bag"
+  ],
+  "boil rice": [
+    "add water",
+    "set temperature",
+    "add salt"
+  ],
+  "add ingredient": [
+    "stir sauce",
+    "mix salt",
+    "mix lime_juice",
+    "mix okra",
+    "add pepper",
+    "add tomato_sauce"
+  ],
+  "add bell_pepper": [
+    "regulate temperature",
+    "add bell_pepper",
+    "clean bell_pepper",
+    "dice bell_pepper",
+    "trash stalk",
+    "add pepper"
+  ],
+  "add paste": [
+    "add spice_paste",
+    "stir paste"
+  ],
+  "wash jar": [
+    "rinse jar",
+    "rinse lid"
+  ],
+  "check rice": [
+    "stir rice",
+    "taste rice",
+    "regulate heat",
+    "cover rice"
+  ],
+  "wash spoon": [
+    "wash spoon",
+    "dry hands"
+  ],
+  "arrange item": [
+    "declutter countertop",
+    "wipe countertop"
+  ],
+  "wash chopping_board": [
+    "wash chopping_board",
+    "dry hands"
+  ],
+  "serve food": [
+    "clean bowl",
+    "serve rice",
+    "serve sauce"
+  ],
+  "remove pancake": [
+    "turn_over pancake",
+    "take_out pancake",
+    "strain pancake",
+    "turn pancakes",
+    "check pancake",
+    "remove pancake",
+    "turn pancake",
+    "drain pancake",
+    "remove oil",
+    "strain oil"
+  ],
+  "flip pancake": [
+    "adjust heat",
+    "turn pancakes",
+    "turn pancake",
+    "turn_over pancake",
+    "put_off stove"
+  ],
+  "add pancake": [
+    "add pancake",
+    "soak pancake",
+    "check pancake",
+    "put pancake",
+    "immerse pancake",
+    "check oil"
+  ],
+  "serve pancake": [
+    "dish pancake",
+    "crack nuts",
+    "add nuts",
+    "deliver food",
+    "place container",
+    "wipe container",
+    "dish pancakes",
+    "put pancake",
+    "transfer pancake",
+    "transfer syrup",
+    "turn_over pancake",
+    "mash nuts",
+    "add syrup"
+  ],
+  "pound nut": [
+    "put nuts",
+    "mash nuts"
+  ],
+  "garnish pancake": [
+    "pound nuts",
+    "add nuts"
+  ],
+  "make recipe": [
+    "get container",
+    "pour tomatoes",
+    "dispose item",
+    "pour oil",
+    "add salt",
+    "add syrup",
+    "mix ingredients",
+    "dispose peel",
+    "add garlic",
+    "add herbs",
+    "return ingredients",
+    "bake recipe"
+  ],
+  "wrap fishes": [
+    "unseal wrap",
+    "clean hands",
+    "wrap fish",
+    "dispose item",
+    "clean container"
+  ],
+  "fry vegetables": [
+    "add mushroom",
+    "stir_fry mushroom",
+    "add carrot",
+    "stir_fry vegetables",
+    "add cucumber",
+    "add baby_corn",
+    "add onion_sauce"
+  ],
+  "fry rice": [
+    "add rice",
+    "adjust heat",
+    "stir rice"
+  ],
+  "add juice": [
+    "turn juice",
+    "stir juice"
+  ],
+  "season rice": [
+    "stir_fry ingredients",
+    "adjust heat",
+    "add soy_sauce",
+    "add celery",
+    "add pepper_spice",
+    "stir ingredients"
+  ],
+  "fry egg": [
+    "flip egg",
+    "place egg",
+    "get butter",
+    "add butter",
+    "get eggs",
+    "crack eggs"
+  ],
+  "prepare fish": [
+    "unpack fish",
+    "transfer fish"
+  ],
+  "prepare broccoli": [
+    "add broccoli",
+    "slice broccoli",
+    "wash broccoli",
+    "place strainer",
+    "turn_on heat",
+    "add water"
+  ],
+  "measure rice": [
+    "remove rice",
+    "place scale",
+    "place pan",
+    "set timer",
+    "adjust timer",
+    "add rice"
+  ],
+  "cook rice": [
+    "turn_on heat",
+    "wash rice",
+    "place pan",
+    "add water",
+    "add rice",
+    "put pot",
+    "turn_on cooker",
+    "put pan",
+    "add salt",
+    "cut onions",
+    "pour onions",
+    "slice onions",
+    "check oil",
+    "adjust heat",
+    "add ingredients",
+    "stir ingredients"
+  ],
+  "set_up utensils": [
+    "dry utensils",
+    "fetch water",
+    "dry chopping_board"
+  ],
+  "chop potatoes": [
+    "clean potato",
+    "cut potato",
+    "slice potato",
+    "regulate heat"
+  ],
+  "clean kitchen": [
+    "clean chopping_board",
+    "clean countertop",
+    "declutter tissue_paper",
+    "wipe cooker_top",
+    "wipe countertop",
+    "wipe floor",
+    "dispose tissue"
+  ],
+  "saute potatoes": [
+    "operate range_hood",
+    "saute potato"
+  ],
+  "mix flour": [
+    "mix flour",
+    "add salt"
+  ],
+  "saute squid_rings": [
+    "add oil",
+    "regulate heat",
+    "fry squid_rings",
+    "adjust range_hood"
+  ],
+  "peel carrots": [
+    "gather carrot",
+    "scrape skin",
+    "clean carrot"
+  ],
+  "season chips": [
+    "add salt",
+    "add curry_powder",
+    "prepare chips"
+  ],
+  "flatten dough": [
+    "roll_out dough",
+    "wrap dough",
+    "flip dough",
+    "add flour",
+    "rub flour"
+  ],
+  "cut dough": [
+    "add flour",
+    "roll_out dough",
+    "flip dough",
+    "stretch dough",
+    "cut dough",
+    "knead dough"
+  ],
+  "add fillings": [
+    "add fillings",
+    "knead dough"
+  ],
+  "fold dumplings": [
+    "knead dough",
+    "add flour",
+    "add fillings"
+  ],
+  "boil water": [
+    "add water",
+    "fill kettle",
+    "heat water",
+    "put water",
+    "place kettle"
+  ],
+  "prepare dough": [
+    "use phone",
+    "pour flour",
+    "rub flour",
+    "roll_out dough",
+    "add flour",
+    "flip dough",
+    "cut dough"
+  ],
+  "cook sausages": [
+    "heat butter",
+    "add sausages"
+  ],
+  "bake hashbrowns": [
+    "discard pack",
+    "set hash_browns"
+  ],
+  "wash pan": [
+    "scrub pan",
+    "dry pan",
+    "store pan"
+  ],
+  "put coffee": [
+    "discard coffee",
+    "add coffee"
+  ],
+  "cook beans": [
+    "heat saucepan",
+    "add baked_beans"
+  ],
+  "dispose can": [
+    "rinse can",
+    "store can"
+  ],
+  "fry meat": [
+    "spread oil",
+    "add meat"
+  ],
+  "prepare sausage": [
+    "peel skin",
+    "slice sausage"
+  ],
+  "prepare soup": [
+    "unwrap cheese",
+    "grate cheese",
+    "add cheese",
+    "stir soup",
+    "taste soup",
+    "return cheese",
+    "add oat_milk",
+    "add sauce",
+    "use phone",
+    "return spoon",
+    "return sauce",
+    "adjust heat",
+    "add black_pepper",
+    "add salt",
+    "turn_off hot_plate",
+    "remove pot"
+  ],
+  "prepare goat_cheese": [
+    "unwrap cheese",
+    "cut cheese",
+    "add cheese"
+  ],
+  "declutter countertop": [
+    "put measuring_cup",
+    "put utensils",
+    "remove knife_case",
+    "clear surface"
+  ],
+  "slice leek": [
+    "gather ingredients",
+    "remove root",
+    "cut leek",
+    "dice leek"
+  ],
+  "heat skillet": [
+    "remove pan",
+    "place pan",
+    "turn_on heat",
+    "add oil",
+    "swirl oil"
+  ],
+  "prepare mixture": [
+    "empty bowl",
+    "rinse bowl",
+    "add soap",
+    "add water",
+    "clean hands",
+    "wash avocados",
+    "slice avocado",
+    "wash lime",
+    "roll lime",
+    "add lime",
+    "slice onion",
+    "add onions",
+    "wash tomatoes",
+    "slice tomatoes",
+    "add tomatoes",
+    "stir mixture",
+    "wash pepper",
+    "slice pepper",
+    "pour pepper",
+    "wash coriander",
+    "slice coriander",
+    "pour coriander",
+    "whisk egg",
+    "add sugar",
+    "adjust table_cloth"
+  ],
+  "peel garlic": [
+    "check recipe",
+    "remove garlic"
+  ],
+  "dice garlic": [
+    "peel skin",
+    "dice garlic"
+  ],
+  "prepare stock": [
+    "add water",
+    "add stock_powder",
+    "whisk mixture"
+  ],
+  "wash utensils": [
+    "wash utensil",
+    "remove dirt",
+    "clean hands",
+    "organize utensils",
+    "wash chopping_board",
+    "clean utensils",
+    "clean countertop"
+  ],
+  "prepare lentils": [
+    "add lentils",
+    "read instruction",
+    "stir food",
+    "serve food",
+    "remove food",
+    "add food",
+    "blend food",
+    "adjust blender",
+    "turn_on blender",
+    "turn_off blender",
+    "open lid",
+    "stir ingredient",
+    "close lid",
+    "open blender",
+    "adjust stove",
+    "adjust pan",
+    "adjust heat",
+    "add ingredient",
+    "add sauce",
+    "wash spoon",
+    "add butter",
+    "scrape food"
+  ],
+  "prepare pasta": [
+    "pour hot",
+    "turn_on stove",
+    "put pot",
+    "stir ingredient",
+    "add water",
+    "wash plate",
+    "adjust pan",
+    "add seasalt",
+    "read instruction",
+    "stir food",
+    "use phone"
+  ],
+  "heat milk": [
+    "add milk",
+    "heat milk"
+  ],
+  "prepare eggs": [
+    "break egg"
+  ],
+  "heat butter": [
+    "heat cheese"
+  ],
+  "serve sauce": [
+    "taste sauce",
+    "stir sauce",
+    "adjust heat",
+    "add sauce"
+  ],
+  "heat tortillas": [
+    "preheat oven",
+    "arrange tortillas"
+  ],
+  "prepare burrito": [
+    "turn_off oven",
+    "remove tortillas",
+    "lay_out tortilla",
+    "spread sauce"
+  ],
+  "cook celery": [
+    "dice celery",
+    "rinse celery",
+    "add celery"
+  ],
+  "cook red_bell_pepper": [
+    "dice bell_pepper",
+    "add bell_pepper"
+  ],
+  "cook green_bell_pepper": [
+    "dice bell_pepper",
+    "add bell_pepper"
+  ],
+  "add garlic": [
+    "peel skin",
+    "trash remnants",
+    "mash garlic",
+    "peel garlic",
+    "add garlic"
+  ],
+  "add spices": [
+    "arrange ingredients",
+    "add spice",
+    "stir ingredient",
+    "pour pepper_spice",
+    "pour ginger_spice",
+    "pour garlic_spice",
+    "pour cumin_spice",
+    "pour salt"
+  ],
+  "cook potatoes": [
+    "peel potato",
+    "trash remnants",
+    "peel potatoes",
+    "slice potatoes",
+    "arrange potatoes",
+    "rinse potatoes",
+    "add potatoes"
+  ],
+  "prepare vegetables": [
+    "remove skin",
+    "slice onion",
+    "pour onions",
+    "wash pepper",
+    "remove stalk",
+    "slice pepper",
+    "pour pepper",
+    "dice cabbage",
+    "add cabbage",
+    "wash sprouts",
+    "add sprout",
+    "dice bell_pepper"
+  ],
+  "prepare chicken": [
+    "slice chicken",
+    "wash pack",
+    "dispose pack"
+  ],
+  "cook zucchini": [
+    "wash zucchini",
+    "slice zucchini",
+    "pour zucchini"
+  ],
+  "cook mixture": [
+    "stir mixture",
+    "slice garlic",
+    "dispose peel",
+    "pour garlic"
+  ],
+  "prepare beans": [
+    "wash beans",
+    "pour beans",
+    "trash can"
+  ],
+  "prepare cheese": [
+    "slice cheese",
+    "trash pack"
+  ],
+  "prepare tortilla": [
+    "organise tortilla",
+    "place tortilla"
+  ],
+  "serve mixture": [
+    "serve mixture"
+  ],
+  "serve burrito": [
+    "spread mixture",
+    "stir mixture",
+    "spread cheese"
+  ],
+  "cook cheese": [
+    "stir cheese"
+  ],
+  "heat water": [
+    "fill kettle",
+    "boil water"
+  ],
+  "peel pawpaw": [
+    "peel pawpaw",
+    "scoop_out seed",
+    "dispose peel",
+    "wash pawpaw"
+  ],
+  "clean chopping_board": [
+    "wash chopping_board",
+    "dry chopping_board"
+  ],
+  "dice pawpaw": [
+    "cut pawpaw",
+    "wash pawpaw"
+  ],
+  "add cabbage": [
+    "cut leaves",
+    "wash cabbage",
+    "peel cabbage",
+    "cut cabbage"
+  ],
+  "add potato": [
+    "cut stalk",
+    "peel skin",
+    "clean potatoes",
+    "cut potatoes"
+  ],
+  "prepare milk": [
+    "add water",
+    "cool water",
+    "check temperature",
+    "add milk",
+    "return milk",
+    "shake milk",
+    "clean sink",
+    "dispose trash",
+    "mix milk",
+    "mince cocoa",
+    "gather bowl",
+    "serve milk",
+    "add cocoa",
+    "mix cocoa",
+    "put mixture",
+    "remove milk",
+    "mince chocolate_bar",
+    "pour chocolate"
+  ],
+  "add red_ball_pepper": [
+    "wash bell_pepper",
+    "cut bell_pepper"
+  ],
+  "add root_vegetables": [
+    "cut stalk",
+    "dispose vegetables",
+    "wash vegetables",
+    "cut vegetables",
+    "add vegetable"
+  ],
+  "add spice": [
+    "add oil",
+    "wipe hands",
+    "add spices"
+  ],
+  "cut celery": [
+    "cut celery",
+    "keep celery"
+  ],
+  "make salad_dressing": [
+    "add wasabi",
+    "add salad_cream",
+    "add wine_vinegar",
+    "stir ingredients"
+  ],
+  "arrange countertop": [
+    "store ingredients",
+    "wipe counter_top",
+    "dispose dirt"
+  ],
+  "setup oven": [
+    "turn_on heat",
+    "change rack",
+    "tidy spit"
+  ],
+  "stir chicken": [
+    "check softness",
+    "stir ingredients"
+  ],
+  "roast chicken": [
+    "change grill",
+    "offer chicken",
+    "drizzle liquid",
+    "manage heat",
+    "set_up equipment",
+    "check chicken",
+    "maintain heat",
+    "move rack",
+    "flip_over chicken"
+  ],
+  "serve rice": [
+    "clean plate",
+    "serve rice",
+    "chill rice"
+  ],
+  "season vegetable": [
+    "pour lime_juice",
+    "add seasoning",
+    "mix seasoning"
+  ],
+  "heat rice": [
+    "check rice",
+    "maintain heat",
+    "remove rice",
+    "place rice",
+    "serve food",
+    "heat rice"
+  ],
+  "fry potatoes": [
+    "spread oil",
+    "put potatoes"
+  ],
+  "clean plate": [
+    "dispose peel",
+    "wash plate"
+  ],
+  "slice onion": [
+    "peel onion",
+    "slice onion"
+  ],
+  "prepare ingredient": [
+    "blend cocoa",
+    "add butter",
+    "blend cocoa_beans"
+  ],
+  "put dough": [
+    "put cookie"
+  ],
+  "add tomato_sauce": [
+    "open sauce",
+    "spread sauce",
+    "add pepper_mixture",
+    "stir_fry sauce"
+  ],
+  "blend veggies": [
+    "add onions",
+    "peel skin",
+    "add tomato",
+    "blend ingredients",
+    "regulate heat",
+    "add water"
+  ],
+  "heat pan": [
+    "add oil",
+    "regulate heat"
+  ],
+  "heat oil": [
+    "add oil",
+    "heat oil"
+  ],
+  "prepare leek": [
+    "prepare leek",
+    "regulate temperature",
+    "add salt",
+    "stir leek",
+    "turn_off cooker",
+    "add pepper",
+    "stir ingredient"
+  ],
+  "roll dough": [
+    "knead dough",
+    "coat dough",
+    "roll_out dough"
+  ],
+  "shape dough": [
+    "knead dough",
+    "coat dough",
+    "mold dough",
+    "transfer dough"
+  ],
+  "divide dough": [
+    "knead dough",
+    "coat dough",
+    "cut dough"
+  ],
+  "cook chicken": [
+    "look into recipe",
+    "pour water",
+    "cook chicken",
+    "cover pan",
+    "regulate chicken",
+    "regulate heat"
+  ],
+  "cook mushroom": [
+    "pour oregano",
+    "move mushroom",
+    "regulate heat",
+    "pour paprika_spice",
+    "pour chili_flakes",
+    "look into recipe"
+  ],
+  "scoop rice": [
+    "get plate",
+    "serve food"
+  ],
+  "flip chicken": [
+    "turn chicken",
+    "regulate heat"
+  ],
+  "arrange utensils": [
+    "look into recipe",
+    "organize utensils"
+  ],
+  "clean utensils": [
+    "wash utensils",
+    "clean hands"
+  ],
+  "prepare steak": [
+    "drain water",
+    "add steak",
+    "trash items",
+    "place meat",
+    "add meat",
+    "trash item"
+  ],
+  "add milk": [
+    "uncover pan",
+    "turn_on stove",
+    "adjust pan",
+    "open milk",
+    "inspect temperature",
+    "turn_on light",
+    "turn_off light",
+    "simmer milk",
+    "mix milk",
+    "add milk"
+  ],
+  "add ingredients": [
+    "sauce meat",
+    "adjust heat",
+    "spice soup",
+    "mix soup",
+    "add deli_slices",
+    "spread mayonnaise",
+    "spread butter",
+    "add vegetable_mix",
+    "add peas",
+    "flip egg",
+    "regulate heat",
+    "add ham",
+    "add cheese"
+  ],
+  "prepare lasagna_noodles": [
+    "adjust heat",
+    "blanch noodles",
+    "withdraw noodle"
+  ],
+  "add meat_sauce": [
+    "mix meat_sauce",
+    "add milk",
+    "spice mixture"
+  ],
+  "lay lasagna_noodles": [
+    "soak noodles",
+    "arrange noodles"
+  ],
+  "bake lasagna": [
+    "adjust temperature",
+    "roast mixture"
+  ],
+  "prepare sandwich_bread": [
+    "slice bread",
+    "add cheese"
+  ],
+  "prepare ingredients": [
+    "chop peas",
+    "assemble tools",
+    "unwrap pack",
+    "dispose remnants",
+    "measure sugar",
+    "return tools",
+    "measure flour",
+    "arrange ingredients"
+  ],
+  "toast bread": [
+    "break bread",
+    "place bread"
+  ],
+  "sort ingredients": [
+    "close case",
+    "put eggs",
+    "get cucumber",
+    "get ham"
+  ],
+  "make sandwich": [
+    "put bread",
+    "regulate temperature",
+    "add egg"
+  ],
+  "prepare meatball": [
+    "grease pan",
+    "unpack meatball",
+    "grease meatball",
+    "arrange meatball"
+  ],
+  "declutter pack": [
+    "remove seal",
+    "rinse pack",
+    "dispose seal"
+  ],
+  "prepare onion": [
+    "remove ends",
+    "chop onion",
+    "dispose ends",
+    "remove waste"
+  ],
+  "prepare red_bell_pepper": [
+    "remove core",
+    "dice bell_pepper"
+  ],
+  "declutter items": [
+    "dispose waste",
+    "declutter oven_mitt",
+    "declutter ginger_spice"
+  ],
+  "saute vegetables": [
+    "put bell_pepper",
+    "stir vegetables",
+    "add ginger_spice",
+    "add pepper_spice"
+  ],
+  "prepare vegetable_sauce": [
+    "stir vegetables",
+    "add sauce",
+    "stir sauce"
+  ],
+  "clean equipments": [
+    "clean sink",
+    "wash knife",
+    "wash scissors",
+    "wash chopping_board",
+    "clean hands"
+  ],
+  "saute vegetable_sauce": [
+    "stir sauce",
+    "taste sauce",
+    "add black_pepper",
+    "add salt"
+  ],
+  "bake meatball": [
+    "check meatballs",
+    "put meatballs",
+    "adjust heat"
+  ],
+  "stir_fry vegetable": [
+    "adjust temperature",
+    "add oil",
+    "spread oil",
+    "stir_fry vegetables",
+    "add seasonings"
+  ],
+  "prepare vegetable": [
+    "cut pack",
+    "dice sausage",
+    "add hotdog",
+    "stir vegetable",
+    "add salt",
+    "add curry",
+    "adjust temperature"
+  ],
+  "clear cabinet_area": [
+    "clean utensils",
+    "organize ingredients",
+    "put dirt"
+  ],
+  "add tikka_sauce": [
+    "add sauce",
+    "rinse sauce"
+  ],
+  "add potatoes": [
+    "add potatoes",
+    "remove skin",
+    "add potato",
+    "peel skin",
+    "peel potatoes",
+    "clean potatoes",
+    "dice potatoes",
+    "add carrots",
+    "dice carrots"
+  ],
+  "trash potato_peel": [
+    "place bin",
+    "trash peels"
+  ],
+  "boil potatoes": [
+    "clean potatoes",
+    "fetch water",
+    "add salt"
+  ],
+  "add onion": [
+    "dispose wrap",
+    "dispose peels",
+    "clean onions",
+    "trash stalk",
+    "add onions"
+  ],
+  "add carrot": [
+    "clean carrot",
+    "peel skin",
+    "dice carrot",
+    "add carrot"
+  ],
+  "cook tikka_sauce": [
+    "place sauce",
+    "add broccoli",
+    "heat sauce",
+    "add flower"
+  ],
+  "cook food": [
+    "cover sauce",
+    "adjust heat"
+  ],
+  "add cheese": [
+    "add cheese",
+    "stir_fry sauce"
+  ],
+  "sort walnut_kernels": [
+    "remove walnut",
+    "detach kernels"
+  ],
+  "cook potato": [
+    "add potato",
+    "stir potato",
+    "regulate heat"
+  ],
+  "prepare egg": [
+    "crack egg",
+    "adjust egg"
+  ],
+  "prepare batter": [
+    "stir butter",
+    "gather ingredients",
+    "add flour",
+    "add baking_powder",
+    "mix ingredients",
+    "make batter",
+    "add yoghurts",
+    "add yolk",
+    "whisk batter",
+    "cover bowl"
+  ],
+  "regulate oven": [
+    "place tray",
+    "preheat oven"
+  ],
+  "prepare sprout": [
+    "rinse sprouts",
+    "cut sprouts",
+    "add seasonings",
+    "heat pan",
+    "saute sprouts",
+    "sieve sprouts",
+    "steam sprouts"
+  ],
+  "prepare egg_white": [
+    "add vinegar",
+    "refrigerate egg_white"
+  ],
+  "add mixture": [
+    "add egg_white",
+    "whisk batter",
+    "whisk egg",
+    "add batter",
+    "mix batter"
+  ],
+  "bake cake": [
+    "pour batter",
+    "clean pan",
+    "bake batter",
+    "adjust heat"
+  ],
+  "prepare pasta_sauce": [
+    "unpack meat",
+    "cut meat",
+    "turn_on stove",
+    "add meat",
+    "turn_on range_hood",
+    "stir beef",
+    "stir sauce",
+    "adjust heat",
+    "add curry",
+    "add garlic_powder",
+    "add chili",
+    "add vegetables",
+    "stir vegetables",
+    "add tomato_paste",
+    "stir paste",
+    "stir pasta",
+    "add tomato_pasta",
+    "serve sauce"
+  ],
+  "slice vegetables": [
+    "add bell_pepper",
+    "slice bell_pepper",
+    "cut onions",
+    "dispose dirt",
+    "slice onions",
+    "add onions",
+    "stir"
+  ]
+}

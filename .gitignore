@@ -1,0 +1,63 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files - Large model/feature files
+*.pt
+*.pth
+*.tar
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# CUDA/System installers
+*.deb
+*.deb.*
+*.run
+*.sh
+Miniconda3-*.sh
+NVIDIA-*.run
+
+# Large JSON files (keep smaller configs)
+ego4d_actionformer_annotations.json
+ego4d_actionformer_annotations_reduced.json
+transformer_eval.json
+validation_evaluation_results.json
+segmented_results.json
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Model checkpoints directory
+ckpt/
+
+# Results/outputs
+ablation_results/
+pipeline_outputs/
+omnivore_features/
+
+# Logs
+*.log

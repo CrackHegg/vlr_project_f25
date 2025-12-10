@@ -1,0 +1,359 @@
+{
+  "002c3b5c-ed86-4af3-99a1-4b497b7c8a86": {
+    "0": "set_up utensils",
+    "1": "chop potatoes",
+    "2": "chop potatoes",
+    "3": "clean kitchen",
+    "4": "saute potatoes",
+    "5": "mix flour",
+    "6": "saute squid_rings",
+    "7": "peel carrots"
+  },
+  "0a01978c-e16d-4587-95f1-49efa3ab15d9": {
+    "0": "remove pancake",
+    "1": "flip pancake",
+    "2": "remove pancake",
+    "3": "add pancake",
+    "4": "flip pancake",
+    "5": "remove pancake",
+    "6": "add pancake",
+    "7": "serve pancake",
+    "8": "remove pancake",
+    "9": "add pancake",
+    "10": "serve pancake",
+    "11": "flip pancake",
+    "12": "pound nut",
+    "13": "remove pancake",
+    "14": "serve pancake",
+    "15": "flip pancake",
+    "16": "garnish pancake",
+    "17": "add pancake"
+  },
+  "106e9447-8a09-4e89-964e-61c927827a56": {
+    "0": "make recipe",
+    "1": "make recipe",
+    "2": "wrap fishes"
+  },
+  "110352df-c7a3-4fec-a707-42936d101c28": {
+    "0": "prepare steak"
+  },
+  "1558e9f2-d7f3-4a23-9627-4240f506d7df": {
+    "0": "flatten dough",
+    "1": "cut dough",
+    "2": "add fillings",
+    "3": "fold dumplings",
+    "4": "boil water",
+    "5": "prepare dough",
+    "6": "add fillings",
+    "7": "fold dumplings"
+  },
+  "174bee0b-b5d6-4e22-b81d-048005ae6ba6": {
+    "0": "prepare vegetables",
+    "1": "stir_fry vegetable",
+    "2": "prepare vegetable",
+    "3": "clear cabinet_area"
+  },
+  "1a327b0c-b78b-4ae2-add0-49334bccddcd": {
+    "0": "season chips"
+  },
+  "228eb02a-6c89-4aa0-9cd4-0cdab1550c83": {
+    "0": "arrange items",
+    "1": "reduce onions",
+    "2": "add onions",
+    "3": "stir_fry onion",
+    "4": "wash pot_lid",
+    "5": "reduce mushrooms",
+    "6": "reduce bell_pepper",
+    "7": "clean countertop",
+    "8": "add seasonings",
+    "9": "simmer mushrooms",
+    "10": "prepare tea",
+    "11": "boil rice",
+    "12": "add ingredient",
+    "13": "add bell_pepper",
+    "14": "add paste",
+    "15": "wash jar",
+    "16": "check rice",
+    "17": "wash spoon",
+    "18": "arrange item",
+    "19": "wash chopping_board",
+    "20": "serve food"
+  },
+  "26b4e1c1-54c7-419f-b2d3-63ea52fd3540": {
+    "0": "heat milk",
+    "1": "prepare eggs",
+    "2": "heat butter"
+  },
+  "26f1c77e-814e-4609-ad67-12447d1627e1": {
+    "0": "cook sausages",
+    "1": "bake hashbrowns",
+    "2": "wash pan",
+    "3": "boil water",
+    "4": "put coffee",
+    "5": "cook beans",
+    "6": "dispose can",
+    "7": "fry meat",
+    "8": "prepare sausage"
+  },
+  "28bc1ee7-b0c1-4f30-934a-0ab665779d90": {
+    "0": "heat water",
+    "1": "wash utensils",
+    "2": "peel pawpaw",
+    "3": "clean chopping_board",
+    "4": "dice pawpaw",
+    "5": "add cabbage",
+    "6": "add potato",
+    "7": "add garlic",
+    "8": "prepare milk",
+    "9": "add red_ball_pepper",
+    "10": "add root_vegetables",
+    "11": "add spice"
+  },
+  "2c0c6508-397f-4c48-aeb7-abc7a3cae8d1": {
+    "0": "prepare vegetables",
+    "1": "prepare chicken",
+    "2": "prepare mixture",
+    "3": "cook zucchini",
+    "4": "prepare mixture",
+    "5": "prepare mixture",
+    "6": "prepare mixture",
+    "7": "prepare mixture",
+    "8": "cook mixture",
+    "9": "prepare mixture",
+    "10": "add spices",
+    "11": "prepare beans",
+    "12": "prepare cheese",
+    "13": "prepare tortilla",
+    "14": "serve mixture",
+    "15": "serve burrito",
+    "16": "cook cheese",
+    "17": "serve burrito"
+  },
+  "4d770048-cfde-411f-ad53-e4d57a7dd0d1": {
+    "0": "sort walnut_kernels",
+    "1": "sort walnut_kernels"
+  },
+  "60209262-ab8e-4214-a8dd-4764a9a4b26d": {
+    "0": "prepare sprout",
+    "1": "prepare sprout"
+  },
+  "623bc0af-7d4f-4b85-9263-2d04e016283d": {
+    "0": "prepare pasta_sauce",
+    "1": "prepare pasta_sauce",
+    "2": "prepare pasta_sauce",
+    "3": "prepare pasta_sauce",
+    "4": "prepare pasta_sauce"
+  },
+  "680e61d7-86e0-47cd-a6e1-83868aaaf3f0": {
+    "0": "cook celery",
+    "1": "cook red_bell_pepper",
+    "2": "cook green_bell_pepper",
+    "3": "add garlic",
+    "4": "add spices",
+    "5": "cook potatoes"
+  },
+  "6af04762-9ccf-41aa-bbfb-48a443c7cec3": {
+    "0": "setup oven",
+    "1": "stir chicken",
+    "2": "roast chicken",
+    "3": "serve rice",
+    "4": "roast chicken",
+    "5": "roast chicken",
+    "6": "season vegetable",
+    "7": "heat rice",
+    "8": "heat rice",
+    "9": "roast chicken",
+    "10": "boil water",
+    "11": "roast chicken"
+  },
+  "6d3939f5-5636-43c7-94bb-86318392bd2d": {
+    "0": "roll dough",
+    "1": "shape dough",
+    "2": "divide dough",
+    "3": "roll dough"
+  },
+  "80111886-6bab-4b16-aac6-1dfa42357d8b": {
+    "0": "fry potatoes",
+    "1": "clean plate",
+    "2": "slice onion"
+  },
+  "84ccc9f7-8e02-4bfd-bd44-1658814df7cc": {
+    "0": "heat oil",
+    "1": "prepare leek",
+    "2": "prepare leek"
+  },
+  "97c1c805-291f-4b2f-bef9-0495d9d2fc92": {
+    "0": "prepare ingredient",
+    "1": "put dough",
+    "2": "prepare milk",
+    "3": "prepare milk"
+  },
+  "a8486c50-4576-41e3-a9ad-ee809e40c648": {
+    "0": "blend veggies",
+    "1": "heat pan"
+  },
+  "ae2cd423-6d11-4b18-959c-9e6ad872249f": {
+    "0": "toast bread",
+    "1": "fry egg",
+    "2": "add seasonings",
+    "3": "sort ingredients",
+    "4": "add ingredients",
+    "5": "make sandwich"
+  },
+  "af4828ab-2ff7-4935-87e0-08881989f178": {
+    "0": "prepare batter",
+    "1": "regulate oven"
+  },
+  "afbab8ce-797a-4c6e-800b-5acd9bf1653e": {
+    "0": "add tikka_sauce",
+    "1": "add potatoes",
+    "2": "trash potato_peel",
+    "3": "add potatoes",
+    "4": "boil potatoes",
+    "5": "add onions",
+    "6": "add bell_pepper",
+    "7": "add bell_pepper",
+    "8": "add onion",
+    "9": "add carrot",
+    "10": "add ingredient",
+    "11": "add potatoes",
+    "12": "add potatoes",
+    "13": "cook tikka_sauce",
+    "14": "cook food",
+    "15": "add cheese",
+    "16": "add tomato_sauce"
+  },
+  "b3df1e5e-0c7a-4ac5-84b6-41acde78d57d": {
+    "0": "slice vegetables"
+  },
+  "bb03ea40-924a-450f-8521-9773c017395a": {
+    "0": "prepare sandwich_bread",
+    "1": "prepare ingredients",
+    "2": "add ingredients"
+  },
+  "bd1d22e0-2898-424f-8ec8-d47cab2e9fcb": {
+    "0": "stir_fry scallops",
+    "1": "check pasta",
+    "2": "add vegetable",
+    "3": "add salt",
+    "4": "add pasta",
+    "5": "add chili_flakes",
+    "6": "serve pasta"
+  },
+  "bd970f5b-3fd9-4ae9-9f2b-738e8ca54c1e": {
+    "0": "prepare meatball",
+    "1": "declutter pack",
+    "2": "prepare onion",
+    "3": "prepare onion",
+    "4": "prepare red_bell_pepper",
+    "5": "declutter items",
+    "6": "saute vegetables",
+    "7": "saute vegetables",
+    "8": "saute vegetables",
+    "9": "prepare vegetable_sauce",
+    "10": "declutter items",
+    "11": "clean equipments",
+    "12": "saute vegetable_sauce",
+    "13": "saute vegetable_sauce",
+    "14": "bake meatball",
+    "15": "clean kitchen"
+  },
+  "c5938442-90c1-413c-be06-186222d8274f": {
+    "0": "fry vegetables",
+    "1": "fry rice",
+    "2": "add juice",
+    "3": "season rice",
+    "4": "fry egg"
+  },
+  "d14d6c08-b80a-446a-988e-5b57a079097c": {
+    "0": "cook potato",
+    "1": "cook potato",
+    "2": "prepare egg"
+  },
+  "d20f6551-0272-4a69-8b02-da7ffcf29e0f": {
+    "0": "slice leek",
+    "1": "heat skillet",
+    "2": "prepare mixture",
+    "3": "peel garlic",
+    "4": "dice garlic",
+    "5": "prepare stock",
+    "6": "wash utensils"
+  },
+  "d2606d87-2a9b-48df-96b2-5df1a4457215": {
+    "0": "prepare lentils",
+    "1": "prepare pasta",
+    "2": "prepare pasta",
+    "3": "prepare lentils",
+    "4": "prepare pasta",
+    "5": "prepare lentils"
+  },
+  "da80cc0f-c003-4ef3-b5ca-b09d3b105a03": {
+    "0": "cut celery",
+    "1": "make salad_dressing",
+    "2": "make salad_dressing",
+    "3": "arrange countertop"
+  },
+  "dddce8ac-09b0-4b13-b0fa-eb18e1f27b21": {
+    "0": "cook rice"
+  },
+  "e72082e8-f9e6-42ac-ac45-de30f9adee9d": {
+    "0": "add tomato_sauce"
+  },
+  "e7742d04-2dc5-4046-9d0c-d45c6fe74d25": {
+    "0": "prepare soup",
+    "1": "prepare soup",
+    "2": "prepare goat_cheese",
+    "3": "declutter countertop",
+    "4": "prepare soup",
+    "5": "prepare soup",
+    "6": "declutter countertop",
+    "7": "prepare soup",
+    "8": "prepare soup"
+  },
+  "eec01ded-9bf6-4da4-b61c-ac6a022e8ce4": {
+    "0": "prepare fish",
+    "1": "prepare broccoli",
+    "2": "prepare broccoli",
+    "3": "measure rice",
+    "4": "cook rice"
+  },
+  "f26ca7c3-2dfe-4e74-be61-529635df723f": {
+    "0": "serve sauce",
+    "1": "heat tortillas",
+    "2": "prepare burrito"
+  },
+  "f40e0f92-2250-46c9-98a0-8ccf23d164e0": {
+    "0": "add milk",
+    "1": "add ingredients",
+    "2": "add milk",
+    "3": "add milk",
+    "4": "prepare lasagna_noodles",
+    "5": "prepare lasagna_noodles",
+    "6": "add meat_sauce",
+    "7": "add meat_sauce",
+    "8": "lay lasagna_noodles",
+    "9": "wash utensils",
+    "10": "clean countertop",
+    "11": "bake lasagna"
+  },
+  "f50acf72-0347-47b3-a0a7-9916311d5c3a": {
+    "0": "cook chicken",
+    "1": "cook mushroom",
+    "2": "scoop rice",
+    "3": "flip chicken",
+    "4": "heat rice",
+    "5": "cook mushroom",
+    "6": "cook chicken",
+    "7": "flip chicken",
+    "8": "arrange utensils",
+    "9": "clean utensils"
+  },
+  "f9ce56a3-3e9b-4edd-b133-c05eed792ec0": {
+    "0": "prepare egg_white",
+    "1": "prepare ingredients",
+    "2": "prepare batter",
+    "3": "prepare mixture",
+    "4": "add mixture",
+    "5": "bake cake"
+  }
+}
