@@ -1,0 +1,8 @@
+place fork
+place spoon
+get fork
+get spoon
+cook food
+place fork
+place spoon
+turn_off stove

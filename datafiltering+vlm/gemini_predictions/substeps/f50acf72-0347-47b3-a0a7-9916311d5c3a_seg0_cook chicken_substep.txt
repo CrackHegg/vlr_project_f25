@@ -1,0 +1,10 @@
+open
+package
+add
+oil
+turn_on
+stove
+flip
+food
+flip
+food

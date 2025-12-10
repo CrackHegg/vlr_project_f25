@@ -1,0 +1,270 @@
+set_up cutting_board, set_up utensils
+prepare potato, chop potatoes
+cook potato, chop potatoes
+setup station, clean kitchen
+stir_fry potatoes, saute potatoes
+mix potatoes, mix flour
+fry onion ring, saute squid_rings
+peel carrots, peel carrots
+fry fritter, remove pancake
+serve food, serve pancake
+fry food, flip pancake
+cook food, pound nut
+roast chicken, remove pancake
+prepare potatoes, serve pancake
+make meal, flip pancake
+season food, garnish pancake
+prepare fried item, add pancake
+roast chicken, flip pancake
+stir_fry vegetables, add pancake
+fry fritter, flip pancake
+roast chicken, remove pancake
+prepare fried item, add pancake
+season food, serve pancake
+cook pancake, remove pancake
+cook food, add pancake
+season tomatoes, make recipe
+roast tomatoes, make recipe
+wrap salmon, wrap fishes
+cook bacon, prepare steak
+prepare dough, flatten dough
+chop vegetables, cut dough
+put filling on wrapper, add fillings
+prepare ingredients, fold dumplings
+prepare chicken, boil water
+chop carrot, prepare dough
+fold dough, add fillings
+assemble wonton, fold dumplings
+prepare vegetables, prepare vegetables
+cook pan, stir_fry vegetable
+slice sausages, prepare vegetable
+prepare ingredients, clear cabinet_area
+season pumpkin, season chips
+setup ingredients, arrange items
+make tea, prepare tea
+boil water, boil rice
+mix ingredients, add ingredient
+add lime, add bell_pepper
+mix sauce, add paste
+wash jar, wash jar
+cook food, check rice
+clean spoon, wash spoon
+clean counter, arrange item
+clean cutting board, wash chopping_board
+prepare onion, reduce onions
+serve rice, serve food
+chop onion, add onions
+saute onions, stir_fry onion
+clean pot lid, wash pot_lid
+prepare mushroom, reduce mushrooms
+cut bell pepper, reduce bell_pepper
+prepare mushroom, clean countertop
+saute onions, add seasonings
+saute vegetables, simmer mushrooms
+heat milk, heat milk
+prepare eggs, prepare eggs
+heat butter, heat butter
+prepare food, cook sausages
+put tray in oven, bake hashbrowns
+heat pan, wash pan
+set_up, boil water
+prepare ingredients, put coffee
+stir beans, cook beans
+dispose can, dispose can
+remove bacon, fry meat
+slice sausage, prepare sausage
+turn_on kettle, heat water
+chop fennel, add root_vegetables
+prepare vegetables, add spice
+clean cutting board, wash utensils
+cut pumpkin, peel pawpaw
+wipe cutting board, clean chopping_board
+cut pumpkin, dice pawpaw
+prepare fennel, add cabbage
+chop sweet potato, add potato
+peel garlic, add garlic
+prepare mixture, prepare milk
+prepare vegetables, add red_ball_pepper
+prepare vegetables, prepare vegetables
+add spice, add spices
+stir meal, prepare beans
+slice cheese, prepare cheese
+unwrap food, prepare tortilla
+fold wrap, serve mixture
+fold tortilla, serve burrito
+stir food, cook cheese
+fold tortilla, serve burrito
+cut chicken, prepare chicken
+scoop avocado, prepare mixture
+cut cucumber, cook zucchini
+squeeze lime, prepare mixture
+add red onion, prepare mixture
+mix cherry tomato, prepare mixture
+chop chili pepper, prepare mixture
+heat pot, cook mixture
+add cilantro, prepare mixture
+add nuts, sort walnut_kernels
+break nuts, sort walnut_kernels
+chop sprouts, prepare sprout
+fry burgers, prepare sprout
+set_up pan, prepare pasta_sauce
+setup, prepare pasta_sauce
+prepare spice, prepare pasta_sauce
+cook food, prepare pasta_sauce
+stir sauce, prepare pasta_sauce
+chop celery, cook celery
+cut pepper, cook red_bell_pepper
+add pepper to pot, cook green_bell_pepper
+prepare ingredient, add garlic
+stir spice, add spices
+chop sweet potato, cook potatoes
+set_up oven, setup oven
+prepare kettle, boil water
+roast meat, roast chicken
+serve chicken, stir chicken
+roast chicken, roast chicken
+stir contents, serve rice
+remove chicken, roast chicken
+roast food, roast chicken
+set_up ingredients, season vegetable
+roast chicken, heat rice
+set_up meal, heat rice
+roast chicken, roast chicken
+knead dough, roll dough
+prepare dough, shape dough
+knead dough, divide dough
+roll dough, roll dough
+add potato slice, fry potatoes
+prepare ingredients, clean plate
+chop onion, slice onion
+setup pan, heat oil
+saute leeks, prepare leek
+stir_fry leeks, prepare leek
+add peanut butter, prepare ingredient
+scoop filling, put dough
+chop chocolate, prepare milk
+stir cream, prepare milk
+blend tomatoes, blend veggies
+heat pan, heat pan
+toast bagel, toast bread
+cook egg, fry egg
+cook eggs, add seasonings
+set_up ingredients, sort ingredients
+flip egg, add ingredients
+assemble sandwich, make sandwich
+mix ingredients, prepare batter
+set_up oven, regulate oven
+pour sauce, add tikka_sauce
+prepare ingredients, add ingredient
+prepare sweet potatoes, add potatoes
+cut sweet potato, add potatoes
+stir_fry food, cook tikka_sauce
+heat pot, cook food
+slice vegetables, add cheese
+mix vegetables, add tomato_sauce
+prepare potatoes, add potatoes
+peel potatoes, trash potato_peel
+prepare potato, add potatoes
+boil potatoes, boil potatoes
+prepare onion, add onions
+dice peppers, add bell_pepper
+cut bell pepper, add bell_pepper
+prepare onion, add onion
+prepare carrot, add carrot
+saute pepper, slice vegetables
+make baguettes, prepare sandwich_bread
+chop peppers, prepare ingredients
+make sandwich, add ingredients
+saute scallops, stir_fry scallops
+cook pasta, check pasta
+cook gnocchi, add vegetable
+mix food, add salt
+cook pasta, add pasta
+season pasta, add chili_flakes
+serve spaghetti, serve pasta
+prepare meatballs, prepare meatball
+clear area, declutter items
+wash dishes, clean equipments
+check contents, saute vegetable_sauce
+mix sauce, saute vegetable_sauce
+roast meatballs, bake meatball
+clean kitchen, clean kitchen
+dispose egg carton, declutter pack
+chop onion, prepare onion
+chop onion, prepare onion
+cut bell pepper, prepare red_bell_pepper
+declutter counter, declutter items
+stir_fry vegetables, saute vegetables
+season food, saute vegetables
+cook food, saute vegetables
+stir_fry vegetables, prepare vegetable_sauce
+add eggs, fry vegetables
+stir_fry rice, fry rice
+stir fried_rice, add juice
+stir fried rice, season rice
+flip egg, fry egg
+heat pan, cook potato
+add onions, cook potato
+add egg, prepare egg
+slice leek, slice leek
+heat pan, heat skillet
+clean sink, prepare mixture
+add garlic to pot, peel garlic
+chop leek, dice garlic
+prepare greens, prepare stock
+clean sink, wash utensils
+blend mixture, prepare lentils
+boil pasta, prepare pasta
+cook meat, prepare pasta
+stir food, prepare lentils
+mix contents, prepare pasta
+mix food, prepare lentils
+prepare sprouts, cut celery
+mix sauce, make salad_dressing
+make dressing, make salad_dressing
+mix ingredients, arrange countertop
+prepare dish, add tomato_sauce
+cut cheese, prepare soup
+add sauce, prepare soup
+mix cheese, prepare goat_cheese
+organize tools, declutter countertop
+stir sauce, prepare soup
+add sauce, prepare soup
+set_up kitchen, declutter countertop
+mix sauce, prepare soup
+cook sauce, prepare soup
+unwrap bread, prepare fish
+prepare broccoli, prepare broccoli
+add broccoli, prepare broccoli
+slice onion, measure rice
+boil rice, cook rice
+preheat oven, heat tortillas
+fill tortilla, prepare burrito
+prepare ingredients, add milk
+declutter counter, clean countertop
+roast dish, bake lasagna
+cook food, add ingredients
+simmer liquid, add milk
+mix ingredients, add milk
+boil lasagna sheets, prepare lasagna_noodles
+cook lasagna, prepare lasagna_noodles
+prepare ingredients, add meat_sauce
+make food, add meat_sauce
+prepare lasagna sheets, lay lasagna_noodles
+clean dishes, wash utensils
+flip food, cook chicken
+stir_fry mushrooms, cook mushroom
+transfer rice, scoop rice
+prepare ingredients, flip chicken
+put plate in microwave, heat rice
+stir vegetables, cook mushroom
+prepare vegetables, cook chicken
+slice ingredient, flip chicken
+dry bowl, arrange utensils
+wash cup, clean utensils
+prepare mixture, prepare egg_white
+prepare flour, prepare ingredients
+whisk eggs, prepare batter
+whisk egg whites, prepare mixture
+fold mixture, add mixture
+pour batter, bake cake

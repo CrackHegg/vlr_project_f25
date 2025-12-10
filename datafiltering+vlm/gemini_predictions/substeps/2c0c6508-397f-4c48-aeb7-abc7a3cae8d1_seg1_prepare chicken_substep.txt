@@ -1,0 +1,4 @@
+open
+chicken
+cut
+chicken

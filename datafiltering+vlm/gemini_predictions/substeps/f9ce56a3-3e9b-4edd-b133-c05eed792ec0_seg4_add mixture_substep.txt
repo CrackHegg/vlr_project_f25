@@ -1,0 +1,4 @@
+whisk egg
+whisk batter
+whisk egg white
+fold mixture

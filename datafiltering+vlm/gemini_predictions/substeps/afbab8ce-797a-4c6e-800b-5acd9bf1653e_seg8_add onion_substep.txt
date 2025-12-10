@@ -1,0 +1,17 @@
+get onion
+unpack onion
+peel onion
+discard peel
+cut onion
+discard onion
+peel onion
+discard peel
+wash onion
+cut onion
+remove onion
+discard onion
+peel onion
+discard peel
+dice onion
+dice onion
+transfer onion

@@ -1,0 +1,12 @@
+uncover pot
+remove lid
+place lid
+get cutlery
+get rack
+place rack
+check chicken
+turn_over chicken
+scoop_out chicken
+transfer chicken
+scoop_out chicken
+transfer chicken

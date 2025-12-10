@@ -1,0 +1,8 @@
+open package
+gather ingredients
+get spatula
+place pan on stove
+turn on burner
+heat pan
+put food in pan
+stir food

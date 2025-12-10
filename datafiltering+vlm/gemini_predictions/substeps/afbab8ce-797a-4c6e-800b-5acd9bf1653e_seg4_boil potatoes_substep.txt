@@ -1,0 +1,9 @@
+move pot
+turn_on faucet
+rinse potatoes
+turn_off faucet
+place pot
+open cabinet
+get salt
+close cabinet
+add salt

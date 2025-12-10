@@ -1,0 +1,6 @@
+get water
+pour water
+open container
+scoop out powder
+add powder
+mix powder

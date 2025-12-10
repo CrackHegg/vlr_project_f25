@@ -1,0 +1,4 @@
+uncover pot lid
+uncover slow cooker lid
+cover slow cooker
+turn_on hob

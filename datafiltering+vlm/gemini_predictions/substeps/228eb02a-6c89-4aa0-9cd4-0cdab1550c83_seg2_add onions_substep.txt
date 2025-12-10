@@ -1,0 +1,10 @@
+place onion
+slice onion
+slice onion
+slice onion
+put onion
+dice onion
+dice onion
+dice onion
+dice onion
+transfer onion

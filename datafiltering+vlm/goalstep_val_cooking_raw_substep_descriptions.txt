@@ -1,0 +1,1053 @@
+0: Stir fry the bay scallops
+1: regulate cooker heat.
+2: Stir fry the bay scallops.
+3: stir the pasta.
+4: Taste pasta to see if it is soft.
+5: Stir fry the bay scallops.
+6: Add spinach to pot.
+7: Add salt to spinach in the pan.
+8: Stir spinach in pan.
+9: Regulate cooker heat.
+10: Add pasta to vegetable in pan.
+11: Stir pasta.
+12: Add chili flakes to pasta.
+13: stir pasta.
+14: Turn of the cooker.
+15: Serve pasta.
+16: arrange ingredients on countertop
+17:  collect spice paste from shelf
+18: remove the unwanted parts from the onions
+19: reduce the onions into smaller portions
+20: slice the onions
+21: add the sliced onions into oil
+22: slice the onions
+23: add the sliced onions into oil
+24: regulate the heat temperature
+25: Stir the sliced onion in the pan
+26: wash pot lid
+27: dry hands
+28: remove the stem of the mushrooms
+29: reduce the mushrooms to smaller slices 
+30: remove the stem of the mushrooms
+31: reduce the mushrooms to smaller slices 
+32: slice mushrooms in half
+33: remove the stem of the mushrooms
+34: Remove the seeds from the bell pepper
+35: cut the bell pepper into small pieces
+36: wipe the countertop
+37: dispose the wipe
+38: return spoon
+39: mix pepper into the sliced onion
+40: mix salt into the sliced onion
+41: Stir the sliced onion in the pan
+42:  Add sliced mushrooms into the pan
+43: Stir the sliced onion and mushrooms together
+44: add water in an electric jug
+45: Add a tea bag in a mug
+46: Add water to the rice in the pot
+47: Set the heat temperature
+48: add salt to the rice in the pot
+49: Stir the sauce
+50: mix salt into the sauce
+51: mix lime juice into the sauce
+52: mix chopped okra into the sauce
+53: Regulate the heat temperature
+54: add the diced bell pepper into sauce
+55: Add spice paste into sauce
+56: Stir the spice paste and sauce together
+57: rinse the spice paste jar 
+58: rinse the spice paste jar lid
+59: Stir the rice
+60: taste the rice
+61: regulate the heat temperature of the stovetop
+62: cover the rice
+63: Wash wooden spoon
+64: dry hands
+65: declutter countertop
+66: wipe countertop
+67: wash chopping board
+68: Dry hands
+69: clean the bowl
+70: Serve the rice in the bowl
+71: Serve the sauce on the rice
+72: Turns over Pancake in the Oil
+73: Takes out Pancake from the Frying pan
+74: Takes out Pancake from the Frying Pan
+75: Strains Pancake of Oil
+76: Adjusts heat
+77: Turns the Pancakes
+78: Turns Pancakes
+79: Checks Pancake
+80: Removes pancake from the Oil
+81: Adds Pancakeinside Syrup
+82: Soaks Pancake inside syrup
+83: Turns Pancake
+84: Turns Pancake
+85: Turns Pancake
+86: Turns Pancake
+87: Turns Pancake
+88: Drains Pancake
+89: Checks Pancake
+90: Soaks Pancake inside Syrup
+91: Dishes Pancake in a Plate
+92: Cracks nuts in mortar
+93: Adds Nuts on the Pancake
+94: Cracks nuts in mortar
+95: Adds Nuts on the Pancake
+96: Delivers food X
+97: Takes out the Pancake
+98: Removes excess oil
+99: Puts Pancake inside Syrup
+100: Immerses Pancake inside syrup
+101: Places Container on the Countertop
+102: Wipes Container with a cloth
+103: Dishes Pancakes inside the Container
+104: Turns the Pancake in the cooking Oil
+105: Turns Pancake in the cooking Oil
+106: Turns over the Pancake in the oil
+107: Puts Nuts in a mortar
+108: Mashes Nuts in the Mortar
+109: Takes out Pancake from the oil
+110: Strains oil from Pancake on paper
+111: Puts pancake inside a container
+112: Transfers pancake into anotherr Bowl
+113: Transfers the Syrup on the Pancakes in the New Bowl
+114: Turns over pancake inside Syrup
+115: Adds mashed Nuts to the Pancakes in the Bowl
+116: Mashes Nuts in a mortar
+117: Adds Nuts on the Pancakes inside the Bowl
+118: Turns over the Pancake inside the Syrup
+119: Adds Syrup to the Pancake in the Bowl
+120: Turns over the Pancake inside the Oil
+121: Puts off the Stove
+122: Pounds the Nuts inside the Mortar
+123: Adds mashed nuts to the pancakes in the Bowl
+124: Checks for Oil in the pancake
+125: Immerses Pancake inside Syrup
+126: get plastic container from kitchen cabinet
+127: Pours plum tomatoes into plastic container
+128: dispose item in trash bin
+129: Pour oil on plum tomatoes
+130: add salt to recipe
+131: add syrup to recipe
+132: mix ingredients 
+133: dispose garlic peel in trash bin
+134: add crushed garlic to recipe
+135: add herbs to recipe
+136: return ingredients to cupboard
+137: Pour oil on plum tomatoes
+138: bake recipe in oven
+139: unseal fish wrap with knife
+140: clean hands
+141: wrap fish with foil paper
+142: dispose an item in trash bin
+143: clean fish pack container with water
+144: add mushroom into frying pan
+145: stir fry mushroom in frying pan
+146: add carrot into frying pan
+147: stir fry vegetables in frying pan
+148: add cucumber into vegetable in frying pan
+149: stir fry vegetables in frying pan
+150: add baby corn into vegetables
+151: stir fry vegetables in frying pan
+152: add onion sauce into vegetables
+153: stir fry vegetables in frying pan
+154: add rice into vegetables in frying pan
+155: adjust stove heat
+156: stir rice into vegetables in frying pan
+157: turn kimchi juice into stir fry
+158: stir kimchi juice into stir fried rice
+159: stir fry ingredients in frying pan
+160: adjust stove heat
+161: add soy sauce to stir fried rice
+162: add celery into stir fried rice
+163: add pepper spice into stir fried rice
+164: stir ingredients into the stir fried rice
+165: flip fried egg in frying pan
+166: place fried egg on the stir fried rice
+167: unpack fish
+168: transfer fish to foil
+169: add broccoli in the strainer
+170: slice broccoli
+171: wash broccoli
+172: place broccoli strainer in pot
+173: turn on heat
+174: Add hot water to the broccoli in pot
+175: remove rice from shelf
+176: place scale on counter to measure
+177: place pan on scale
+178: set scale  timer
+179: adjust scale timer
+180: add rice in pot to measure
+181: turn on heat
+182: wash rice in pan
+183: place rice pan on gas top
+184: turn on heat
+185: Add hot water to rice
+186: Dy cooking utensils
+187: Fetch water into container
+188: Dry chopping board and knives
+189: Clean potato
+190: Cut potato
+191: Slice potato
+192: Regulate heat on the stovetop
+193: Slice potato
+194: Clean chopping board and knife
+195: Clean countertop
+196: Operate range hood
+197: Saute potato in a pan
+198: Mix flour in bowl
+199: Add salt to mixture
+200: Mix flour and salt in bowl
+201: Add oil to pan
+202: Regulate heat on stovetop
+203: Fry marinated squid rings
+204: Adjust range hood power level
+205: Gather carrot and cooking utensils
+206: Scrape off outer skin of carrot
+207: Clean carrot
+208: Add Salt to the chips 
+209: Add curry powder to the chip
+210:  Prepare Chips
+211: Add curry powder to the chip
+212: rolling out dough on the table with a roller
+213: wraps the other dough in a nylon
+214: rolling out dough on the table with a roller
+215: flip dough on the table
+216: add flour on the dough
+217: flip the dough on the table
+218: rub flour on the dough
+219: rolling out dough on the table with a roller
+220: flip the dough to the other side 
+221: rolling out dough on the table with a roller
+222: flip the dough to the other side
+223: rolling out dough on the table with a roller
+224: flip dough to the other side 
+225: rolling out dough on the table with a roller
+226: flip the dough to the other side
+227: add flour to dough
+228: rolling out dough on the table with a roller
+229: add flour to the dough
+230: rolling out dough on the table with a roller
+231: flip the dough to the other side
+232: add flour to the dough
+233: rolling out dough on the table with a roller
+234: stretch dough
+235: rolling out dough on the table with a roller
+236: flip the dough on the table
+237: stretch the dough
+238: rolling out dough on the table with a roller
+239: add flour to dough
+240: rolling out dough on the table with a roller
+241: stretch the dough
+242: flip the dough on the table
+243: rolling out dough on the table with a roller
+244: add flour to dough
+245: rolling out dough on the table with a roller
+246: stretch the dough
+247: rolling out dough on the table with a roller
+248: cut the dough into shape
+249: rolling out dough on the table with a roller
+250: cut the dough into shape
+251: cut the dough into shape
+252: Knead dough with hand
+253: Knead dough with hand
+254: add fillings to dough
+255: Knead dough with hand
+256: add water to kettle to boil
+257: use phone
+258: pour flour to cooking surface
+259: rub flour on the dough
+260: rolling out dough on the table with a roller
+261: add flour to dough
+262: rolling out dough on the table with a roller
+263: flip the dough on the table
+264: add flour to dough
+265: rolling out dough on the table with a roller
+266: add flour to dough
+267: rolling out dough on the table with a roller
+268: flip the dough on the table
+269: rolling out dough on the table with a roller
+270: add flour to dough
+271: rolling out dough on the table with a roller
+272: rolling out dough on the table with a roller
+273: add flour to dough
+274: rolling out dough on the table with a roller
+275: add flour to dough
+276: rolling out dough on the table with a roller
+277: flip the dough on the table
+278: rolling out dough on the table with a roller
+279: cut the dough into shape
+280: add fillings to dough
+281: Knead dough with hand
+282: Add flour to the plate
+283: add fillings to dough
+284: Knead dough with hand
+285: add fillings to dough
+286: Knead dough with hand
+287: heat butter in pan
+288: add sausages to pan
+289: discard potato hash brown pack in thrash
+290: set potato hash browns in the oven
+291: scrub pan with brush in water
+292: dry pan with napkin
+293: store pan in cabinet
+294: fill electric kettle with water
+295: heat water in electric kettle
+296: discard old coffee in thrash bag
+297: add coffee to French press coffee maker carafe
+298: heat saucepan on cooker
+299: add baked beans to the saucepan
+300: rinse baked beans can with water
+301: store baked beans can
+302: spread oil in the pan with brush
+303: add meat slices to pan
+304: peel the outer skin of the sausage
+305: slice sausage on chopping board
+306: unwrap cheese
+307: grate cheese
+308: add cheese to soup
+309: grate cheese into soup
+310: stir soup with spatula
+311: taste soup
+312: stir soup
+313: grate cheese into soup
+314: return cheese to refrigerator
+315: add oat milk to soup
+316: unwrap goat cheese
+317: cut goat cheese
+318: add goat cheese to soup
+319: put measuring cup into dishwasher
+320: put utensils into dish washer
+321: add goat cheese to soup
+322: stir soup
+323: add green sauce to soup
+324: use phone
+325: add green sauce to soup
+326: return spoon to dish washer
+327: return green sauce to counter
+328: stir soup
+329: taste soup
+330: adjust heat on hot plate
+331: adjust heat on hot plate
+332: stir soup
+333: adjust heat on hotplate
+334: remove knife case into kitchen drawer
+335: clear kitchen surface
+336: add black pepper to soup
+337: stir soup
+338: taste soup
+339: stir soup
+340: add salt to soup
+341: stir soup
+342: stir soup
+343: turn off hot plate
+344: remove pot from hot plate
+345: Gather ingredients on counter top 
+346: Remove leek root
+347: Cut leek 
+348: Dice leek 
+349: Remove pan cabinet
+350: place pan on gas cooktop
+351: turn on heat
+352: add oil to pan
+353: - swirl oil around the pan 
+354: Empty bowl
+355: Rinse bowl
+356: Add soap to bowl
+357: Add water to bowl
+358: Clean hands
+359: Checks recipe 
+360: Remove garlic from clove
+361: Peel garlic skin 
+362: dice garlic
+363: Add hot water to cup
+364: Add vegetable stock powder
+365: whisk mixture to prepare stock
+366: wash kitchen utensil
+367: remove dirt from sink to trash 
+368: clean hands
+369: add lentils to the pot
+370: read cooking instruction from phone
+371: read cooking instruction from phone
+372: stir food from the pot
+373: serve food in the bowl
+374: stir food in the pot 
+375: remove excess food from plate to the pot
+376: add food to blender
+377: blend the food
+378: adjust the blender
+379: turn on the blender
+380: turn off the blender
+381: open the blender lid
+382: stir the ingredient in the blender
+383: close blender lid
+384: pour hot into the container
+385: turn on the stove
+386: put pot on stove 
+387: stir the ingredient 
+388: add water to kettle
+389: wash plate in the dishwasher 
+390: adjust pan on the shelf
+391: stir ingredient int he pot
+392: add seasalt to tensile 
+393: read cooking instruction on the phone
+394: stir food
+395: use phone
+396: stir food
+397: open blender
+398: stir ingredient in the blender
+399: adjust the stove
+400: adjust the pan
+401: adjust the heat on the oven 
+402: add ingredient from blender to pot
+403: stir food in the pot
+404: add water to the pot
+405: add sauce to food
+406: wash spoon in kitchen sink
+407: stir food
+408: adjust the heat
+409: add butter to pan
+410: stir the food 
+411: scrape food from spoon with a scraper
+412: scrape the food from the spoon with a scrape
+413: stir food
+414: add milk in a container 
+415: heat milk 
+416: break egg
+417: heat cheese 
+418: Taste a chicken sauce in a pan 
+419: Stir the chicken sauce in the pan
+420: Adjust the heat on the pan
+421: Taste the chicken sauce in the pan 
+422: Add the chicken sauce to the bowl
+423: Taste the chicken sauce in the pan 
+424: Preheat the oven
+425: Arrange the tortillas in the oven
+426: Turn off the oven
+427: Remove the tortillas from the oven
+428: Lay out the heated tortilla on a plate
+429: Spread the chicken sauce on the tortilla
+430: dices celery with a knife
+431: rinse the celery
+432: dices celery with a knife
+433: add chopped celery to the pot
+434: dices bell pepper
+435: add diced red bell pepper to the pot
+436: dices red bell pepper
+437: add diced red bell pepper to the pot
+438: dices green bell pepper
+439: adds the green bell pepper in the pot
+440: peels the outer skin garlic 
+441: trash remnants
+442: mash garlic into the pot
+443: Arrange ingredients on the countertop
+444: adds spice  into a pot
+445: stirs ingredient in the pot
+446: peels potatote
+447: trash remnants
+448: peels potatoes
+449: trash remnants
+450: slices potatoes
+451: arrange potatoes into the pot
+452: rinse potatoes
+453: add potatoes into the pot on the stovetop
+454: Remove the outer skin of the onion
+455: Slice the onion
+456: Pour onions into a skillet 
+457: Slice the onion
+458: Pour onions into a skillet 
+459: Wash pepper in the water 
+460: Remove stalk from the pepper 
+461: Slice the pepper 
+462: Pour pepper into a skillet 
+463: Remove stalk from the pepper 
+464: Wash pepper in the water 
+465: Slice the pepper 
+466: Pour pepper into a skillet 
+467: Slice the pepper 
+468: Pour pepper into a skillet 
+469: Slice the chicken 
+470: Wash chicken pack in the water 
+471: Dispose chicken pack
+472: Wash avocados in the water
+473: Slice the avocado
+474: Wash zucchini in the water 
+475: Slice zucchini
+476: Pour zucchini into a skillet 
+477: Wash lime in the water
+478: Roll lime on the counter top 
+479: Add lime to avocado sauce mixture
+480: Slice the onion 
+481: Add diced onions to avocado sauce
+482: Wash the tomatoes in the water
+483: Slice tomatoes 
+484: Add tomatoes to the avocado sauce
+485: Stir avocado sauce mixture
+486: Wash the red chilli pepper in the water 
+487: Slice red chilli pepper 
+488: Pour sliced red chilli pepper to avocado sauce mixture
+489: Stir chicken fry mixture
+490: Slice the garlic
+491: Disposes garlic peel
+492: Slice the garlic
+493: Pour chopped garlic to chicken stir fry mixture
+494: Stir chicken stir fry mixture
+495: Wash coriander in the water
+496: Slice the coriander 
+497: Pour coriander to avocado sauce mixture
+498: Stir avocado sauce mixture
+499: Pour pepper spice to chicken stir fry mixture
+500: Pour ginger spice to chicken stir fry mixture
+501: Pour garlic spice to chicken stir fry mixture
+502: Pour cumin spice to chicken stir fry mixture
+503: Pour salt to chicken stir fry mixture
+504: Wash canned beans with water
+505: Pour canned  beans to chicken stir fry mixture
+506: Trash beans can
+507: Slice the cheese
+508: Trash the cheese pack
+509: Organise flour tortilla
+510: Place flour tortilla in the micro wave
+511: Serves chicken stir fry mixture in tortilla
+512: Spread chicken stir fry mixture in tortilla
+513: Stir avocado sauce mixture
+514: Stir the cheese 
+515: Spread cheese in tortilla
+516: Spread avocado sauce mixture to tortilla
+517: fill the kettle with water 
+518: boil the water in the kettle 
+519: organize the kitchen utensils 
+520: wash the chopping board 
+521: peel the pawpaw with a knife
+522: scoop out seed from the pawpaw
+523: peel the pawpaw
+524: dispose the pawpaw peel in the trash bin
+525: wash the pawpaw from the tap
+526: wash the chopping board with water 
+527: dry the chopping board with towel
+528: cut the peeled pawpaw
+529: wash the fallen pawpaw
+530: cut pawpaw
+531: cut out the leaves of the cabbage
+532: wash the cabbage 
+533: peel the cabbage
+534: wash the cabbage with water 
+535: cut the cabbage 
+536: wash the sliced cabbage 
+537: cut the stalk of the potatoes
+538: peel the outer skin of the potatoes 
+539: clean the potatoes 
+540: cut potatoes 
+541: peel the garlic
+542: add the garlic to the vegetable in the pan 
+543: add hot boiling  water to a container 
+544: cool the hot water in the container with a cold water from the tap
+545: check the temperature of the water in the container 
+546: add milk to the water in the container
+547: return the milk to the cabinet
+548: shake the milk in the container
+549: clean the sink area
+550: dispose the trash in the bin 
+551: mix the milk
+552: wash the bell paper 
+553: cut the bell pepper
+554: cut the vegetable stalk
+555: dispose vegetables in the trash bin
+556: wash the vegetables from water
+557: cut the root vegetables 
+558: add the sliced vegetable to the 
+559: add oil to the vegetables in the pan 
+560: wipe hands
+561: add spices to the vegetables in the pan
+562: cut celery
+563: keep excess celery
+564: add raw wasabi
+565: add salad cream
+566: add wine vinegar
+567: stir ingredients
+568: add wine vinegar
+569: add salad cream
+570: stir ingredients
+571: add wine vinegar
+572: stir ingredients
+573: store ingredients in refrigerator
+574: store ingredients in refrigerator
+575: wipe counter top
+576: dispose dirt
+577: Turn on the oven heat
+578: Change the oven rack
+579: tidy roasting spit
+580: checks softness of chicken with fork
+581: Stir or move around ingredients on a pan or pot
+582: Change the Grill
+583: Offer the chicken in a bowl.
+584: Over the chicken, drizzle a little liquid
+585: Manage the oven's heat
+586: Set up the oven's equipment
+587: Clean your plate and cutlery
+588: Serve rice on plate
+589: Use a food preserver to chill the rice.
+590: Check Chicken
+591: Maintain oven heat
+592: Check the chicken in the oven
+593: Maintain oven heat
+594: Pour lime juice over the vegetables.
+595: Add Seasoning
+596: Mix Seasoning in vegetable
+597: Check for Rice in the microwave oven
+598: Maintain microwave oven heat
+599: Remove Rice from Microwave oven
+600: Place rice on counter top
+601: Check if chicken is heated enough
+602: move Oven rack position
+603: Put water in the  Electric Kettle
+604: place the  Electric kettle on the power base
+605: Flip over chicken in oven
+606: Adds Rice into the Pan
+607: Washes Rice inside water
+608: Adds water to the Rice n the pot
+609: Puts Pot on the cooker
+610: Turns on Gas cooker
+611: Puts Pan on Cooker top
+612: Adds Salt to rice
+613: Puts Pot on Cooker top
+614: Cuts Onions 
+615: Pours Onions inside plate
+616: Cuts Onions
+617: Pours Onions inside a plate
+618: Slices Onions into smaller pieces
+619: Checks oil on fire
+620: Adjusts heat
+621: Adds salt into rice
+622: Adds salt to pan
+623: Adds unspecified Ingredients into Pot
+624: Stirs Ingredients in the pan
+625: Spread oil in a pan
+626: Put sliced potatoes in oil
+627: Dispose potato peel
+628: Wash a plate
+629: Peel onion
+630: Slice onion
+631: blends cocoa in blender
+632: adds pea nut butter into ingredients
+633: blends cocoa beans in blender
+634: add peanut butter into coca beans in blender
+635: blends cocoa beans  in blender
+636: puts cookie in a baking pan
+637: mince solid cocoa to tiny pieces
+638: gathers bowl
+639: serves milk into bowl
+640: adds minced cocoa into milk
+641: mix minced cocoa and milk together
+642: puts mixed minced cocoa and milk in microwave
+643: removes chocolate milk from microwave
+644: mix chocolate milk together
+645: mince solid chocolate bar
+646: pours chocolate into chocolate milk
+647: mix chocolate milk
+648: open tomato sauce
+649: spreads tomato sauce on pizza dough
+650: Add onions to blender
+651: Peel outer skin of tomato
+652: Add tomato to blender
+653: Blend ingredients
+654: Regulate heat on stove top
+655: Peel outer skin of tomato
+656: Add tomato to mixture
+657: Regulate heat on stove top
+658: Blend ingredients
+659: Add water to tomato mix
+660: Peel outer skin of tomato
+661: Add tomato to mixture
+662: Add oil to pan
+663: Regulate heat on stove top
+664: add oil in cooking pan
+665: heat oil in cooking pan
+666: prepare leek in cooking pan
+667: regulate heat temperature of cooker
+668: add salt to ingredient in cooking pan
+669: stir leek in cooking pan
+670: turn off the cooker
+671: add pepper to ingredient
+672: add pepper to ingredient
+673: stir ingredient in cooking pan
+674: Knead the dough
+675: Coat the dough with flour
+676: Roll out the dough
+677: Coat the dough in flour
+678: Roll out dough
+679: Coat the dough in flour
+680: Roll out the dough
+681: Knead the dough
+682: Coat the dough in flour
+683: Knead the dough
+684: Mold the dough
+685: Transfer dough to baking sheet
+686: Knead the dough
+687: Coat the dough in flour
+688: Cut the dough into smaller sizes
+689: Roll out the dough
+690: Coat the dough in flour
+691: Roll out the dough
+692: look into recipe for instruction
+693: pour water to the chicken in the pan
+694: look into recipe for instruction
+695: Cook the chicken in the pan
+696: cover pan with lid
+697: pour slices of oregano to the mushroom
+698: move around mushroom in pan
+699: regulates heat
+700: move around mushroom in pan
+701: pour paprika spice
+702: pour chili flakes
+703: move around mushroom
+704: regulate heat
+705: move around mushroom in pan
+706: look into the recipe from the pack
+707: move around mushroom in pan
+708: get plate from cabinet
+709: serve food on a plate
+710: turn the chicken in the pan on one side
+711: regulate heat
+712: serve food on a plate
+713: - heat the rice in the microwave
+714: move around mushroom
+715: regulate heat
+716: move around mushroom
+717: regulate the chicken in the pan
+718: regulate heat
+719: regulate heat
+720: turn chicken in pan
+721: regulate heat
+722: look into recipe on the pack
+723: organize kitchen utensils 
+724: wash kitchen utensils
+725: clean hands
+726: Drain water from bowl
+727: Add meat steak into pan
+728: Trash items
+729: Place meat on a plate
+730: Add meat in the pan
+731: Trash item
+732: Add meat in pan
+733: Place meat on a plate
+734: Uncover the pan
+735: Turn on the stove
+736: Adjust the pan on the stove
+737: Open milk
+738: Inspect the temperature of the pot
+739: Inspect the temperature of the pot
+740: Turn on range hood light
+741: Turn off range hood light
+742: Inspect the temperature of the pot
+743: Simmer milk 
+744: Sauce meat in a pot
+745: Adjust stove heat
+746: Spice the soup with black pepper
+747: Mix the soup
+748: Mix the milk in the pan
+749: Add more milk in the pan
+750: Mix the milk in the pan
+751: Mix the milk in the pan
+752: Add more milk to the milk in the pan
+753: Mix the milk in the pan
+754: Adjust the stove heat
+755: Blanch noodles in boiling water
+756: Withdraw noodle from the boiling water
+757: Blanch noodles in boiling water
+758: Mix meat sauce with lasagna mixture
+759: Add more milk to the pan
+760: Mix meat sauce with lasagna mixture
+761: Mix meat sauce with lasagna mixture
+762: Spice the lasagna mixture
+763: Mix meat sauce with lasagna mixture
+764: Soak noodles with water
+765: Arrange cooked lasagna noodles on lasagna mixture
+766: Clean used utensils
+767: Clean the kitchen countertop
+768: Clean used utensils
+769: Wipe the kitchen countertop
+770: Arrange the kitchen countertop
+771: Adjust the oven temperature
+772: Roast the lasagna mixture in the oven
+773: Slice sandwich loaves of bread
+774: Add cheese to sandwich breads
+775: Chop peas on chopping board
+776: Add deli slices to sandwich breads
+777: Spread mayonnaise on sandwich breads
+778: Spread peanut butter on sandwich breads
+779: Add vegetable mix to sandwich loaves of bread
+780: Add diced peas to sandwich loaves of bread
+781: break bread into two slices
+782: place bread in toaster oven
+783: get butter from fridge
+784: add butter to pan
+785: get eggs from refrigerator
+786: crack eggs into pan
+787: add pepper to pan
+788: add salt to pan
+789: close egg case
+790: put eggs in refrigerator
+791: get cucumber from refrigerator
+792: get ham from refrigerator
+793: flip egg in pan
+794: regulate heat on cooker
+795: add ham to egg
+796: add cheese to egg
+797: put bread slices on plate
+798: regulate temperature on cooker
+799: add fried egg to bread
+800: Grease baking pan
+801: Unpack meatball
+802: Grease meatball in baking pan
+803: Arrange greased meatball in baking pan
+804: Remove meatball seal
+805: Rinse meatball pack
+806: Dispose meatball pack seal
+807: Remove ends of onion
+808: Chop onion
+809: Dispose ends of onion
+810: Chop onion
+811: Chop onion
+812: Remove onion waste
+813: Remove bell pepper core, seeds and stem ends
+814: Dice bell pepper
+815: Dispose vegetable waste
+816: Declutter oven mitt and towels from countertop
+817: Put diced bell pepper and mushrooms in frying pan
+818: Stir vegetables in frying pan
+819: Stir vegetables in frying pan
+820: Add ginger spice to vegetables
+821: Stir vegetables in frying pan
+822: Add pepper spice to vegetables
+823: Stir vegetables in frying pan
+824: Add ginger spice to vegetables
+825: Stir vegetables in frying pan
+826: Stir vegetables in frying pan
+827: Add red pepper sauce
+828: Stir vegetable sauce
+829: Dispose waste on countertop
+830: Declutter ginger spice from countertop
+831: Clean kitchen sink
+832: Wash knife
+833: Wash scissors
+834: Wash chopping board
+835: Clean hands
+836: Stir vegetable sauce in frying pan
+837: Taste vegetable sauce
+838: Add black pepper spice to vegetable sauce
+839: Add salt to vegetable sauce
+840: Stir vegetable sauce
+841: Check baked meatballs
+842: Put baked meatballs in oven
+843: Adjust heat of oven
+844: Declutter tissue paper roll from countertop
+845: Wipe cooker top
+846: Wipe countertop
+847: Wipe kitchen floor
+848: Dispose tissue in trash can
+849: Dice cabbage into smaller sizes
+850: Add the diced cabbage to a bowl
+851: Wash sprouts in the kitchen sink 
+852: Add the sprout to the bowl
+853: Wash sprouts in the kitchen sink 
+854: Add the sprout to the bowl
+855: Dice bell pepper on the chopping board 
+856: adjust heat temperature 
+857:  Add cooking oil to the pan on the cooker
+858: spread  oil in the pan
+859: stir-fry vegetables 
+860: Stir-fry vegetables 
+861: Add seasonings to the pan
+862: cut out the sausage  pack
+863: Dice sausage on the chopping board 
+864: Add the diced hotdog into the pan
+865: Dice sausage on the chopping board 
+866: Add the diced hotdog into the pan
+867:  Stir the vegetable in the pan
+868:  Stir the vegetable in the pan
+869: Add salt to the vegetables 
+870:  Stir the vegetable in the pan
+871: Add curry to the vegetables  in the pan 
+872:   Stir the vegetable in the pan
+873: adjust heat temperature 
+874:   Stir the vegetable in the pan
+875: adjust heat temperature 
+876: clean utensils 
+877: Organize the ingredients
+878: put dirt in a trash bag 
+879: Add sauce to the pan
+880: Rinse the sauce into the pan
+881: Add diced potatoes to the pot
+882: Place a bin on the countertop
+883: Trash potato peels in the bin
+884: Remove the outer skin of the potato
+885: Add diced potato to the pot
+886: Remove the outer skin of the potato
+887: Remove the outer skin of potato
+888: Remove the outer skin of the potato
+889: Add diced potatoes to the pot
+890: Remove the outer skin of the potato
+891: Add diced potatoes to the pot
+892: Remove the outer skin of the potato
+893: Add diced potatoes in the pot
+894: Remove the outer skin of the potato
+895: Add diced potatoes in the pot
+896: Remove the outer skin of the potato
+897: Add diced potatoes in the pot
+898: Peel outer skin of the potato
+899: Add diced potatoes in the pot
+900: Remove the outer skin of the potato
+901: Add diced potato in the pot
+902: Remove the outer skin of the potato
+903: Add diced potato to the pot
+904: Remove the outer skin of the potato
+905: Add diced potato to the pot
+906: Remove the outer skin of the potato
+907: Add diced potatoes in the pot
+908: Remove the outer skin of the potato
+909: Add diced potato to the pot
+910: Remove the outer skin of the potato
+911: Add diced potato in the pot
+912: Remove the outer skin of the potato
+913: Add diced potatoes in the pot
+914: Remove the outer skin of the potato
+915: Add diced potatoes in the pot
+916: Clean potatoes in water
+917: Fetch water in the pot
+918: Add salt to the potatoes
+919: Remove Onion peels
+920: Dice onions
+921: Clean bell pepper in water
+922: Dice bell pepper
+923: Trash the bell pepper stalk
+924: Add diced bell pepper to the pot
+925: Dice bell pepper
+926: Trash the bellpepper stalk
+927: Add diced pepper to the sauce
+928: Dispose the onion wrap
+929: Dispose the onion peels
+930: Clean onions in water
+931: Trash onion stalk
+932: Add diced onions in the pot
+933: Clean carrot
+934: Peel the outer skin of the carrot
+935: Dice carrot
+936: Add diced carrot to the pot
+937: Add ground pepper in the jug
+938: Add tomato sauce to the pepper in the jug
+939: Peel the potatoes
+940: Clean potatoes
+941: Add diced potato to the tikka sauce
+942: Dice potatoes
+943: Add diced potatoes to the tikka sauce
+944: Dice potatoes
+945: Add diced carrots to the tikka sauce
+946: Dice carrots
+947: Add diced carrots to the tikka sauce
+948: Place the sauce on a cooker
+949: Add broccoli and cauliflower to the sauce
+950: Heat the sauce
+951: Add cauli flower to the sauce
+952: Cover the sauce to cook
+953: Adjust heat
+954: Add cheese to the carrot sauce
+955: Stir fry carrot sauce
+956: Add pepper mixture to the carrot sauce
+957: Stir fry carrot sauce
+958: remove walnut from the shell to bowl
+959: detach the walnut kernels from the shells into bowl
+960: remove walnut from the shell to bowl
+961: detach the walnut kernels from the shells into bowl
+962: remove walnut from the shell to bowl
+963: detach the walnut kernels from the shells into bowl
+964: Add diced potato to pan
+965: Stir diced potato in pan
+966: Regulate heat on gas cooker
+967: Stir diced potato in pan
+968: Regulate heat on gas cooker
+969: Stir diced potato in pan
+970: Crack egg in a skillet
+971: Adjust egg in the skillet
+972: Crack egg into a skillet
+973: Stir butter into sugar in bowl
+974: Gather ingredients on countertop
+975: Stir butter into sugar in  bowl
+976: Add flour into bowl
+977: Add baking powder into bowl
+978: Mix ingredients in bowl
+979: Add flour into mixture in bowl
+980: Place oven tray on table
+981: Preheat the oven
+982: Rinse sprouts
+983: Cut sprouts into half
+984: Add seasonings to sprouts
+985: Heat the pan
+986: Saute sprouts in a pan
+987: Sieve sprouts
+988: Saute sprouts in the pan
+989: Steam sprouts wit water
+990: add white vinegar to the white egg
+991: refrigerate the egg white in the bowl
+992: assemble cooking tools on the countertop
+993: unwrap the sugar pack
+994: dispose remnants
+995: assemble cooking tools on the countertop
+996: unwrap the corn flour pack
+997: measure the sugar
+998: return kitchen tools to the pantry
+999: measure the flour
+1000: arrange the ingredients
+1001: make a batter
+1002: add yoghurts to the batter 
+1003: add eggs yolk to the batter
+1004: Whisk the batter in the bowl together
+1005: cover the bowl with the lid
+1006: whisk the white egg 
+1007: add sugar 
+1008: whisk the egg white 
+1009: adjust the table cloth
+1010: whisk the egg white
+1011: add egg white into the batter
+1012: whisk the batter in the bowl
+1013: whisk the egg white
+1014: add the batter to the egg white
+1015: mix the cake batter in the bowl
+1016: Pour the batter into the prepared pan
+1017: clean the baking pan
+1018: bake the cake batter
+1019: adjust the heat of the oven
+1020: Unpack minced meat
+1021: Cut minced meat with knife
+1022: Turn on stove
+1023: Add meat into skillet
+1024: Turn on range hood
+1025: Stir minced beef in skillet
+1026: Stir sauce in skillet
+1027: Adjust stove heat
+1028: Stir sauce in skillet
+1029: Add curry into sauce
+1030: Add garlic powder into sauce
+1031: Add chili into sauce
+1032: Stir sauce
+1033: Add vegetables into sauce
+1034: Stir vegetables into sauce
+1035: Stir pasta sauce in skillet
+1036: Adjust stove heat
+1037: Add tomato paste into sauce
+1038: Stir tomato paste into pasta sauce
+1039: Add tomato paste into pasta sauce
+1040: Stir tomato pasta into pasta sauce
+1041: Add tomato pasta into pasta sauce
+1042: Stir pasta sauce
+1043: Serve pasta sauce in bowl
+1044: Add bell pepper to pan 
+1045: Slice bell pepper 
+1046: Cut onions 
+1047: Dispose dirt 
+1048: Dispose dirt 
+1049: Dispose dirt 
+1050: Slice onions 
+1051: Add onions to pan 
+1052: Stir 

@@ -1,0 +1,15 @@
+open freezer
+open drawer
+get vegetables
+close drawer
+close freezer
+open drawer
+get scissors
+unseal vegetables
+remove lid
+transfer food
+stir food
+add vegetables
+stir food
+add vegetables
+stir food

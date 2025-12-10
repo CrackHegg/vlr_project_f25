@@ -1,0 +1,2052 @@
+0: preheat pots
+1: sieve flour into a tray
+2: mix water with flour
+3: mix flour with water
+4: Prepare dough.
+5: Grate carrot.
+6: Prepare dough.
+7: Prepare carrot.
+8: Prepare dough.
+9: Check dough.
+10: OTHER
+11: Prepare lemon.
+12: Prepare lemon.
+13: Make brine in a bowl
+14: Mix brine with the sliced zucchini
+15: cutting the vegetables
+16: cutting the celery
+17: separating the kimchi juice from the kimchi
+18: decluttering the kitchen
+19: Pounds the spices in a mortar.
+20: stir sauce
+21: cut the pointed gourd
+22: cut the leaves
+23: make rice
+24: prepare coconut
+25: grate coconut
+26: Add milk to a pot
+27: Transfer nuts from a newspaper to a bowl
+28: Boil the milk in a pot on the cooker
+29: Arrange some items
+30: Add the vermicelli to the milk in the pot
+31: Serve the milk in a plate
+32: Prepares the ingredients
+33: Makes the flatbread.
+34: Makes the flatbread.
+35: add water into frying pan
+36: serve meal
+37: Fry the turkey in the pan
+38: Add seasonings to the egg
+39: Toast bread in a toast oven
+40: Spread butter on the toasted bread
+41: Microwave water
+42: prepares soup in pot
+43: prepares soup in pot
+44: prepares soup in pot
+45: prepares soup in pot
+46: add mixed chocolate milk to cookie dough
+47: add dark chocolate to cookie dough
+48: serve chocolate milk
+49: deep fry dough in oil
+50: deep fry dough in oil
+51: deep fry dough in oil
+52: deep fry dough in oil
+53: Making preparations for cooking
+54: Grating the cheese
+55: Preparing the egg mixture
+56: Chopping the kale
+57: Chopping the broccoli
+58: Heating the pan
+59: Mixing cheese with the whisked egg
+60: Roll the dough into strips
+61: Roll the dough into strips
+62: Roll the dough into strips
+63: clean the tray with a piece of tissue
+64: clean the tray with a piece of tissue
+65: Dices a cucumber
+66: Dices the cucumber
+67: Dices the cucumber
+68: Dices coconut
+69: Dices coconut
+70: Dices coconuts
+71: prepares red lentils
+72: prepares vegetable stock
+73: prepares red lentils in pot
+74: prepares sauce ingredients
+75: prepares sauce ingredients
+76: prepares sauce ingredients
+77: prepares red cherries
+78: prepares red lentils in pot
+79: prepare red lentils in pot
+80: prepares sauce in skillet
+81: prepares sauce in skillet
+82: prepares sauce in skillet
+83: serves snacks on tray
+84: dices parsley
+85: Make expresso in a bowl
+86: Boil water in a pan
+87: Cool the expresso
+88: Add the expresso to the egg yolk in the bowl
+89: Steam the egg yolk mixture over the boiling water in the pan
+90: Slice cake into smaller pieces
+91: Steam the egg yolk mixture over the boiling water in the pan
+92: Whisk whip cream in a bowl until fluffy
+93: Combine mascarpone cheese to the whip cream
+94: Whisk the cream mixture
+95: Fold the egg yolk mixture into the cream mixture
+96: Cut the mango into small pieces with the knife
+97: Cut the mango into small pieces with the knife
+98: Cut the mango into small pieces with the knife
+99: Add ingredients to the sliced tomatoes
+100: Add ingredient to bread to make sandwich
+101: Shred the chicken with cutlery
+102: Prepare the chicken
+103: Scoop the food into a bowl
+104: Making fire
+105: Making fire
+106: Reducing the fire for the cooked vegetables
+107: Peel the banana blossom
+108: Lubricate both hands
+109: Slice the florets with the knife
+110: Shred the banana blossom
+111: Shred the banana blossom
+112: Add spices to the banana blossom shreds on the tray
+113: Stirfries puff rice
+114: Sieves syrup
+115: Prepares cooking items
+116: Stirs puff rice
+117: Stirs puff rice
+118: Stirs puff rice
+119: Pours puffed rice in a tray
+120: Removes pot of syrup on fire
+121: Stirs syrup
+122: Stirs syrup
+123: Mixes puffed rice with syrup
+124: Makes ampaw puffed rice
+125: Mixes puffed rice with syrup
+126: Dices jute leaves
+127: Dices jute leaves
+128: Prepares rice
+129: Molds dough
+130: Molds dough
+131: Molds dough
+132: Molds dough
+133: Molds dough
+134: Molds dough
+135: Molds dough
+136: Molds dough
+137: Molds dough
+138: Molds dough
+139: Cooks soup
+140: Cooks soup
+141: Molds dough
+142: Molds dough
+143: Molds dough
+144: cooks vegetables
+145: Molds dough
+146: Prepares soup
+147: Cleans plate
+148: Adds seasonings to soup
+149: Cooks soup
+150: Cooks soup
+151: Prepares green leafy vegetable
+152: Cooks soup
+153: Cooks soup
+154: Cooks soup
+155: Gather ingredients for hazelnut spread
+156: Clean out kitchen sink
+157: Prepare hazelnut spread
+158: Prepare hazelnut spread
+159: Heat water in pan
+160: Blend hazelnut
+161: Prepare hazelnut spread
+162: Prepare hazelnut spread
+163: Prepare pancake
+164: Prepare hazelnut spread
+165: Prepare pancake
+166: Pour hazelnut spread into cup
+167: Fetch water in blender
+168: Arrange kitchen countertop
+169: Move desktop computer to countertop
+170: Arrange dining table
+171: Arrange dining area
+172: Prepare pancakes
+173: Fry egg
+174: Cleanout kitchen sink
+175: Dice the vegetable leaves into smaller sizes
+176: Dice the vegetable leaves into smaller sizes
+177: Dice the vegetable leaves into smaller sizes
+178: Dice the vegetable leaves into smaller sizes
+179: Dice the vegetable leaves into smaller sizes
+180: Dice the vegetable leaves into smaller sizes
+181: Dice the vegetable leaves into smaller sizes
+182: Dice the vegetable leaves into smaller sizes
+183: Dice the vegetable leaves into smaller sizes
+184: Dice the vegetable leaves into smaller sizes
+185: Dice the vegetable leaves into smaller sizes
+186: Dice the vegetable leaves into smaller sizes
+187: Dice the vegetable leaves into smaller sizes
+188: Dice the vegetable leaves into smaller sizes
+189: Dice the vegetable leaves into smaller sizes
+190: Dice the vegetable leaves into smaller sizes
+191: Dice the vegetable leaves into smaller sizes
+192: Dice the vegetable leaves into smaller sizes
+193: Dice the vegetable leaves into smaller sizes
+194: Dice the vegetable leaves into smaller sizes
+195: Cut avocado
+196: Mix salad ingredient
+197: Make salad dressing
+198: Declutter kitchen countertop
+199: prepares dough with roller pin
+200: prepares dough with hand
+201: prepares dough with hand
+202: prepares dough with roller pin
+203: prepares dough with roller pin
+204: prepares dough with roller pin
+205: prepares dough with hands
+206: prepares dough with hands
+207: molds dough
+208: prepares dough with roller pin
+209: prepares dough with roller pin
+210: prepares dough with roller pin
+211: prepares dough with hands
+212: prepares dough with roller pin
+213: Slice vegetables
+214: Slice vegetables
+215: Slice vegetables
+216: Slice vegetables
+217: Slice vegetables
+218: Slice vegetables
+219: Slice vegetables
+220: Slice vegetables
+221: Slice vegetables
+222: Slice vegetables
+223: Slice vegetables
+224: Slice vegetables
+225: Slice vegetables
+226: Slice vegetables
+227: Clean used utensils
+228: Remove dishes from the oven
+229: Prepare lemonade
+230: Dish food
+231: Blend the pepper.
+232: store the pepper paste in storage jars.
+233: Seal the ziplock bags.
+234: prepares teabag in mug
+235: prepare tofu
+236: prepare broccoli
+237: serve ingredients in bowl
+238: prepare broccoli
+239: clean kitchen utensils
+240: Prepare yam for cooking
+241: Prepare yam for cooking
+242: Prepare yam
+243: Cook yam
+244: cook yam
+245: prepare pancake.
+246: Add egg mixture to frying pan.
+247: Prepares pancakes.
+248: prepare egg.
+249: Prepare pancake.
+250: clean knife.
+251: slices banana.
+252: Serve meal.
+253: Roasting the outer layer of the meat
+254: Mixing ingredients with the meat in the plate
+255: Mixing ingredients with the meat in the plate
+256: Preparing green pea sauce
+257: Mixing oil with green pea sauce
+258: preparing the potato
+259: adding celery into the vegetable puree
+260: preparing the carrot
+261: adding green beans to the vegetable puree
+262: cleaning the kitchen
+263: Makes the tomato sauce in a pan.
+264: Organizes the countertop.
+265: Makes the tomato sauce in a pan.
+266: Saute onions in the pan
+267: Clean the grater
+268: Saute the onions in the pan
+269: Grate the potatoes
+270: Chop the onions
+271: Saute onions in a pan
+272: Saute onions in a pan
+273: Pour potatoes in the bowl
+274: Add spices to the onions in the pan
+275: Add seasoning to the ingredients in the pan
+276: Transfer the ingredients in the pan to the pot
+277: Clean kitchen items
+278: Fry the sausages in a pan
+279: Fry black pudding with sausages
+280: Clean kitchen items
+281: Add baked beans to the ingredients in the pot
+282: Add the potatoes to the pan
+283: Cut the mushrooms
+284: Add tomatoes to the pan
+285: Add the mushrooms to the ingredients in the pot
+286: Add the mushrooms to the pan
+287: Toast the bread
+288: Serve the food in the pan
+289: Fry the grated potatoes
+290: Serve the bread
+291: Serve the food in the pan
+292: Freeze water
+293: Prepare limewater
+294: Melt butter
+295: Prepare the egg mixture
+296: Prepare the egg mixture
+297: Add grated carrot to the egg mixture
+298: Add seasoning in the batter
+299: Prepare the baking pan
+300: Clean the kitchen countertop
+301: prepares steaks in pan
+302: prepares steaks in pan
+303: prepares boiled potatoes in pan
+304: prepare potato
+305: grind ingredients on board
+306: prepare ingredients
+307: sieve flour
+308: prepare rice
+309: serve beans in tray
+310: cook rice
+311: prepare dough
+312: serve tea
+313: cooks potato in pot
+314: roast ingredients on stove
+315: make flat bread
+316: Cook Egg
+317: Boil water
+318: Serve an orange
+319: Peel orange
+320: Drain oil from the chakli snack
+321: Flip the chakli snack to fry the other side
+322: Flip the chakli snack to fry the other side
+323: Fry some flat breads in the pan
+324: Fry some flat breads in the pan
+325: Fry some flat breads in the pan
+326: Fry some flat breads in the pan
+327: Fry some flat breads in the pan
+328: designs goyna bori
+329: designs goyna bori
+330: designs goyna bori
+331: prepares pastry mix
+332: designs goyna bori
+333: designs goyna bori
+334: Prepare batter for pancake
+335: Prepare batter for pancake
+336: Prepare batter for pancake
+337: Mix pancake batter in bowl
+338: Serve pancake batter
+339: Arrange kitchen
+340: Prepare sandwich
+341: Prepare sandwich
+342: Prepare sandwich
+343: Prepare orange juice
+344: Arrange kitchen
+345: Prepares ingredients
+346: Prepares ingredients
+347: Prepares ingredients
+348: Steams ingredients in hot water
+349: Boils water
+350: Prepares ingredients
+351: Prepares ingredients
+352: Prepares ingredients
+353: Prepares ingredients
+354: Prepares ingredients
+355: Prepares ingredient
+356: Prepares ingredient
+357: Cooks sauce in pot
+358: Add spice to sauce in pot
+359: Prepares ingredient
+360: Adds seasoning to sauce
+361: Arranges kitchen
+362: Arranges kitchen
+363: Stirs sauce in pot
+364: Shares sauce
+365: Cleans kitchen
+366: Serves sauce
+367: Serves sauce
+368: cuts the mango into small pieces
+369: cuts the mango into small pieces
+370: cuts the mango into small pieces
+371: cuts the mango into small pieces
+372: cuts the mango into small pieces
+373: preheat stovetop
+374: add spices to pot of vegetable
+375: knead dough
+376: slice chili pepper
+377: fry dough
+378: fry dough
+379: remove pot of vegetables from stovetop
+380: fry dough
+381: fry dough
+382: fry dough
+383: add vegetable to pot
+384: fry dough
+385: fry dough
+386: add salt to vegetable
+387: fry dough
+388: fry dough
+389: fry dough
+390: fry dough
+391: Boil water in the pot
+392: Clean the plate
+393: Get baked dough from the oven
+394: Check the oven
+395: Sort walnut kernels from the shells in separate bowls
+396: Mixing ingredients with the flour
+397: Cleaning the utensils
+398: Making preparations for cooking
+399: Frying the Murukku
+400: Filling the murukku mould
+401: Frying the murukku
+402: Filling the murukku mould
+403: Frying the murukku
+404: Squeezing out the dough through the murukku mould
+405: Frying the murukku
+406: Filling the murukku mould
+407: Frying the murukku
+408: Kneading the dough
+409: Kneading the dough
+410: Checking the doneness of the murukku
+411: Flattening the dough
+412: Squeezing out the dough through the murukku mould
+413: Frying the murukku
+414: Checking the doneness of the fried murukku
+415: Filling the murukku mould with dough
+416: Checking the fried murukku in the pan
+417: Removing the fried murukku from the pan
+418: Squeezing out the dough through the murukku mould
+419: Dice the onions into smaller sizes
+420: Arrange the ingredients on the countertop
+421: Dice onions
+422: Dice the cabbage
+423: Simmer ingredient in the pan
+424: Remove seeds from the pepper
+425: Slice the pepper
+426: Heat a pan
+427: Add lime to the pan
+428: Add cherry to the pan
+429: Add the fish to the pan
+430: Twitch the fish
+431: Trash waste
+432: Season the fish
+433: Flip the fish in the pan
+434: Wash the utensils
+435: Serve in plates
+436: cut potatoes into smaller pieces
+437: prepare celery
+438: peel the outer skin of the fish
+439: mash fish using forks
+440: Flattening the dough
+441: Boiling water
+442: Preparing the stir fry mixture
+443: Preparing the cabbage
+444: Stir frying the meat
+445: Serving the rice
+446: Arrange the cooking area.
+447: Clean dirty particles from the flour.
+448: Make flatbread in a pan.
+449: Make flatbread in a pan.
+450: Prepare dough
+451: Bake dough in a pan
+452: Bake dough in a pan
+453: Bake the dough
+454: Make flatbread
+455: Eat pastry
+456: roast rice
+457: roast rice
+458: roast rice
+459: roast rice
+460: roast rice
+461: roast rice
+462: roast rice
+463: roast rice
+464: roast rice
+465: roast rice
+466: roast rice
+467: roast rice
+468: roast rice
+469: roast rice
+470: roast rice
+471: sieve puffed rice
+472: prepare sandwich bread
+473: fry flatbread in frypan
+474: fry flatbread in the frypan
+475: fry flatbread in the frypan
+476: fry flatbread in the frypan
+477: fry flatbread in the frypan
+478: Stir the flour in the pan
+479: Preparing the vegetables
+480: Dicing the carrot
+481: Preapring the mushroom
+482: Chopping spring onions
+483: Chopping the red bell pepper
+484: Heating the skillet
+485: Cooking vegetable sauce
+486: Cooking vegetable sauce
+487: Cooking vegetable sauce
+488: Cooking vegetable sauce
+489: Cooking vegetable sauce
+490: Cooking vegetable sauce
+491: Cooking vegetable sauce
+492: Cooking vegetable sauce
+493: Cooking the pasta
+494: Cooking the pasta
+495: Prepare ball peppers
+496: prepare onions
+497: prepare dough
+498: Arrange Cooking ingredient
+499: Slice Onions
+500: Slice Broccoli vegetable
+501: Slice Cauliflower
+502: Boil Eggs
+503: Slice Cauliflower
+504: Arrange cooking Ingredient
+505: Chop corn
+506: Clean Utensils
+507: Serve Meal
+508: Fry Ingredient in pan
+509: Grate dough on wax paper
+510: Sort groceries from bag
+511: Check the pastries in the oven
+512: Grate dough on wax paper
+513: Grate dough on wax paper
+514: Bake the dough pieces in the oven
+515: Arrange the kitchen
+516: Prepare the dough
+517: Shred zucchini
+518: Prepare crepe dough mixture
+519: Mix the crepe dough
+520: Prepare crepe
+521: Prepare dough
+522: Roll the dough into balls
+523: Wash clothes in a washing machine
+524: Bake the dough in a microwave
+525: Make seasoning paste
+526: Shred zucchini
+527: Dry chips in a cloth
+528: Prepare chips
+529: Cut potatoes
+530: Prepare crepe
+531: Inspect the crepe in the pan
+532: Add ginger to the pot
+533: Gather ingredients
+534: Prepare eggplant
+535: Prepare Onion
+536: Prepare vegetable soup
+537: Prepare vegetable soup
+538: Prepare vegetable soup
+539: Clean kitchen floor
+540: Prepare vegetable soup
+541: Prepare canned ingredients
+542: Prepare vegetable soup
+543: Prepare coriander
+544: Prepare vegetable soup
+545: Monitor pot of vegetable and rice on cooker
+546: Prepare vegetable soup
+547: Declutter kitchen area
+548: Add onion to a pan
+549: Rolls dough into thin circle.
+550: Rolls dough into thin circle.
+551: Rolls dough into thin circle.
+552: Roll out the dough into a thin circle
+553: Prepares sweet potato
+554: Prepares lotus root
+555: Prepares mushroom
+556: Prepares sausage
+557: Prepares Tofu
+558: Prepare tomatoes.
+559: prepare egg.
+560: Clean countertop.
+561: prepare Egg.
+562: Prepare egg.
+563: Prepare egg.
+564: prepare yam.
+565: prepare strawberry.
+566: cut banana.
+567: Prepare coffee.
+568: Prepare Smoothie
+569: Boils water in a pot
+570: Prepares noodles
+571: Prepares noodles
+572: Dice ingredients
+573: Prepares noodles
+574: Serves noodles
+575: cuts the ginger into small pieces with a knife
+576: cuts the ginger into small pieces with a knife
+577: cuts the ginger into small pieces with a knife
+578: cuts the gingers into small pieces with a knife
+579: blend ingredients
+580: Stir ingredients in pan
+581: Mix ingredients
+582: Prepare vegetables
+583: Prepare vegetable
+584: Make pancake
+585: Prepare vegetable
+586: Boil bottle gourd
+587: Stir fry zucchini
+588: Grind Ingredients
+589: Add grain paste to plate
+590: Boil ingredients in pot
+591: Stir fry ingredients in pan
+592: Boil bottle gourd
+593: Makes pancake
+594: Make pancake
+595: Make pancake
+596: Add hot dogs to the mild and spicy broth
+597: Cleans kitchen countertop
+598: Prepares carrot
+599: Roasts sweet potatoes
+600: Cleans kitchen countertop
+601: Chops white onions
+602: Minces garlic
+603: Cleans kitchen countertop
+604: Saute vegetables in sauce pan
+605: Saute vegetables in sauce pan
+606: Sorts out over roasted potatoes
+607: Slices red apples
+608: Chops red apple
+609: Chops red apple
+610: Prepares cake mixture
+611: Prepares cake mixture
+612: Prepares cake mixture
+613: Prepares cake batter
+614: Prepares apple cake batter
+615: Prepares apple cake batter
+616: Prepares to bake apple cake batter
+617: Adds vanilla flavour to apple cake batter
+618: Prepare ingredients for pudding
+619: Prepare pudding in pan
+620: Serve pudding
+621: Sorts nuts
+622: slices the onion on the chopping board
+623: slices the onion on the chopping board
+624: slices the onion on the chopping board
+625: Prepares the meat sauce
+626: Cooks the rice
+627: Prepares the meat sauce.
+628: Prepares the meat sauce
+629: Declutters items on the countertop
+630: Declutters items on the countertop
+631: Gathers the ingredients.
+632: Cooks the rice
+633: Prepares the burrito
+634: add flour to custard
+635: add sugar to custard
+636: Slice spinach.
+637: grind wheat
+638: grind wheat
+639: Prepare banana
+640: Prepare banana
+641: Adding diced bread into the bowl
+642: Preparing lasagna mixture
+643: Preparing lasagna mixture
+644: Mixing oil with the lasagna mixture
+645: Assembling lasagna in the baking pan
+646: Prepares puffed rice for storage.
+647: Prepares puffed rice for storage.
+648: Prepares puffed rice for storage.
+649: Make the stir fried rice in a pan.
+650: Cut mango away from mango pits
+651: Reduce the mango into small pieces
+652: Season the mango
+653: heats pan on hot plate
+654: heats sugar in pan
+655: heats sugar in pan
+656: heats sugar in pan
+657: heats sugar in pan
+658: mix syrup in melted sugar
+659: prepares whisked eggs in blender
+660: pours egg mixture in bowl
+661: prepares ingredients in blender jar
+662: prepare ingredients in blender jar
+663: prepares eggs mixture with mixer
+664: prepares eggs mixture with mixer
+665: declutters kitchen countertop
+666: Organise and arrange kitchen
+667: Prepare Tea
+668: Clean Dish
+669: Grind Grains
+670: Prepare Tea
+671: Grind Grains
+672: Blend MIlk
+673: Grind Coconut
+674: Cut cucumber
+675: Grind Coconut
+676: Grind Coconut
+677: Slice Cucumber
+678: Boil Cucumber
+679: Slice dough
+680: Saute onions
+681: Saute dough
+682: Saute Dough
+683: Prepare Stew
+684: Saute Dough in pan
+685: Serve Milk in bowl
+686: Drain Water from grains into bowl
+687: Boil Cucumber
+688: Serve Stir fried Dough
+689: Serve Food
+690: Arrange kitchen utensils
+691: Clean Dishes
+692: Organise Counter top
+693: Boil Food
+694: Saute Batter in pan
+695: Reduce Water in food
+696: Prepares ingredients
+697: prepare garlic
+698: prepare chilli pepper
+699: prepare rice
+700: clean kitchen
+701: serve rice
+702: prepare ginger
+703: prepare vegetable soup
+704: prepare plums
+705: prepare vegetable soup
+706: prepare plums
+707: sort spices
+708: prepapre vegetable soup
+709: declutter kitchen countertop
+710: wrap rice in plastic bag
+711: dry kitchen equipments
+712: declutter kitchen countertop
+713: clean kitchen equipments
+714: set table
+715: Get the ingredient
+716: Measure the flour into the bowl
+717: Mix the ingredients in the bowl with chop stick
+718: Knead the dough with hands
+719: Clear items from the countertop
+720: Knead the dough with hands
+721: Grease the dough with cooking oil
+722: Proof the dough to rise
+723: Arrange items on the countertop
+724: Clean the countertop with napkin
+725: Slice spring onions with knife
+726: Add ingredient to the pot
+727: Make roux in the pot
+728: Slice the carrot
+729: Fry egg in the pan
+730: Dice the bell pepper
+731: weighs seeds on weighing scale
+732: prepares seeds mixture in pot
+733: Piping the batter on the mat
+734: Cleaning the pipping bag
+735: Adding onions to the pan
+736: Peeling the outer layer of potatoes
+737: Dicing the potatoes
+738: Adding ingredients to the vegetables
+739: Peeling the outer skin of the carrot
+740: Adding carrots in the pan
+741: Slicing the broccoli
+742: Disposing the ginger on the tissue
+743: Dicing the garlic
+744: Adding broccoli to the vegetables sauce
+745: Slicing the red chilli pepper
+746: Preparing to remove the baked vegetables in the oven
+747: OTHER
+748: Adding ingredients into a bowl
+749: Scaling the rice
+750: Adding ingredients into the vegetable sauce
+751: Adding ingredients to the vegetable sauce
+752: Checking the baked vegetables
+753: Adding ingredients to the vegetable sauce
+754: Adding ingredients to the vegetable sauce
+755: Checking the seasonings of the vegetable sauce
+756: Removing the baked vegetables from the oven
+757: Boil water
+758: cook the fish fillet in the boiling water
+759: cook the lettuce with the fish fillet
+760: Dice the pumpkin into smaller sizes
+761: Prepare the meat
+762: Dice vegetables into smaller sizes
+763: Add spice to the meat
+764: Prepare the meat
+765: Dice the vegetable into smaller sizes
+766: Add ginger into the meat
+767: scoop the vegetable
+768: clear the room
+769: Heat a skillet
+770: Prepare the egg mixture
+771: Cook egg mixture
+772: Make stir fry
+773: Stir fry the vegetables
+774: Stir fry the vegetables
+775: Adjust the heat of the cooker
+776: Prepares pasta
+777: Prepares pasta
+778: Arranges kitchen
+779: Prepares sauce
+780: Prepares sauce
+781: cooks pasta on cooking gas
+782: prepares pasta in sauce
+783: serves pasta on plate
+784: declutters kitchen countertop
+785: serves bread on plate
+786: prepare lemon juice
+787: prepares hot chocolate
+788: prepares flour in bowl
+789: weighs butter on scale
+790: prepares dough in bowl
+791: prepares hot chocolate
+792: prepares flour in bowl
+793: prepares eggs in jug
+794: weighs butter on scale
+795: Blends grated coconut in a blender
+796: Grates coconut with a grater
+797: Make dough
+798: Stir fry ingredients
+799: Clean gas cooker
+800: Stir fry puff rice
+801: Boil puff rice
+802: Peel garlic
+803: Pluck leaves
+804: Check flour in a dough mixer
+805: Stir puffed rice
+806: Stirfry puffed rice
+807: Roll dough into a pot
+808: Stirfry puffed rice in the pan
+809: Boil dough
+810: Clean kitchen
+811: Make puffed rice
+812: Arrange dishes
+813: Make puffed rice
+814: Serve fried puffed rice in a bowl
+815: Clean kitchen tables
+816: Pour batter in a bowl
+817: Scrape batter in the dough mixer
+818: Sets ingredients on a kitchen slab
+819: Making stir-fry
+820: Making Stir-Fry
+821: Making stir-fried
+822: Reduce radish to thin slices with a knife.
+823: Reduce radish to thin slices with a knife.
+824: Debud the green peas
+825: Reduce the green peas to thin slices.
+826: Reduce the garlic to smaller sizes.
+827: Clean out the kitchen.
+828: separate dirt from the flour with a sieve.
+829: Start up the ground stove.
+830: Open nuts
+831: Cut lettuce
+832: Boil meat in a pan
+833: Mix salad ingredients
+834: Mix salad ingredients
+835: Mix salad ingredients
+836: Add meat to salad ingredients
+837: Prepare egg.
+838: Prepare egg.
+839: Heat pans
+840: Organise/Arrange cooking utensil and ingredient
+841: Saute butter in Heated pan.
+842: Saute butter in Heated pan.
+843: Saute Bread slice in pans
+844: Warm Milk Drink
+845: Saute Bread slice in pans
+846: Fry Egg
+847: Fry Egg
+848: Saute corned beef
+849: Fry Egg
+850: Fry Egg
+851: Serve Egg
+852: Organise and clean kitchen
+853: Stir the ingredients in the pan
+854: Stir the ingredients in the pan
+855: Add zucchini to ingredients
+856: Stir the ingredients in the pan
+857: Turn off cooker
+858: Add spices to the diced potato
+859: Prepare potato
+860: Bake the diced potato in the oven
+861: remove the corn from the cob
+862: remove the corn from the cob
+863: remove the corn from the cob
+864: remove the corn from the cob
+865: remove the corn from the cob
+866: remove the corn from the cob
+867: Roast the sausages in the oven
+868: Prepare soapy mixture in a bowl
+869: Clean knife
+870: Cut onions
+871: Heat a pan
+872: Stir onions in the pan
+873: Add balsamic vinegar to the sliced onions
+874: Add redcurrant jelly to the mixture in the pan
+875: Roast the sausages in the oven
+876: Wash scissors in the soapy mixture in the bowl
+877: Continue to stir the mixture in the pan over medium heat
+878: Prepare Spices.
+879: Add beans to the boiling corn stew.
+880: Prepare tea.
+881: Cook the rice.
+882: Arrange the kitchen utensils.
+883: Cook the rice.
+884: Cook the corn stew.
+885: Cook the corn stew.
+886: Cook the corn stew.
+887: Boil the potatoes.
+888: Cook the corn stew.
+889: Add the spices to the corn stew.
+890: Serve the rice in a tray.
+891: Prepare the ingredients.
+892: Arrange the kitchen area.
+893: Bowl the milk on low heat.
+894: Clean the floor.
+895: Make mashed potatoes.
+896: Arrange the kitchen area.
+897: Boil water in a pot
+898: Remove nodes from the lettuce
+899: Add dice bell pepper to the container
+900: Add the diced cucumber to the container
+901: Add diced onions to the container
+902: Wash the sieve
+903: Set the boiled potato on the tray
+904: Bake the boiled potato in the oven
+905: Bake the steaks in the oven
+906: Wash fork
+907: Microwave the beans
+908: Gather ingredients for salad
+909: Prepare cucumber for salad
+910: Prepare lettuce for salad
+911: Prepare tomato for salad
+912: Prepare potato for salad
+913: Dice onion
+914: Cook butternut squash over medium heat
+915: Prepare pastry ingredients
+916: Mix the pastry ingredients with salt
+917: Blend pastry ingredients
+918: Blend the boiled butternut squash with the pastry ingredients
+919: Blend the boiled potatoes with the butternut squash mixture
+920: Blend the butternut squash mixture with spices
+921: Blend the butternut squash mixture with olive oil
+922: Blend the butternut squash mixture with flour
+923: Blend the butternut squash mixture with cashew
+924: Blend the butternut squash mixture with chickpeas
+925: Blend the butternut squash mixture
+926: Bake the butternut squash mixture
+927: Chop onions
+928: Stir the chopped onions and the minced garlic in the saucepan
+929: Stir the chopped onions and the minced garlic in the saucepan
+930: Add scented leaves to the chopped onions and the minced garlic in the saucepan
+931: Bake the butternut squash mixture
+932: Pour canned chopped tomatoes into the saucepan
+933: Add vinegar to the tomato mixture in the saucepan
+934: Bake butternut squash cookie
+935: Blend the butternut squash mixture
+936: Blend the butternut squash mixture
+937: Blend the butternut squash mixture
+938: Bake the butternut squash mixture on the baking board
+939: Serve butternut squash cookies
+940: Bake the butternut squash mixture on the baking board
+941: Bake butternut squash cookie
+942: Serve butternut squash cookies
+943: Bake the butternut squash cookie on the baking board
+944: Bake the butternut squash cookie on the baking tray
+945: Serve the lettuce on a plate
+946: Add spices to the sliced lettuce on the plate
+947: Stir sliced lettuce on the plate
+948: Serve butternut squash cookies
+949: slices Dandelion vegetable.
+950: Cook Dandelion In pot.
+951: Prepare the Brussel sprout
+952: Bake the Brussel sprouts in the oven
+953: Prepare turkey.
+954: stir ingredient in pan
+955: stir ingredient in pan
+956: stir ingredient in pan
+957: stir ingredient in pan
+958: stir ingredient in pan
+959: take out sausage from oven
+960: stir ingredient in pan
+961: Flattering the dough
+962: Adding ingredients into the flattened dough
+963: Folding the dough into a round layered
+964: Placing the round layerd dough on the baking tray
+965: Preparing the baking tray
+966: Flattering the dough
+967: Adding ingredients on the flattened dough
+968: Folding the dough into a round layered
+969: Placing the dough on the prepared baking tray
+970: Flattering the dough
+971: Adding ingredients on the flattened dough
+972: Folding the dough into a round layered
+973: Flattering the round layered dough on the baking paper
+974: Flattering the dough
+975: Adding ingredients on the flattened dough
+976: Folding the dough into a round layered
+977: Flattering the round layered dough
+978: Oiling the dough
+979: Baking the dough in the oven
+980: Toast bread
+981: Crack eggs
+982: Beat egg with chopsticks
+983: Clean wall
+984: Make omelette
+985: Serve  omelette
+986: Mould pie
+987: boil veggies
+988: heats water in pot
+989: stores reminant noodles
+990: opens noodles seasonings
+991: declutters kitchen countertop
+992: adds noodles seasoning in pot
+993: cooks noodles in pot
+994: declutters kitchen countertop
+995: Stir fries onion
+996: Stir fries onion
+997: Stir fries ingredients
+998: flatten dough
+999: cook dough until done
+1000: flatten dough
+1001: cook dough until done
+1002: flatten dough
+1003: cook dough until done
+1004: flatten dough
+1005: cook dough until done
+1006: flatten dough
+1007: cook dough until done
+1008: flatten dough
+1009: cook dough until done
+1010: cook dough until done
+1011: flatten dough
+1012: add salt to lentils
+1013: place broth on stove
+1014: Wash rice
+1015: Peel corn
+1016: Boil rice and corn
+1017: Cleans sink
+1018: Prepare jollof rice
+1019: Prepare jollof rice
+1020: Stir fry vegetables
+1021: Prepare doughball stir fry
+1022: Prepare egg fried rice
+1023: Prepare egg fried rice
+1024: Prepare egg fried rice
+1025: Prepare egg fried rice
+1026: Prepare egg fried rice
+1027: Stir fry vegetables
+1028: Prepare doughball stir fry
+1029: Prepare doughball stir fry
+1030: Add oil to hot water in the pan
+1031: Add ingredients to the noodles soup
+1032: Cook the noodles soup with the eggs
+1033: Add ingredients to the noodles soup
+1034: Add black pepper to the noodles soup
+1035: Warm the sausage with the microwave
+1036: Season meat
+1037: Heat skillet
+1038: Sear meat
+1039: Serve meat
+1040: prepares garlic on chopping board
+1041: dices onions on chopping board
+1042: prepares bell pepper on chopping board
+1043: prepares carrot
+1044: declutter kitchen countertop
+1045: pours green lentils in sieve
+1046: prepares diced onions in pot
+1047: prepares green lentils in pot
+1048: prepares green lentils soup in pot
+1049: cook green lentils soup in pot
+1050: prepares green lentils soup in pot
+1051: declutter kitchen countertop
+1052: prepares green lentils soup in pot
+1053: add icing paste to dough
+1054: add icing paste to dough
+1055: add icing paste to dough
+1056: add icing paste to dough
+1057: add icing paste to dough
+1058: add icing paste to dough
+1059: add icing paste to dough
+1060: add icing paste to dough
+1061: coats chicken with flour
+1062: deep fries chicken
+1063: prepares chicken sauce
+1064: prepares chicken sauce
+1065: prepares chicken sauce
+1066: prepares chicken sauce
+1067: declutter kitchen countertop
+1068: Heating the skillet
+1069: Adding seasonings to the meat
+1070: Adding lemon juice to the sauce
+1071: Trashing the waste bin
+1072: slice tomatoes
+1073: slice tomatoes
+1074: slice onions
+1075: slice green peas
+1076: dice green peas
+1077: fetch for ingredients
+1078: preparing an onion
+1079: preparing ginger
+1080: frying the onion
+1081: preparing a  red pepper
+1082: preparing the mushroom
+1083: cooking the soup
+1084: boiling rice
+1085: preparing garlic
+1086: frying the vegetables
+1087: frying the vegetables
+1088: frying the vegetables
+1089: parboiling the rice
+1090: cooking the soup
+1091: Roast fish fillet in an oven.
+1092: Prepare green peas.
+1093: Prepare green peas.
+1094: Prepare green peas.
+1095: prepare coffee
+1096: prepare oatmeal
+1097: prepare coffee
+1098: check oatmeal
+1099: prepare oatmeal
+1100: Cut vegetable
+1101: Cut peas
+1102: Apply mud to bottom of pot
+1103: Prepare fire
+1104: Fetch water from tap
+1105: Fetch water in pot
+1106: Fry flatbread
+1107: Prepare dough for flatbread
+1108: Fry flatbread
+1109: Prepare dough for flatbread
+1110: Fry flatbread
+1111: Prepare dough for flatbread
+1112: Fry flatbread
+1113: Prepare dough for flatbread
+1114: Fry flatbread
+1115: Prepare dough for flatbread
+1116: Fry flatbread
+1117: Prepare dough for flatbread
+1118: Fry flatbread
+1119: Prepare dough for flatbread
+1120: Fry flatbread
+1121: Prepare dough for flatbread
+1122: Fry flatbread
+1123: Prepare dough for flatbread
+1124: Fry flatbread
+1125: Prepare dough for flatbread
+1126: Fry flatbread
+1127: Prepare dough for flatbread
+1128: Fry dough
+1129: Prepare dough for flatbread
+1130: Fry flatbread
+1131: Prepare dough for flatbread
+1132: cook rice
+1133: dice onions
+1134: pipe pattern on wood
+1135: pipe pattern on wood
+1136: cleaning the cooking utensils
+1137: fetching water
+1138: coating the pot with charcoal dust
+1139: boiling water
+1140: cleaning the cooking utensils
+1141: prepare vegetable
+1142: Prepare Garlic
+1143: Prepare the vegetable
+1144: Cook vegetable
+1145: Prepare Sugar snaps
+1146: Blend the granola seeds
+1147: Prepare butter
+1148: Break egg into a plate
+1149: Mix the granola
+1150: Prepare the granola in the baking pan
+1151: Clear the kitchen cabinet area
+1152: Dice vegetables into smaller sizes
+1153: Dice Mushroom into smaller sizes
+1154: Prepare Garlic
+1155: Prepare onions
+1156: Stir fry the ingredients
+1157: Stir fry the vegetabke
+1158: Add spices to the stir fry vegetable
+1159: Add spices to the tofu in the blender
+1160: Blend the tofu
+1161: Prepares cooking ingredients
+1162: Wash pot
+1163: Cooks
+1164: Washes cup
+1165: Fries flatbread
+1166: Fills dough with mashed potatoes
+1167: Fries flatbread
+1168: Fills dough with mashed potatoes
+1169: Fries flatbread
+1170: Prepares dough
+1171: Fries flatbread
+1172: Prepares dough for flatbread
+1173: Fries flatbread
+1174: Prepares dough for flatbread
+1175: Fries flatbread
+1176: Prepares dough for flatbread
+1177: Fries flatbread
+1178: Prepares dough for flatbread
+1179: Fries flatbread
+1180: Prepares dough for flatbread
+1181: Fries flatbread
+1182: Prepares dough for flatbread
+1183: Fries flatbread
+1184: Prepares dough for flatbread
+1185: Cuts meat with knife
+1186: Seasons meat
+1187: Prepares broccoli
+1188: Disposes dirt in trashcan
+1189: Arranges countertop
+1190: Washes dishes
+1191: Prepare potato.
+1192: Prepare egg.
+1193: Prepare egg.
+1194: Add seasoning.
+1195: Prepare eggplant
+1196: Prepares broccoli
+1197: Boils water in an electric kettle
+1198: Roasts red bell peppers
+1199: Mash garlic in the pot
+1200: Prepares ingredients
+1201: Makes salad
+1202: Prepares ingredients
+1203: Stir-fries mushroom
+1204: Makes salad
+1205: Makes broccoli-mushroom sauce
+1206: Stirs broccoli-mushroom sauce
+1207: Mixes pasta with broccoli and mushroom sauce
+1208: Serves pasta
+1209: Add water to the soup
+1210: Cook the soup with the potato
+1211: Mixing arborio rice with the sauce
+1212: Mixing yeast extract to the risotto mixture
+1213: Mixing crushed tomato in the risotto mixture
+1214: Mixing minced meat to risotto mixture
+1215: Mixing tomato paste to the risotto mixture
+1216: Preparing tomatoes
+1217: Mixing milk with the risotto mixture
+1218: Mixing ingredients with the diced tomatoes
+1219: Mixing milk with the risotto mixture
+1220: Boils water in an electric kettle
+1221: Prepares the ingredients
+1222: Mixes chicken stir-fried ingredients
+1223: Makes chicken stir-fried
+1224: Makes chicken stir-fried
+1225: Makes chicken stir-fried
+1226: Makes chicken stir-fried
+1227: Measures sweet corn in a measuring cup
+1228: Makes stir-fry noodles
+1229: Washes and arranges dishes
+1230: Cleans Kitchen
+1231: Flatten dough.
+1232: heat butter
+1233: make pan seared salmon
+1234: prepare egg
+1235: prepare egg salad
+1236: pan sear pork
+1237: make pan seared meal
+1238: make egg salad
+1239: garnish pan seared dish
+1240: garnish pan seared dish
+1241: garnish pan seared dish
+1242: preparing the radish vegetable
+1243: seasoning the radish vegetable
+1244: preparing the green pepper
+1245: preparing the garlic
+1246: boiling the rice
+1247: seasoning the radish
+1248: preparing the condiments
+1249: frying the vegetable in oil
+1250: frying the vegetable in the oil
+1251: frying the vegetable in the oil
+1252: cleaning the pan
+1253: frying the vegetable
+1254: Prepare the melon
+1255: Prepare the zucchini
+1256: Prepare the coconut
+1257: Put the vegetable bowl on the cooker
+1258: Cook the vegetable with spices
+1259: make pancake
+1260: Marinates the chicken in a bowl.
+1261: Organizes the countertop.
+1262: Prepares the soup in a pot.
+1263: Organizes the kitchen.
+1264: Whisk the egg in a bowl.
+1265: Organizes the kitchen.
+1266: Organizes the ingredients on the countertop.
+1267: Makes the batter.
+1268: Make the batter.
+1269: Prepares the soup in a pot.
+1270: Prepares the soup in a pot.
+1271: Makes the pancake in the pan.
+1272: mix dough with water
+1273: knead dough
+1274: flatten dough
+1275: cook flat bread
+1276: flatten dough
+1277: Stir fry ingredients
+1278: Add seasonings into the ingredients
+1279: Prepare ingredient
+1280: Prepare Rice
+1281: Prepare rice
+1282: Cook golden lemon
+1283: Clear the cabinet
+1284: Prepare coconut milk
+1285: Prepare custard
+1286: Prepare ingredients
+1287: Dish the ingredients
+1288: Prepare tomatillo salsa
+1289: Prepare tomatillo salsa
+1290: Prepare ingredients for taco
+1291: Microwave shredded meat
+1292: Prepare taco
+1293: Prepare taco
+1294: prepares vegetables in pot
+1295: roast egg plant slices in pre-heated oven
+1296: add ingredients to blender
+1297: add ingredients to blender
+1298: roast spice in pan
+1299: roast spice in pan
+1300: prepare carrot
+1301: add grated carrot to bowl
+1302: process ingredients in blender
+1303: add diced bell pepper to bowl
+1304: add sliced onion to bowl
+1305: add chopped purple cabbage to bowl
+1306: add diced tomatoes to bowl
+1307: prepare tahini
+1308: bake hummus balls
+1309: slice cheese
+1310: Cook the sauce
+1311: Flip the chakli snack to fry the other side
+1312: Transfer chakli snack from stainless bowl to tray to cool
+1313: Flip the chakli snack to fry the other side
+1314: Transfer chakli snack from stainless bowl to tray to cool
+1315: Flip the chakli snack to fry the other side
+1316: roast cherry tomatoes in oven
+1317: boil water in a pan
+1318: prepare ingredients
+1319: arrange utensils
+1320: Form spirals from dough
+1321: Form spirals from dough
+1322: grind wheat
+1323: Grind Ingredient
+1324: Grind Ingredient
+1325: Grind Ingredient
+1326: Grind Ingredient
+1327: Grind Ingredient
+1328: Grind Ingredient
+1329: Grind Ingredient
+1330: Grind Ingredient
+1331: Grind Ingredient
+1332: Grind Ingredient
+1333: Grind Ingredient
+1334: Grind Ingredient
+1335: Grind Ingredient
+1336: Grind Ingredient
+1337: Grind Ingredient
+1338: Grind Ingredient
+1339: Grind Ingredient
+1340: Prepare noodles
+1341: Cook the noodles
+1342: Add spice to the noodles
+1343: Dish the noodles
+1344: toast bread in a toaster
+1345: pour the crushed coriander seeds from the mortar into the newspaper on the floor
+1346: fetch for a spice container
+1347: Fries the peas in a pan.
+1348: Boils the pasta in the pot.
+1349: boils the pasta in the pot.
+1350: Serves the pasta and peas in a dinner ware.
+1351: add spices into pot
+1352: add rice to pot on stovetop
+1353: stir fry ingredients
+1354: stir-fry ingredients
+1355: knead flour
+1356: add ingredients into pot
+1357: Prepares the sauce in a pan
+1358: Prepares stir fry rice in the pan.
+1359: Washes the dishes in the sink.
+1360: Prepares the ingredients..
+1361: Cooks the ingredients in a pot
+1362: Prepares the rice in a pot.
+1363: Prepares the ingredients
+1364: Prepares the pancakes in the pan.
+1365: Prepares the pancakes in the pan.
+1366: Prepares the pancakes in the pan.
+1367: Prepares the soup.
+1368: Prepares the pancakes in the pan.
+1369: Prepares the pancakes in the pan.
+1370: Prepares the pancakes in the pan
+1371: Prepares the pancakes in the pan
+1372: Clean the pan
+1373: Heat the pan
+1374: Warm corndogs in the microwave
+1375: Prepares Avocado
+1376: Adds ingredients to the mashed Avocado
+1377: Toast some slices of sandwich bread
+1378: Serves vegetables in a bowl
+1379: prepare brussels sprouts
+1380: heat pan
+1381: slice sage into smaller pieces
+1382: add ingredients to the pan
+1383: add salt to the pan
+1384: stir fry the walnuts and sage
+1385: stir fry the walnuts and sage
+1386: stir fry the walnuts and sage
+1387: stir fry the walnuts and sage
+1388: serve the browned butter walnuts
+1389: saute garlic
+1390: saute garlic
+1391: add chili flakes to pan
+1392: add goat cheese to pan
+1393: Prepare egg mixture.
+1394: Prepare meal.
+1395: Arrange utensils.
+1396: Season steak.
+1397: add butter to the flour
+1398: mix flour and the butter
+1399: operate phone
+1400: mix flour and the butter
+1401: add egg to the dough
+1402: knead dough
+1403: refrigerate the dough
+1404: heat the pot on the cooker
+1405: add yoghurt to the pot
+1406: wash kitchen utensils
+1407: put butter in a bowl
+1408: whisk butter
+1409: mash butter
+1410: stir yoghurt
+1411: refrigerate excess butter
+1412: add condensed milk to the cheese
+1413: trash the tin
+1414: Saute chicken stir fry in frying pan
+1415: blend rice
+1416: pipe pastry mix
+1417: pipe pastry mix
+1418: pipe pastry mix
+1419: Add fruits in the blender
+1420: Add strawberry yoghurt
+1421: Add powdered milk to the fruits
+1422: Organize smoothie ingredients
+1423: Peel the outer skin of the carrots
+1424: Prepare the onion
+1425: Pouring vegetables into the pan
+1426: Adding salt to the ingredients
+1427: Adding boiled rice to the vegetable sauce
+1428: Adding spice to the fried rice
+1429: Serve pasta.
+1430: making fire with firewood
+1431: Add salt to the carrot in the pot
+1432: Cook the corned beef with the ingredients in the pot
+1433: Prepare dumplings with ingredient
+1434: Prepare dumplings with ingredient
+1435: Pipes the dough on the mat.
+1436: Pipes the dough on the mat
+1437: Set a rice cooker on a countertop
+1438: Cook rice in the rice cooker
+1439: Add salt to the rice
+1440: Set a pot on a scale
+1441: Add ingredients to the pot
+1442: Serve the rice in plates
+1443: Serve the rice in plates
+1444: Add crunched garlic to the pot
+1445: Arrange the scale
+1446: Add water to the corn flour
+1447: Thicken the sauce with the corn flour mixture
+1448: Serve the sauce in the bowl
+1449: Boil water in an electric jug
+1450: Prepares the sauce
+1451: Checks the pot
+1452: Serves Pasta
+1453: Prepares the veggies
+1454: Prepares the lentils soup
+1455: Prepares the lentils soup
+1456: Prepares the lentils soup.
+1457: Prepares the lentils soup.
+1458: Prepare onion.
+1459: Peel garlic.
+1460: Slice garlic.
+1461: Add ingredients to pan.
+1462: Add ingredients to pan.
+1463: Add meat to mixture
+1464: Stir fry the sauce
+1465: Stir fry the sauce
+1466: Organize the kitchen cabinet area
+1467: create flattened circles of dough
+1468: Boil water
+1469: Prepare Onion
+1470: Prepare vegetables soup
+1471: Prepare Potato
+1472: Prepare vegetable soup
+1473: Prepare vegetable soup
+1474: Prepare rice
+1475: Clean kitchen cabinet
+1476: Measure ingredients
+1477: Prepare vegetable soup
+1478: Prepare pickle flakes
+1479: Saute pickle flakes
+1480: Add dry ingredients
+1481: Prepare rice
+1482: Prepare vegetable soup
+1483: Measure cooking cream
+1484: Clean kitchen cabinet
+1485: Prepare vegetable soup
+1486: Serve Vegetable soup with rice
+1487: Add water to the pan
+1488: Clear the countertop
+1489: Boil potatoes
+1490: Boil Milk in pot
+1491: seasoning the eggs
+1492: serving the sandwich
+1493: Add tofu to the pan
+1494: Add salt to the tofu in the pan
+1495: Clean a countertop
+1496: Stir fry the mushroom in the pan
+1497: Stir fry the tofu in the pan
+1498: Operate devices
+1499: Operate the devices
+1500: Stir fry the tofu in the pan
+1501: Boil chickpeas in a pot
+1502: Heating the skillet
+1503: Mixing seasonings with the sauce
+1504: Adding diced tomatoes to the sauce
+1505: Mixing spice with the sauce
+1506: Mixing seasonings with the sauce
+1507: Mixing pasta with the sauce
+1508: Boil water in pot.
+1509: flatten dough in dough sheeter.
+1510: Prepare dough.
+1511: Prepares dough
+1512: Prepares food
+1513: Cut Irish potato
+1514: Arrange vegetables
+1515: Cut spinach vegetable
+1516: Cut Irish potato
+1517: Cut pointed gourd
+1518: Cut Irish potato
+1519: Arrange vegetables in a bag
+1520: Prepare yam
+1521: Prepare coconut
+1522: sterilize the pot with hot water
+1523: Boil water in a pot
+1524: Blend pepper with coconut
+1525: add seasonings to the water on the gas cooker
+1526: boil the yam on the gas cooker
+1527: Sort walnut kernels from the shells in separate bowls
+1528: Prepare rice
+1529: Preparer Chicken
+1530: check rice
+1531: heat broccoli
+1532: Prepare chicken.
+1533: Pan sear fish in a skillet
+1534: Add vegetable mixture to a sauce pan
+1535: Mold the dough
+1536: Mold the dough
+1537: Clean dishes
+1538: Mix Dough in bowl
+1539: Wrap dough
+1540: makes the fried eggs in a pan
+1541: Makes the fried egg in a pan.
+1542: Mix the ingredients in a bowl.
+1543: Checks the fried egg in the pan
+1544: Mixes the ingredients in a bowl.
+1545: pours the batter in the pan.
+1546: Dice Turmeric
+1547: Making batter
+1548: Gather ingredients for pancake
+1549: Prepare pancake
+1550: Arrange countertop
+1551: Grease pan on cooker
+1552: Clean kitchen
+1553: Prepare pancakes
+1554: Prepare batter for pancake
+1555: Prepare pancake
+1556: Prepare pancake
+1557: Stir fry vegetables in a pan
+1558: Microwave the peanut butter
+1559: Stir fry the Ingredients
+1560: Prepare the vegetable
+1561: Prepare egg
+1562: Clean the pan
+1563: Heat the skillet
+1564: Clean the chopping board
+1565: Prepares the Mushroom
+1566: Measure rice into a bowl
+1567: Prepare rice
+1568: Prepare minced meat
+1569: Clean the bowl
+1570: Cut cheese into half
+1571: Clean napkin
+1572: Saute carrot in a pan
+1573: Saute vegetables in pan
+1574: Saute green leafy vegetable in pan
+1575: Saute vegetables in pan
+1576: Saute green leafy vegetable in pan
+1577: Saute green leafy vegetable in pan
+1578: Cook vegetable soup
+1579: Cook vegetable soup
+1580: Saute vegetables in pan
+1581: Serve sauteed vegetables
+1582: Saute sliced garlic in pan
+1583: Saute vegetables in pan
+1584: Serves vegetables into pot of rice
+1585: Make vegetable rice
+1586: Make murukku pastry
+1587: Make murukku pastry
+1588: Make murukku pastry
+1589: Make murukku pastry
+1590: Make murukku pastry
+1591: Make murukku pastry
+1592: Make murukku pastry
+1593: Make murukku pastry
+1594: Make murukku pastry
+1595: Make murukku pastry
+1596: Make murukku pastry
+1597: Make murukku pastry
+1598: Make murukku pastry
+1599: Make murukku pastry
+1600: Make murukku pastry
+1601: Make murukku pastry
+1602: Make murukku pastry
+1603: Make murukku pastry
+1604: Make murukku pastry
+1605: Make murukku pastry
+1606: Make murukku pastry
+1607: Make murukku pastry
+1608: Make murukku pastry
+1609: Make murukku pastry
+1610: Make murukku pastry
+1611: Peel the skin of the potatoes
+1612: Roast the cherry tomatoes
+1613: Peel the skin off the potatoes
+1614: Dice a squash
+1615: Roast the squash
+1616: Roast the asparagus
+1617: Clean kitchen items
+1618: Boil potatoes
+1619: Dice cheese
+1620: Roast basil leaves
+1621: Slice the garlic
+1622: Add garlic to the squash
+1623: Organize kitchen items
+1624: Chop beetroots
+1625: Inspect the asparagus and squash in the oven
+1626: Peel the beetroots
+1627: Prepare beetroots
+1628: Roast beetroots in the oven
+1629: Inspect ingredients in the oven
+1630: Mash the potatoes
+1631: Knead the potatoes into dough
+1632: Prepare dough
+1633: Prepare dough
+1634: Organize ingredients
+1635: Arrange the ingredients
+1636: Fry sauce in a pan
+1637: Fry the ingredients in the sauce
+1638: Fry the sauce in a pan
+1639: Mix ginger to the flour paste
+1640: Mix chia seeds to the flour paste
+1641: Mix pepper flakes to the flour paste
+1642: Mix salt to the flour paste
+1643: Clean dish
+1644: Lay the filo pastry sheets on a damp towel
+1645: Stir fry leek over medium heat
+1646: Add seasonings to the leek
+1647: Boil water in an electric jug
+1648: Add garlic to the leek
+1649: Cook sliced potatoes over medium heat
+1650: Prepare mustard and honey sauce
+1651: Flatten flatbread in nylon with a tortilla press
+1652: slices carrot into small pieces
+1653: slices apple
+1654: adds shredded beef
+1655: Shape lentil batter on a mat
+1656: Shape lentil batter on the mat
+1657: Shape lentil batter on the mat
+1658: Shape lentil batter on the mat
+1659: Shape lentil batter on the mat
+1660: Shape lentil batter on the mat
+1661: Shape lentil batter on the mat
+1662: Shape lentil batter on the mat
+1663: Shape lentil batter on the mat
+1664: Prepare lentil batter
+1665: Mix lentil batter
+1666: Shape lentil batter on the mat
+1667: Shape lentil batter on the mat
+1668: Shape lentil batter on the mat
+1669: Shape lentil batter on the mat
+1670: Shape lentil batter on the mat
+1671: Shape lentil batter on the mat
+1672: Shape lentil batter on the mat
+1673: Shape lentil batter on the mat
+1674: Shape lentil batter on the mat
+1675: Prepare lentil batter
+1676: Mix lentil batter
+1677: Shape lentil batter on the mat
+1678: Shape lentil batter on the mat
+1679: Shape lentil batter on the mat
+1680: Shape lentil batter on the mat
+1681: Shape lentil batter on the mat
+1682: Shape lentil batter on the mat
+1683: Shape lentil batter on the mat
+1684: Shape lentil batter on the mat
+1685: Shape lentil batter on the mat
+1686: gathers vegetables in sieve
+1687: prepares cabbage in bowl
+1688: washes vegetables in sieve
+1689: prepares salad ingredients
+1690: prepares salad cream
+1691: disposes flower
+1692: toasts bread
+1693: gathers ingredients
+1694: cut onion on chopping board
+1695: heats oil in pot
+1696: prepares onion in pot
+1697: heat water in kettle
+1698: prepare sauce in pot
+1699: Slices leafy green vegetables
+1700: Slices leafy green vegetables
+1701: Kneads dough
+1702: Molds dough
+1703: Molds dough
+1704: Molds dough
+1705: Molds dough
+1706: Molds dough
+1707: Molds dough
+1708: Molds dough
+1709: Molds dough
+1710: Molds dough
+1711: Molds dough
+1712: Molds dough
+1713: Molds dough
+1714: Cooks vegetable
+1715: Serves flatbread with french fries
+1716: Molds dough
+1717: Molds dough
+1718: Molds dough
+1719: Molds dough
+1720: Prepares to sew trouser
+1721: Slice pomegranate fruit into the bowl with the knife
+1722: Mixes seasoning to pomegranate seeds
+1723: prepare ingredients
+1724: prepare the fish
+1725: cook broccoli
+1726: saute the broccoli
+1727: simmer the broccoli
+1728: simmer the broccoli
+1729: sear the fish
+1730: simmer broccoli
+1731: sear fish
+1732: serve broccoli
+1733: Lays out Bori on local mat
+1734: Lays out Bori on local mat
+1735: Lays out Bori on local mat
+1736: Dice habanero on a chopping board
+1737: Dice tomatoes on the chopping board
+1738: Add onion to the dice tomato in the bowl
+1739: Add diced tomatoes to the bowl
+1740: Add diced chili pepper to the tomatoes in the bowl
+1741: Serve the food on a dining table
+1742: Make dog food
+1743: Serves macaroni in a bowl
+1744: Rubs syrup on chicken
+1745: Peel the mango
+1746: Peel the mango
+1747: Peel the mango
+1748: Peel the mango
+1749: Peel the mango
+1750: Peel the mango
+1751: Peel the mango
+1752: Cut the mango into small pieces
+1753: Cut the mango into small pieces
+1754: Cut the mango into small pieces
+1755: Cut the mango into small pieces
+1756: Cut the mango into small pieces
+1757: Pour the mango slices into the bowl
+1758: Cut the mango into small pieces
+1759: Cut the mango into small pieces
+1760: Add lemon wine to the amaro in the glass
+1761: Make ice cubes
+1762: Cooks the beef sauce
+1763: Cooks the beef sauce.
+1764: Stir fry the veggies in the pan.
+1765: Places some items in the dish washer.
+1766: Cooks the noodles.
+1767: Serves noodles in the bowl
+1768: Stir fry noodles in the pan
+1769: cooks the noodles.
+1770: Remove garlic peel
+1771: Stir-fries ingredients
+1772: Prepares meat dish
+1773: Prepares meat dish
+1774: Prepares meat dish
+1775: Prepares beef stock
+1776: Prepares meat dish
+1777: Prepares meat dish
+1778: Prepares meat dish
+1779: Organises ingredients and cookware
+1780: Boils water in the electric kettle
+1781: Prepares meat dish
+1782: Fry Ingredients in a pan
+1783: Boil water
+1784: Prepare tea
+1785: Prepare pancake
+1786: Fry ingredient in pan
+1787: knead dough with hands
+1788: Steam Ingredient
+1789: slice onions with knife
+1790: slice onions with knife
+1791: heats oil in pan
+1792: prepares garlic on chopping board
+1793: prepares garlic on chopping board
+1794: chop red chili with knife
+1795: prepares bell pepper on chopping board
+1796: prepare bell pepper on chopping board
+1797: prepares vegetables in pan
+1798: prepares vegetables in pan
+1799: prepares vegetables in pan
+1800: pours tomato sauce in pan
+1801: Remove mango peel
+1802: Remove mango peel
+1803: Remove mango peel
+1804: Remove mango peel
+1805: Dice the potatoes
+1806: Add the potatoes to the boiling water
+1807: Inspect sausage in oven
+1808: Boil potatoes
+1809: Marinate yam
+1810: Clean utensils
+1811: Boils water in a pot
+1812: Boils water in a pot
+1813: Boil egg in an egg cooker
+1814: Prepares noodles
+1815: Stir noodles
+1816: Sieves and seasons noodles
+1817: Boils seasoning
+1818: Stir-fries onions
+1819: Prepares stir-fry
+1820: Prepares stir-fry
+1821: Stir-fries ingredients
+1822: Seasons served noodles
+1823: cooks noodles in pan
+1824: cooks noodles in pan
+1825: stir fries diced chicken in pan
+1826: adds spice to diced chicken
+1827: stir fries diced chicken in pan
+1828: Clearing the kitchen counter top
+1829: Dicing the onions
+1830: Roll out dough into a thin circle
+1831: Roll out dough into a thin circle
+1832: Put the flatbread in a bowl
+1833: Roll out dough into a thin circle
+1834: Put the flatbread in the bowl
+1835: Roll out dough into a thin circle
+1836: Put the flatbread in the bowl
+1837: Roll out dough into a thin circle
+1838: Put the flatbread in the bowl
+1839: Roll out dough into a thin circle
+1840: Put the flatbread in the bowl
+1841: Put the flatbread in the bowl
+1842: Roll out dough into a thin circle
+1843: Roll out dough into a thin circle
+1844: Put the flatbread in the bowl
+1845: Roll out dough into a thin circle
+1846: Put the flatbread in the bowl
+1847: Roll out dough into a thin circle
+1848: Turn the flatbread over
+1849: Roll out dough into a thin circle
+1850: Put the flatbread in the bowl
+1851: Roll out dough into a thin circle
+1852: Cook rice
+1853: Dice the zucchini into cubes
+1854: Dice the zucchini into cubes
+1855: Cook the zucchini
+1856: Prepare the zucchini
+1857: Cook the zucchini
+1858: Prepares the ingredients.
+1859: Grind maize
+1860: Prepare rice
+1861: Clean kitchen pot
+1862: Prepare ingredients
+1863: Prepare coconut sauce
+1864: Prepare coconut sauce
+1865: Prepare coconut sauce
+1866: Prepare stir fried rice
+1867: Stir fry meat in a pot
+1868: Mix sauce with the meat
+1869: Fry eggs in a pan
+1870: Serve the stir fry on the plate
+1871: Serve the stir fry on the plate
+1872: knead though
+1873: Wash sauce pan
+1874: Clean chopsticks
+1875: Cook tortilla soup
+1876: Mix spices into the soup
+1877: Add sweetcorn to the soup
+1878: Cook minced meat
+1879: prepares sauce in pot
+1880: prepares sauce in pot
+1881: prepares sauce in pot
+1882: prepares chickpeas in sauce
+1883: prepares chickpeas sauce in pot
+1884: prepare masala spice in bowl
+1885: prepares chickpeas sauce in pot
+1886: prepares chickpeas sauce in pot
+1887: cleans utensils with cloth
+1888: measure the sugar and water with a scale
+1889: mix the dough in the dough mixing machine
+1890: prepare the leek
+1891: prepare the garlic
+1892: prepare the celery
+1893: add the celery to the beef in the pot
+1894: blend the celery with the blender
+1895: blend the celery with the blender
+1896: prepare the filling
+1897: clean the utensils
+1898: rub the oil on the the steaming pot
+1899: prepare the dumpling wrapper
+1900: seal the filling with the dumpling wrapper
+1901: seal the filling with the dumpling wrapper
+1902: seal the filling with the dumpling wrapper
+1903: seal the filling with the dumpling wrapper
+1904: seal the filling with the dumpling wrapper
+1905: seal the filling with the dumpling wrapper
+1906: seal the filling with the dumpling wrapper
+1907: remove the dough from the dough mixer
+1908: prepare the dumpling wrapper
+1909: seal the filling with the dumpling wrapper
+1910: seal the filling with the dumpling wrapper
+1911: seal the filling with the dumpling wrapper
+1912: seal the filling with the dumpling wrapper
+1913: clean the blender
+1914: Clean utensils
+1915: Prepare puffed rice.
+1916: Chop potatoes
+1917: Grinds pepper
+1918: preparing the batter
+1919: filling the piping bag with the batter
+1920: filling the piping bag with the batter
+1921: preparing the batter
+1922: filling the piping bag with the batter
+1923: filling the piping bag with the batter
+1924: cleaning up
+1925: preparing the mushroom
+1926: preparing a lemon drink
+1927: frying the ingredients
+1928: filling a flatbread
+1929: Chop pepper
+1930: Clean cooking pan
+1931: Heat the pan
+1932: Add ingredients into the pan
+1933: Prepare stir fry vegetabke
+1934: Cool the hot wheat on a sack
+1935: Simmer wheat along with potato in a pot
+1936: Add dry leaves to the stone stove to cook wheat
+1937: serve omelet
+1938: Set up the grill
+1939: Grill the steak
+1940: Grill the steak
+1941: Grill the steak
+1942: Grill the steak
+1943: Grill the steak
+1944: Grill the steak
+1945: Grill the steak
+1946: Dish the grilled steak
+1947: Wash bowl
+1948: Cleans a rug with the tissue
+1949: Prepares green beans
+1950: Stir fry Brussels sprouts in a pan
+1951: Stir fry Brussels sprouts in the pan
+1952: Stir fry the Brussels sprouts in the pan
+1953: Stir fry the Brussels sprouts in the pan
+1954: Prepare rice ramen
+1955: Prepare the rice ramen
+1956: Stir fry the Brussels sprouts in the pan
+1957: Mix sauce with the meat in the pan
+1958: Clean the kitchen utensils
+1959: Pipe pastry mix
+1960: Pipe pastry mix
+1961: Slice the vegetable into smaller sizes
+1962: boil water in a pot
+1963: preparing tea
+1964: prepare meat in oven
+1965: add onions to ingredient in bowl
+1966: add onions to ingredient in bowl
+1967: add tomatoes to ingredients in bowl
+1968: add tomatoes to ingredients in bowl
+1969: add cucumber to ingredients in bowl
+1970: add green bell pepper to ingredients in bowl
+1971: cook spring roll in oven
+1972: add diced cheese to ingredients in bowl
+1973: Prepares sauce
+1974: Prepares sauce
+1975: Prepares Sauce
+1976: Organises kitchen
+1977: Prepares cookware and ingredients for pasta
+1978: Roasts garlic bread in the oven
+1979: Prepares sauce
+1980: gather ingredients and utensil
+1981: heat noodles in microwave
+1982: prepare tomato sauce
+1983: cook rice
+1984: operate phone
+1985: Unspecified
+1986: Unspecified
+1987: Cream hair
+1988: Wash hands in bathroom sink
+1989: Add oil to pan
+1990: Pick seeds from the floor
+1991: Add spices to chicken in pan
+1992: Add oil to pan
+1993: Wash hands in bathroom sink
+1994: Unspecified
+1995: Eat food
+1996: Check the food for doneness
+1997: Put food items in their proper place
+1998: Cut the potatoes into smaller pieces
+1999: Dispose items
+2000: Microwave the evaporated milk
+2001: blend ingredients in juicer
+2002: arrange cooking tools or utensils in kitchen cabinet
+2003: arrange cooking utensils in kitchen cabinet
+2004: arrange cooking utensils in kitchen cabinet
+2005: cook ingredient in microwave
+2006: clean dishes and utensils in kitchen sink
+2007: clean cooking appliances
+2008: Stir fry dish
+2009: Make soup
+2010: Make soup
+2011: Get ingredients from refrigerator
+2012: Gather items for craft
+2013: Sort leaves for craft
+2014: Leaf wrapping
+2015: Leaf  wrapping
+2016: Leaf wrapping
+2017: Leaf wrapping
+2018: Leaf wrapping
+2019: Leaves wrapping
+2020: make apple cheddar salad
+2021: rinse bell pepper
+2022: cut pepper
+2023: slice bell pepper
+2024: Organize ingredients in shelf
+2025: Remove can from shelf
+2026: Prepare dish
+2027: Prepare dish in frying pan
+2028: Serve food on a plate
+2029: Blend the plantain smoothie
+2030: Serve the smoothie
+2031: Cut vegetables
+2032: Unspecified
+2033: Stir fry chopped vegetable mixture in the skillet
+2034: stir fry vegetable mixture
+2035: Unspecified
+2036: Unspecified
+2037: cut vegetables
+2038: heat oil in a skillet over the stove
+2039: Stir fry chopped vegetable mixture in a skillet
+2040: add water to vegetable mixture
+2041: defrost chicken in water
+2042: rinse a pot
+2043: Clean the refrigerator cool drink storage
+2044: Cut carrot
+2045: Cut onion
+2046: cut  green pea
+2047: Remove chili pepper
+2048: set pot on stove top to boil water
+2049: Clean up cooking area
+2050: Add water to pot to boil on stove
+2051: add water to boiling water

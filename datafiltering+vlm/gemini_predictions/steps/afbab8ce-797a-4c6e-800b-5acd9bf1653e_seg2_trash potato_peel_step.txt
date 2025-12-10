@@ -1,0 +1,2 @@
+peel potatoes
+trash potato_peel

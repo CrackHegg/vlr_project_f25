@@ -1,0 +1,6 @@
+open jar
+pour sauce
+close jar
+add salt
+stir food
+cover pot

@@ -1,0 +1,3 @@
+open package
+place bacon in pan
+cook bacon

@@ -1,0 +1,2 @@
+cut pepper
+cook red_bell_pepper

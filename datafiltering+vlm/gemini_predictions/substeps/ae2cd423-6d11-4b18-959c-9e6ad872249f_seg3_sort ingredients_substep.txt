@@ -1,0 +1,7 @@
+open refrigerator
+get bag
+place bag
+get bag
+place bag
+close refrigerator
+get bag

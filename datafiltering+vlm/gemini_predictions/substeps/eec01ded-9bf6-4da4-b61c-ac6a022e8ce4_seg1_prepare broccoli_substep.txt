@@ -1,0 +1,9 @@
+slice broccoli
+put broccoli in steamer
+wash broccoli
+turn on faucet
+rinse broccoli
+turn off faucet
+remove broccoli from sink
+place steamer on stove
+cover steamer

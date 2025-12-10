@@ -1,0 +1,6 @@
+turn_on stove
+pour water into pot
+remove lid from pot
+add broccoli to pot
+replace lid on pot
+turn_off kettle

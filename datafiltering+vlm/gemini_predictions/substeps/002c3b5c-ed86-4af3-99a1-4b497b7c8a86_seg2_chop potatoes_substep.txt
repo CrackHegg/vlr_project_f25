@@ -1,0 +1,5 @@
+slice potato
+transfer potato
+turn_on stove
+slice potato
+transfer potato

@@ -1,0 +1,5 @@
+uncover lid
+get paper_towel
+tear paper_towel
+wipe counter
+discard paper_towel

@@ -1,0 +1,6 @@
+drain fried item
+take_out fried item
+put fried item
+coat fried item
+put knife
+put spoon

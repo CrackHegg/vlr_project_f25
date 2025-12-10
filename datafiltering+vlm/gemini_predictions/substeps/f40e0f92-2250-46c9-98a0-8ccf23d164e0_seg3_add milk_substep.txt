@@ -1,0 +1,26 @@
+THINK
+The user wants a list of substeps from the video in the format {verb} {object}.
+I need to identify all important actions performed and the objects they interact with.
+I must use only the verbs provided in the action bank.
+
+Looking at the video:
+- **0:00-0:04**: A hand is stirring something in a pot with a spoon.
+- **0:04-0:06**: A hand picks up a small carton (looks like cream or milk) and pours its contents into the pot.
+- **0:06-0:11**: The hand continues to stir the contents of the pot with the spoon.
+
+Let's break it down:
+1. Stirring the pot's contents.
+2. Pouring the carton's contents into the pot.
+3. Stirring the pot's contents again.
+
+Now, map to the provided verbs:
+- "stir" is available.
+- "pour" is available.
+- "pot" or "contents" can be the object. "Contents" seems more accurate for what's being stirred.
+
+Substeps:
+1. stir contents
+2. pour carton
+3. stir contentsstir contents
+pour carton
+stir contents

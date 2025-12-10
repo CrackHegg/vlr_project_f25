@@ -1,0 +1,6 @@
+get pepper
+add pepper
+stir onions
+get salt
+add salt
+stir onions

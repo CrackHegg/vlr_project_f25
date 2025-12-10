@@ -1,0 +1,10 @@
+turn_on faucet
+wash cutting board
+wash knife
+place cutting board
+place knife
+get cloth
+wipe counter
+place cloth
+move cutting board
+move knife

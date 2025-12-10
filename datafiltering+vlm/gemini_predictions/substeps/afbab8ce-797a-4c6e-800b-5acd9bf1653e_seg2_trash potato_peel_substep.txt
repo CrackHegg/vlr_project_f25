@@ -1,0 +1,10 @@
+open drawer
+open drawer
+close drawer
+close drawer
+set container
+unpack potatoes
+put potatoes
+gather peels
+discard peels
+place knife

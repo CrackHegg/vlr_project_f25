@@ -1,0 +1,18 @@
+open refrigerator
+take_out plastic bag
+take_out plastic bag
+close refrigerator
+put vegetables
+arrange vegetables
+get lime
+put lime
+get lime
+put lime
+open refrigerator
+close refrigerator
+get bottle
+put bottle
+open refrigerator
+close refrigerator
+arrange container
+inspect vegetables

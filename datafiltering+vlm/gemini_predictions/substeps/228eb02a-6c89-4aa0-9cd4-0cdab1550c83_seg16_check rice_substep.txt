@@ -1,0 +1,8 @@
+stir food
+put pot
+put spoon
+scrape spoon
+turn_off stove
+put knife
+get lid
+cover pot

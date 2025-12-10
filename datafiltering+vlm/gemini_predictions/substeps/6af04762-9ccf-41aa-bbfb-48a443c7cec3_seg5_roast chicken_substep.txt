@@ -1,0 +1,12 @@
+open oven
+check food
+close oven
+open oven
+flip food
+return food
+close oven
+turn_on hob
+adjust heat
+adjust heat
+look oven
+open fridge

@@ -1,0 +1,6 @@
+get bagel
+break bagel
+place bagel
+place bagel
+close toaster_oven
+turn_on toaster_oven

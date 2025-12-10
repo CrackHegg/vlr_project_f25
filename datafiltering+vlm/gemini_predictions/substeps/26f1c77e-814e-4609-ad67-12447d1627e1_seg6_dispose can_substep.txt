@@ -1,0 +1,4 @@
+open can
+pour contents of can into sink
+rinse can
+discard can

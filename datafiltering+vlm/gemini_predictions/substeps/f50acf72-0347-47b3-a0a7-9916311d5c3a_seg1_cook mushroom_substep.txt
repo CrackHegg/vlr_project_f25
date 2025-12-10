@@ -1,0 +1,4 @@
+add broccoli
+stir mushrooms
+spice broccoli
+stir_fry mushrooms

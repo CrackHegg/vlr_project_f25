@@ -1,0 +1,6 @@
+open oven
+remove chicken
+remove chicken
+close oven
+turn_on stove
+turn_on stove

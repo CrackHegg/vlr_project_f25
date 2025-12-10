@@ -1,0 +1,5 @@
+scrape rice
+put rice
+turn on microwave
+place plate in microwave
+close microwave

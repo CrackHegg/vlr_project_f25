@@ -1,0 +1,22 @@
+gather cutlery
+open jar
+place jar
+slice pepper
+cut pepper
+place pepper
+dice pepper
+take out onion
+cut onion
+slice onion
+dice onion
+put onion in pan
+turn on stove
+heat pan
+add oil
+add onion
+saute onion
+add pepper
+saute pepper
+add sauce
+stir sauce
+stir fry

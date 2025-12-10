@@ -1,0 +1,273 @@
+0: Stir fry bay scallops in the pan
+1: Check if the pasta is ready
+2: Add vegetable to the pan
+3: Add salt to the pan
+4: Add pasta to the vegetable in the pan
+5: Add chili flakes to the pasta
+6: Serve the pasta in a pan
+7: Arrange items on the countertop
+8: Reduce the onions into small slices
+9: Add sliced onions to the pan
+10: Stir fry the sliced onion in the pan
+11: Wash a pot lid
+12: Reduce the mushrooms to smaller slices
+13: Reduce the bell pepper into smaller bit
+14: Clean the countertop
+15: Add seasonings to the pan
+16: Simmer sliced mushrooms in the pan
+17: Prepare to make tea
+18: Boil the rice in the pot
+19: Add ingredient to the pan
+20: Add the diced bell pepper
+21: Add spice paste to the sauce
+22: Wash the spice paste jar with water
+23: Check if the rice is ready
+24: Wash wooden spoon
+25: Arrange item on the countertop
+26: Wash chopping board with brush
+27: Serve the food
+28: Remove pancake from a pan
+29: Flip the pancake in the pan
+30: Remove pancake from the pan
+31: Add the pancake to the syrup in the pot
+32: Flip the pancake in the pan
+33: Remove the pancake from the pan
+34: Add the pancake to the syrup in the pot
+35: Serve the pancake in a plate
+36: Remove pancake from the pan
+37: Add the pancake to the syrup in the pot
+38: Serve pancake in the plate
+39: Flip the pancake in the pan
+40: Pound the nut in the mortar
+41: Remove pancake from the pan
+42: Serve the pancake in a plate
+43: Flip the pancake in the pan
+44: Garnish the pancake with the nut
+45: Add the pancake to the syrup in the pot
+46: Makes a recipe
+47: Makes recipe
+48: Wraps smoked fishes in foil
+49: frying the vegetables in the pan until tender
+50: frying the rice and the other vegetables together
+51: adding kimchi juice to the stir fry
+52: seasoning the stir fried rice with soy sauce and pepper
+53: frying the egg in the pan
+54: Prepares the fish.
+55: Prepares the broccoli.
+56: Prepares the broccoli
+57: Measures the rice on a scale.
+58: Cooks the rice.
+59: Set up cooking Utensils
+60: Chop potatoes
+61: Chop potatoes
+62: Clean Kitchen
+63: Saute chopped Potatoes
+64: Mix Flour in water
+65: Saute marinated squid rings
+66: Peel Carrots
+67: Season Chips
+68: Flatten dough
+69: Cut the dough into smaller sizes
+70: Add fillings to the flattened dough
+71: Fold dumplings on a cutting board
+72: Boil water in a kettle
+73: Prepare Dough
+74: Add fillings to the flattened dough
+75: Fold dumplings
+76: Cook sausages in a pan over medium heat
+77: Bake potato hashbrowns in the oven
+78: Wash pan in the soapy mixture in the sink
+79: Boil water in an electric jug
+80: Put coffee in the french press
+81: Cook beans in a saucepan
+82: Dispose the beans can
+83: Fry the slices of meat in the pan
+84: Prepare sausage
+85: prepares soup in pot
+86: prepares soup in pot
+87: prepares goat cheese
+88: declutters kitchen countertop
+89: prepares soup in pot
+90: prepares soup in pot
+91: declutters kitchen countertop
+92: prepares soup in pot
+93: prepares soup in pot
+94: Slice leek
+95: Heating a skillet
+96: Prepare soapy mixture in a bowl
+97: Peel garlic
+98: Dice garlic
+99: Prepare stock
+100: Wash kitchen utensils in the soapy mixture
+101: Prepare lentils
+102: Prepare pasta
+103: Prepare pasta
+104: Prepare lentils
+105: Prepare pasta
+106: Prepare lentils
+107: heats milk in microwave
+108: prepares eggs in jug
+109: heats butter in microwave
+110: Serves the chicken sauce in a bowl
+111: Heats up some tortillas.
+112: Prepares the burrito
+113: Cook the celery.
+114: Cook the red bell pepper.
+115: Cook the green bell pepper.
+116: Add garlic to the vegetable in the pot.
+117: Add spices to the vegetable.
+118: Cook the potatoes.
+119: Prepares Vegetables
+120: Prepares chicken
+121: Prepares Avocado sauce mixture
+122: Cooks Zucchini in chicken stir fry mixture
+123: Prepares Avocado sauce mixture
+124: Prepares Avocado sauce mixture
+125: Prepares Avocado sauce mixture
+126: Prepares Avocado sauce mixture
+127: cooks chicken stir fry mixture
+128: Prepares Avocado sauce mixture
+129: Adds spices to chicken stir fry mixture
+130: Prepares canned beans
+131: Prepares cheese
+132: Prepares flour tortilla
+133: Serves chicken str fry mixture
+134: Serves Burrito
+135: Cooks cheese
+136: Serves Burrito
+137: Heating water
+138: Washing utensils
+139: Peeling the pawpaw
+140: Cleaning the chopping board
+141: Dicing the pawpaw
+142: Adding cabbage to the vegetables in the baking pan
+143: Adding potato to the vegetables in the baking pan
+144: Adding garlic to the vegetables in the baking pan
+145: Preparing milk
+146: Adding red ball pepper to the vegetables in the baking pan
+147: Adding root vegetables to the vegetables in the baking pan
+148: Adding spice to the vegetables in the baking pan
+149: Cut celery
+150: Make salad dressing
+151: Make salad dressing
+152: Arrange kitchen countertop
+153: Setup Oven
+154: Stir Chicken in pot
+155: Roast Boiled Chicken in oven
+156: Serve rice
+157: Roast Boiled Chicken in oven
+158: Roast Boiled Chicken in oven
+159: Season Vegetable
+160: Heat Rice in Microwave oven
+161: Heat Rice in Microwave oven
+162: Roast Boiled Chicken in oven
+163: Boil Water
+164: Roast Boiled Chicken in oven
+165: cook rice
+166: fry potatoes
+167: clean plate
+168: slice onion
+169: Prepares cookies Ingredient
+170: puts cookie dough in a baking pan
+171: Prepares chocolate milk
+172: Prepares chocolate milk
+173: Add tomato sauce on pizza dough
+174: Blends the veggies with a hand blender.
+175: Heats the pan on the electric cooker
+176: heats oil in pan
+177: prepares leek in pan
+178: prepares leek in pan
+179: Roll each dough into a log
+180: Shape the dough
+181: Divide the dough into parts
+182: Roll each dough into a log
+183: Cook the chicken in the pan
+184: Cook the mushroom
+185: Scoop the rice into a plate
+186: Flip the chicken in the pan on one side
+187: Heat the rice in the microwave
+188: Cook the mushroom
+189: Cook the chicken
+190: Flip the chicken on the other side
+191: Arrange the kitchen utensils
+192: Clean the kitchen utensils
+193: Prepare steak.
+194: Adding milk to the pan
+195: Adding ingredients to the mixture
+196: Adding milk to the pan
+197: Adding milk to the pan
+198: Preparing lasagna noodles
+199: Preparing lasagna noodles
+200: Adding meat sauce to lasagna mixture
+201: Adding meat sauce to lasagna mixture
+202: Laying cooked lasagna noodles on lasagna mixture
+203: Washing the used kitchen utensils
+204: Cleaning the kithen countertop
+205: Baking the lasagna mixture
+206: Prepares sandwich bread
+207: Prepares sandwich ingredients
+208: Adds ingredients to sandwich
+209: Toast bread in a toaster oven
+210: Fry egg in the pan
+211: Add seasonings to the egg
+212: Sort out ingredients
+213: Add ingredients to the egg in the pan
+214: Make sandwich
+215: Prepares to bake meatball
+216: Declutters meatball pack from kitchen countertop
+217: Prepares onion
+218: Prepares onion
+219: Prepares red bell pepper
+220: Declutter items from kitchen countertop
+221: Sautes vegetables in frying pan
+222: Sautes vegetables in frying pan
+223: Saute vegetables in frying pan
+224: Prepares vegetable sauce
+225: Declutters items on kitchen countertop
+226: Cleans cooking equipments
+227: Saute vegetable sauce in frying pan
+228: Saute vegetable sauce in frying pan
+229: Bakes meatball in oven
+230: Cleans kitchen
+231: Prepare vegetables
+232: Stir fry the vegetable
+233: Prepare the vegetable
+234: Clear the kitchen cabinet area
+235: Add tikka sauce to a saucepan
+236: Add sliced potatoes to a pot
+237: Trash potato peel in a bin
+238: Add sliced potatoes to the pot
+239: Boil the sliced potatoes in the pot
+240: Add sliced onions to the pan
+241: Add bell pepper to the pan
+242: Add bell pepper to the tikka sauce
+243: Add sliced onion to the tikka sauce
+244: Add diced carrot to the pan
+245: Add ingredient to a jug
+246: Add sliced potatoes to the tikka sauce
+247: Add sliced potatoes to the tikka sauce
+248: Cook the tikka sauce in the saucepan
+249: Cook the food
+250: Add cheese to the carrot sauce
+251: Add tomato sauce to the carrot sauce
+252: Sort walnut kernels from the shells in separate bowls
+253: Sort walnut kernels from the shells in separate bowls
+254: Cook potato
+255: Cook potato
+256: Prepare egg in the skillet
+257: prepare batter.
+258: Regulate oven
+259: Prepares sprout
+260: Prepares sprout
+261: Prepare egg white
+262: Prepare dry ingredients
+263: Prepare the batter
+264: Prepare the egg white mixture
+265: Add the egg white mixture to the batter
+266: Bake the cake
+267: Prepare pasta sauce
+268: Prepare pasta sauce
+269: Prepare pasta sauce
+270: Prepare pasta sauce
+271: Prepare pasta sauce
+272: Slice vegetables

@@ -1,0 +1,157 @@
+THINK
+The user wants a list of substeps from the video, formatted as "{verb} {object}". I need to identify the actions performed and the objects they act upon, using only the provided action bank.
+
+Here's a breakdown of the video:
+- **0:00 - 0:02**: Person holds an onion and a knife, positions them on a cutting board.
+- **0:02 - 0:04**: Person cuts the onion in half.
+- **0:04 - 0:08**: Person peels the skin off one half of the onion.
+- **0:08 - 0:17**: Person makes several vertical cuts into the onion half.
+- **0:17 - 0:19**: Person makes horizontal cuts into the onion half.
+- **0:19 - 0:20**: Person collects the chopped onion.
+- **0:20 - 0:30**: Person makes several vertical cuts into the second onion half.
+- **0:30 - 0:43**: Person makes horizontal cuts into the second onion half.
+- **0:43 - 0:47**: Person collects the chopped onion.
+- **0:47 - 0:50**: Person stands up and moves away from the counter.
+- **0:50 - 0:53**: Person discards onion skin into a trash can.
+- **0:53 - 0:55**: Person returns to the counter.
+- **0:55 - 1:00**: Person makes vertical cuts into the third onion half.
+- **1:00 - 1:20**: Person makes horizontal cuts into the third onion half.
+- **1:20 - 1:28**: Person collects the chopped onion.
+
+Let's refine the actions using the provided list:
+- **cut onion**: This seems to cover the initial cutting in half and subsequent dicing/chopping.
+- **peel onion**: This is a distinct action.
+- **discard onion**: For the skin.
+
+Considering the prompt asks for "all important substeps", I should be specific about each major action on each onion piece.
+
+Let's try to map:
+1.  **cut onion**: (0:02 - 0:04) - The first cut to halve the onion.
+2.  **peel onion**: (0:04 - 0:08) - Peeling the first half.
+3.  **chop onion**: (0:08 - 0:19) - Chopping the first half.
+4.  **collect onion**: (0:19 - 0:20) - Gathering chopped pieces.
+5.  **chop onion**: (0:20 - 0:43) - Chopping the second half.
+6.  **collect onion**: (0:43 - 0:47) - Gathering chopped pieces.
+7.  **discard onion**: (0:50 - 0:53) - Discarding the peel.
+8.  **chop onion**: (0:55 - 1:20) - Chopping the third onion half (which appeared to be the last one, the video actually showed the person going back for a different piece that was already cut in half but not chopped).
+9.  **collect onion**: (1:20 - 1:28) - Gathering chopped pieces.
+
+The video shows the user handling 2 onions, cutting them in halves, and then chopping those halves. The initial "cut onion" refers to cutting the first whole onion in half. Then "peel onion" for that first half. Then "chop onion" for that first half. Then they move to the *second* onion which is also cut in half, then peeled, then chopped. And the third onion is treated similarly. The video seems to loop or jump, showing the same process for multiple onions/halves.
+
+Let's re-watch carefully for the distinct onion pieces.
+- At 0:00, there are two whole red onions on the cutting board.
+- 0:02: Cuts one onion in half.
+- 0:04: Peels one half of the first onion.
+- 0:08: Chops the peeled half of the first onion.
+- 0:19: Collects the chopped onion.
+- 0:21: Cuts the *second* whole onion in half.
+- 0:24: Peels one half of the second onion.
+- 0:28: Chops the peeled half of the second onion. (Wait, it seems to be chopping the same half again or the other half of the *first* onion. Let's restart. The video is a bit repetitive.)
+
+Let's focus on distinct actions from the start:
+1.  **0:00 - 0:03**: Person picks up a red onion and cuts it in half.
+    - Substep: cut onion
+2.  **0:03 - 0:07**: Person removes the skin from one half of the onion.
+    - Substep: peel onion
+3.  **0:07 - 0:17**: Person chops the peeled onion half.
+    - Substep: chop onion
+4.  **0:17 - 0:19**: Person collects the chopped onion.
+    - Substep: collect onion
+5.  **0:19 - 0:24**: Person picks up the other half of the *first* onion and starts peeling it.
+    - Substep: peel onion
+6.  **0:24 - 0:43**: Person chops the second peeled onion half.
+    - Substep: chop onion
+7.  **0:43 - 0:47**: Person collects the chopped onion.
+    - Substep: collect onion
+8.  **0:47 - 0:53**: Person moves away and discards onion skin/ends into a bin.
+    - Substep: discard onion
+9.  **0:53 - 0:56**: Person returns to the counter, takes another onion half (presumably from a third onion or the remaining halves of the first two, but it looks like a new half from a different onion). The scene starts with two halves and a whole one, then goes to two halves, then to one half. The video is edited. I need to focus on the *actions* in sequence.
+
+Let's consider the video as a continuous sequence of actions.
+- **0:00 - 0:03**: Cuts a whole onion into halves.
+    - `cut onion`
+- **0:03 - 0:08**: Peels one of the halves.
+    - `peel onion`
+- **0:08 - 0:17**: Chops the peeled half.
+    - `chop onion`
+- **0:17 - 0:20**: Collects the chopped pieces.
+    - `collect onion`
+- **0:20 - 0:24**: Peels the *other* half of the *first* onion.
+    - `peel onion`
+- **0:24 - 0:43**: Chops this second peeled half.
+    - `chop onion`
+- **0:43 - 0:47**: Collects these chopped pieces.
+    - `collect onion`
+- **0:47 - 0:53**: Walks to the bin and discards scraps.
+    - `discard onion` (assuming the scraps are the onion skins)
+- **0:53 - 0:58**: Returns to the board and picks up *another* onion half (looks like a new one, as the previously chopped ones are on the board).
+    - It's a bit ambiguous if this is a *third* onion or just more of the previous. The scene at 0:55 shows the chopped pieces and one unpeeled half. It looks like the other half of the *second* onion that was cut (the one at 0:21). So, this would be the 4th onion half being processed.
+    - `peel onion` (0:56 - 0:58 - starts peeling this new half)
+- **0:58 - 1:20**: Chops this peeled half.
+    - `chop onion`
+- **1:20 - 1:28**: Collects these chopped pieces.
+    - `collect onion`
+
+It looks like the video shows processing two whole onions, resulting in four chopped halves, and discarding the waste.
+
+Revised sequence:
+1.  **cut onion** (0:02 - cuts first whole onion in half)
+2.  **peel onion** (0:04 - peels one half of the first onion)
+3.  **chop onion** (0:08 - chops the peeled half)
+4.  **collect onion** (0:19 - collects chopped pieces)
+5.  **peel onion** (0:20 - peels the other half of the first onion)
+6.  **chop onion** (0:24 - chops the second peeled half)
+7.  **collect onion** (0:43 - collects chopped pieces)
+8.  **discard onion** (0:50 - discards peel/scraps)
+9.  **cut onion** (0:55 - cuts the *second* whole onion in half. *Correction: at 0:55, a half onion is already on the board. The chopping from 0:58 is for this half. It's not cutting a whole one here, just handling a pre-cut half.* Let's re-evaluate. At 0:00 there are 2 whole onions.
+    - 0:02: Cuts the first onion in half.
+    - 0:04: Peels one half.
+    - 0:08: Chops that half.
+    - 0:19: Collects it.
+    - 0:21: Takes the *other* half of the *first* onion, peels it.
+    - 0:24: Chops that second half.
+    - 0:43: Collects it.
+    - 0:50: Discards peels.
+    - 0:56: Takes the *second whole onion* (which is now just one piece remaining on the board from the initial 2), cuts it in half, then peels one half (this is what is happening at 0:56-0:58).
+        - No, at 0:56 the person is picking up one of the halves that was already on the board from 0:02, which was not processed yet (or rather, the video is edited to show a "fresh" half, it's not a *new* onion being cut for the first time *in this segment*).
+        - Looking closely at 0:55, the cutting board has chopped onion, and two halves of an onion that are not chopped. It looks like the process is repeated for the remaining halves.
+
+Let's assume the task is to describe the *visible actions as they happen*, even if the video is edited or shows repetitions.
+Initial state: Two whole onions.
+1.  **cut onion** (0:02 - first whole onion cut in half)
+2.  **peel onion** (0:04 - first half of the first onion)
+3.  **chop onion** (0:08 - first half of the first onion)
+4.  **collect onion** (0:19 - collected first chopped half)
+5.  **peel onion** (0:20 - second half of the first onion)
+6.  **chop onion** (0:24 - second half of the first onion)
+7.  **collect onion** (0:43 - collected second chopped half)
+8.  **discard onion** (0:50 - discards scraps from the first onion)
+
+Now at 0:55, there is one whole onion and one half on the board. The person already processed two halves. So now they are processing the second whole onion.
+9.  **cut onion** (0:56 - the person picks up the *second whole onion* from the board and cuts it in half)
+10. **peel onion** (0:58 - peels one half of the second onion)
+11. **chop onion** (1:00 - chops this peeled half)
+12. **collect onion** (1:20 - collects these chopped pieces)
+
+This sequence seems to cover all distinct actions shown.
+The object is consistently "onion" for cutting, peeling, chopping, and collecting. For discarding, it's "onion" (referring to the scraps/peel).
+
+Let's confirm the verbs are in the list:
+- `cut`: yes
+- `peel`: yes
+- `chop`: yes
+- `collect`: yes
+- `discard`: yes
+
+Okay, the sequence seems consistent with the visual evidence.cut onion
+peel onion
+chop onion
+collect onion
+peel onion
+chop onion
+collect onion
+discard onion
+cut onion
+peel onion
+chop onion
+collect onion

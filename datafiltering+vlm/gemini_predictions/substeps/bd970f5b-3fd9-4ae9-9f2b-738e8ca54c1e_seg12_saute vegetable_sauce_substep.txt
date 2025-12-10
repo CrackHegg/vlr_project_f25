@@ -1,0 +1,6 @@
+stir contents
+open drawer
+get spoon
+taste contents
+put spoon
+close drawer

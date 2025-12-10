@@ -1,0 +1,6 @@
+add cheese
+flip egg
+add sausage
+flip sausage
+add cheese
+slice sausage

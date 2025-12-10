@@ -1,0 +1,16 @@
+empty kettle
+turn_on water
+fill kettle
+turn_off water
+place kettle
+open cabinet
+get mug
+close cabinet
+open cabinet
+take_out tea
+open tea
+unwrap tea
+discard wrapper
+put tea
+close cabinet
+put tea

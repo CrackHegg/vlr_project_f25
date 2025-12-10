@@ -1,0 +1,5 @@
+open bottle
+pour oil
+close bottle
+set pan
+turn_on stove

@@ -1,0 +1,10 @@
+discard food scraps
+put tray
+put plastic container
+tidy counter
+get oven mitt
+place oven mitt
+get dish towel
+place dish towel
+get dish towel
+place dish towel

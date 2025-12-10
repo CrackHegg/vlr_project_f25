@@ -1,0 +1,7 @@
+turn_on stove
+heat pan
+put oil in pan
+add burgers to pan
+add vegetables to pan
+stir vegetables
+turn_over burgers

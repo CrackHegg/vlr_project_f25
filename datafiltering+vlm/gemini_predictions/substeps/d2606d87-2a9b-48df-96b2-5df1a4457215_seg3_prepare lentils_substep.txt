@@ -1,0 +1,11 @@
+turn_on stove
+get spoon
+scrape food
+scrape food
+scrape food
+scrape food
+scrape food
+scrape food
+scrape food
+scrape food
+scrape food

@@ -1,0 +1,2 @@
+stir_fry food
+cook tikka_sauce

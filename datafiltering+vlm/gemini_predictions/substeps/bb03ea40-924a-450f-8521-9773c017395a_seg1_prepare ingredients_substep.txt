@@ -1,0 +1,8 @@
+open fridge
+close fridge
+open jar
+take_out peppers
+close jar
+set cutting_board
+chop peppers
+unpack salad

@@ -1,0 +1,8 @@
+get baguettes
+unpack baguettes
+discard bag
+cut baguettes
+open baguettes
+get cheese
+unpack cheese
+add cheese

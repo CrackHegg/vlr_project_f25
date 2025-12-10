@@ -1,0 +1,15 @@
+open bag
+pour nuts into food processor
+close bag
+put nuts in food processor
+put lid on food processor
+turn on food processor
+turn off food processor
+remove lid from food processor
+scoop out peanut butter with spoon
+add peanut butter to food processor
+scoop out peanut butter from jar
+put peanut butter into food processor
+turn on food processor
+turn off food processor
+remove lid from food processor

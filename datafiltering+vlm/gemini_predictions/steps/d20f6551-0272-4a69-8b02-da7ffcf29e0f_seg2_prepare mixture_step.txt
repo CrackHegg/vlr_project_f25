@@ -1,0 +1,2 @@
+clean sink
+prepare mixture

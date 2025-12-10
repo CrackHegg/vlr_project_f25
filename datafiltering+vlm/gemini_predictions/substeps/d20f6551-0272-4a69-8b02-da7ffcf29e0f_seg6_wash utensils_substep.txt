@@ -1,0 +1,18 @@
+wash board
+rinse board
+put board in dish rack
+wash plate
+wash cup
+wash fork
+wash spoon
+rinse plate
+rinse cup
+rinse fork
+rinse spoon
+put plate in dish rack
+put cup in dish rack
+put fork in dish rack
+put spoon in dish rack
+rinse basin
+clean sink
+dry hands

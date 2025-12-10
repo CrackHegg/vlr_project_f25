@@ -1,0 +1,12 @@
+open fridge
+take_out milk
+close fridge
+put milk
+get measuring cup
+pour milk
+put milk
+close fridge
+open microwave
+put measuring cup
+close microwave
+turn_on microwave

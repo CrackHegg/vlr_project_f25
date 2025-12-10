@@ -1,0 +1,2 @@
+cut bell pepper
+reduce bell_pepper

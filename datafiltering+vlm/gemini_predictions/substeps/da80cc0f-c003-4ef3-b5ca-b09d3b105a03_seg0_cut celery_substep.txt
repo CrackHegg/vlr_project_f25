@@ -1,0 +1,13 @@
+rinse sprouts
+place cutting_board
+transfer sprouts
+slice sprouts
+transfer sprouts
+rinse sprouts
+turn_off water
+drain sprouts
+get paper_towel
+transfer sprouts
+dry sprouts
+wipe cutting_board
+discard paper_towel

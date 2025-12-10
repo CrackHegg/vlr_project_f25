@@ -1,0 +1,5 @@
+open microwave
+take_out plate
+adjust food
+get bottle
+place bottle

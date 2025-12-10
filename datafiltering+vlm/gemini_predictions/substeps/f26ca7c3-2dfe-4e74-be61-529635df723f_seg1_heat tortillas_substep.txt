@@ -1,0 +1,4 @@
+preheat oven
+open oven
+place tortilla in oven
+close oven

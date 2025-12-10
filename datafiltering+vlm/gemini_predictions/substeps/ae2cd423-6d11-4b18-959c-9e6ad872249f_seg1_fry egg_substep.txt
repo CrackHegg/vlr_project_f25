@@ -1,0 +1,5 @@
+open refrigerator
+get egg
+crack egg
+discard eggshell
+cook egg

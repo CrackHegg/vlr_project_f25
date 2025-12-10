@@ -1,0 +1,4 @@
+flip fritter
+remove fritter
+place fritter
+dry fritter

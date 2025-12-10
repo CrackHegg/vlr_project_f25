@@ -1,0 +1,5 @@
+turn_on stove
+add oil to pan
+turn_on burner
+place pan on stove
+add water to pan

@@ -1,0 +1,6 @@
+pour water
+stir pasta
+set pot
+turn_on burner
+set pot
+stir pasta

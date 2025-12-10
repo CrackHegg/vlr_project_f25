@@ -1,0 +1,6 @@
+open oven
+turn oven
+open oven
+put dish
+close oven
+turn_on hood

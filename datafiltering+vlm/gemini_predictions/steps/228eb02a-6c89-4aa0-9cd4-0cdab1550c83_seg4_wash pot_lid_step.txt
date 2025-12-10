@@ -1,0 +1,2 @@
+clean pot lid
+wash pot_lid

@@ -1,0 +1,16 @@
+get potatoes
+unpack potato
+cut potato
+transfer potato
+get potato
+cut potato
+transfer potato
+get potato
+cut potato
+transfer potato
+get potato
+cut potato
+transfer potato
+get potato
+cut potato
+transfer potato

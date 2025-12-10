@@ -1,0 +1,4 @@
+turn_on oven
+remove rack
+insert rack
+turn_on oven

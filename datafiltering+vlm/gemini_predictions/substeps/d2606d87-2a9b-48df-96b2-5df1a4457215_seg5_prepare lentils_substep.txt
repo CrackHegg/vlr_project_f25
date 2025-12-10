@@ -1,0 +1,16 @@
+get spoon
+uncover sauce
+pour sauce
+close sauce
+rinse spoon
+stir food
+turn_off stove
+unseal container
+scoop_out cream
+add cream
+scoop_out cream
+add cream
+stir food
+rinse spoon
+turn_off stove
+stir food

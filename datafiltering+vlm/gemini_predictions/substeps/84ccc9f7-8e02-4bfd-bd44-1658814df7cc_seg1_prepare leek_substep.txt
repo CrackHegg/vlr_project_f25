@@ -1,0 +1,14 @@
+add leeks
+scrape board
+open box
+pour powder
+discard box
+stir leeks
+set spoon
+turn_on stove
+move pan
+move pan
+get pepper grinder
+adjust stove
+move pan
+add pepper

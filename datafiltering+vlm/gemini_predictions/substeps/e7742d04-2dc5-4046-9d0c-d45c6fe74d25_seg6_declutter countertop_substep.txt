@@ -1,0 +1,5 @@
+get knife
+close drawer
+operate cooktop
+clear counter
+take_out cutting_board

@@ -1,0 +1,9 @@
+put lasagna
+stir lasagna
+remove lasagna
+place lasagna
+put lasagna
+put lasagna
+stir lasagna
+remove lasagna
+place lasagna

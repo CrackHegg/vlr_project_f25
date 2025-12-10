@@ -1,0 +1,7 @@
+get paper towel
+wipe counter
+discard paper towel
+peel mushroom
+put mushroom
+discard waste
+wash hands

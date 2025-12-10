@@ -1,0 +1,16 @@
+open salmon package
+take_out salmon
+discard salmon package
+wash bowl
+dry hands
+open drawer
+get aluminum foil
+unseal aluminum foil
+stretch aluminum foil
+lay_out aluminum foil
+put salmon
+wrap salmon
+take_out salmon
+put salmon
+discard salmon package
+wash container

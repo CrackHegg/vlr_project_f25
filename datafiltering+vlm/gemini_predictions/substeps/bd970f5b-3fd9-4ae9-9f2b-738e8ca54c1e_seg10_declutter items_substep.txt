@@ -1,0 +1,9 @@
+turn_off hob
+open trash_can
+discard object
+close trash_can
+open cupboard
+get container
+put container
+get container
+close cupboard

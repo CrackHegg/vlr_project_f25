@@ -1,0 +1,5 @@
+chop onion
+slice onion
+chop tomato
+slice tomato
+cut onion

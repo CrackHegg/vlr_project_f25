@@ -1,0 +1,7 @@
+open cabinet
+get bottle
+remove cap
+pour liquid
+stir mixture
+open refrigerator
+put bowl

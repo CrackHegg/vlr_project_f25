@@ -1,0 +1,15 @@
+open
+set_up
+add
+pour
+add
+pour
+add
+pour
+mix
+heat
+turn_on
+put
+mix
+cook
+serve

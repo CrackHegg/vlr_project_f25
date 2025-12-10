@@ -1,0 +1,7 @@
+stir food
+open container
+add spice
+stir food
+open container
+add spice
+stir food

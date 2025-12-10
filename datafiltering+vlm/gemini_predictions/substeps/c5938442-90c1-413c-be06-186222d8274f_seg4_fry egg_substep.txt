@@ -1,0 +1,6 @@
+flip egg
+stir rice
+flip egg
+stir rice
+place egg
+remove egg

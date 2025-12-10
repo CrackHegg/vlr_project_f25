@@ -1,0 +1,14 @@
+adjust oven
+open oven
+remove chicken
+put chicken
+adjust oven_rack
+put oven_rack
+remove oven_rack
+take_out chicken
+set chicken
+put oven_rack
+get chicken
+place chicken
+put oven_rack
+close oven

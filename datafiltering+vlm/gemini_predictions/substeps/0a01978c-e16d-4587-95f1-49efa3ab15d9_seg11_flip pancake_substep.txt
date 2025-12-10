@@ -1,0 +1,8 @@
+fry food
+flip food
+fry food
+remove food
+put food
+cover container
+fry food
+remove food

@@ -1,0 +1,4 @@
+turn_on hood
+add potatoes
+stir potatoes
+turn_on stove

@@ -1,0 +1,4 @@
+stir pasta
+take_out pasta
+place pasta
+check pasta

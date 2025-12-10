@@ -1,0 +1,4 @@
+pour oil
+spice vegetables
+turn_on oven
+put vegetables in oven

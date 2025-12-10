@@ -1,0 +1,6 @@
+flip
+bread
+mix
+vegetables
+check
+temperature

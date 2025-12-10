@@ -1,0 +1,11 @@
+mash potatoes
+get flour
+open flour
+scoop_out flour
+add flour
+put flour
+get salt
+open salt
+add salt
+close salt
+stir potatoes

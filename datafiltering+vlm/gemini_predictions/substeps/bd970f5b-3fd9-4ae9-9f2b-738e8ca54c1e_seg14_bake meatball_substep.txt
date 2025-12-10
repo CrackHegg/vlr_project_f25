@@ -1,0 +1,9 @@
+get paper_towel
+wipe meatballs
+arrange meatballs
+use oven_mitts
+open oven
+place tray
+close oven
+adjust oven
+remove oven_mitts

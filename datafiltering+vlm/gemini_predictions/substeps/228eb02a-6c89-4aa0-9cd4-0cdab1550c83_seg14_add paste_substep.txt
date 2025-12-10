@@ -1,0 +1,3 @@
+open jar
+pour sauce
+stir sauce

@@ -1,0 +1,6 @@
+get
+water
+turn_on
+kettle
+put
+lid

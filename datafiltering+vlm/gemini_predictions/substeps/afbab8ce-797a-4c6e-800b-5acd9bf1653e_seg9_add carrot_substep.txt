@@ -1,0 +1,17 @@
+open fridge
+get carrot
+close fridge
+rinse carrot
+put carrot
+open drawer
+get peeler
+close drawer
+open compost_bin
+peel carrot
+put peeler
+close compost_bin
+slice carrot
+mince carrot
+transfer carrot
+put cutting_board
+put knife

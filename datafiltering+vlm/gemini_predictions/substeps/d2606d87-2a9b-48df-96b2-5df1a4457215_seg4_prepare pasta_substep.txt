@@ -1,0 +1,6 @@
+stir contents
+open drawer
+get spoon
+get jar
+scoop_out contents
+add contents

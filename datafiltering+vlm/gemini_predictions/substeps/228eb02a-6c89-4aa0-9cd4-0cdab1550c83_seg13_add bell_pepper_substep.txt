@@ -1,0 +1,4 @@
+chop lime
+uncover pan
+add lime
+put cutting_board

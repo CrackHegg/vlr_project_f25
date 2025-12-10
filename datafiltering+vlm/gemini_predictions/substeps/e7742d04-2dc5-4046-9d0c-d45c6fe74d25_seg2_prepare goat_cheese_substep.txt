@@ -1,0 +1,8 @@
+get cheese
+unpack cheese
+inspect cheese
+slice cheese
+add cheese
+slice cheese
+add cheese
+stir sauce

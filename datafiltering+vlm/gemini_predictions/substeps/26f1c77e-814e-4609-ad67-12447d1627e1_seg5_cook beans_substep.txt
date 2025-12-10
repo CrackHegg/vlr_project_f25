@@ -1,0 +1,6 @@
+open
+can
+pour
+beans
+stir
+beans

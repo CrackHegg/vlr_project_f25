@@ -1,0 +1,2 @@
+cook gnocchi
+add vegetable

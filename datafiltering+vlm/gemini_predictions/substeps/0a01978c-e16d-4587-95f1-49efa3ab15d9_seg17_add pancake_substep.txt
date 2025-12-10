@@ -1,0 +1,5 @@
+scoop_out fried item
+strain fried item
+scoop_out fried item
+transfer fried item
+stir fried items

@@ -1,0 +1,4 @@
+open microwave
+put bowl
+close microwave
+heat butter

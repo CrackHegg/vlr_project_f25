@@ -1,0 +1,21 @@
+open toaster oven
+place bagel in toaster oven
+close toaster oven
+toast bagel
+take out bagel
+place bagel on plate
+take out other bagel
+place other bagel on plate
+take out egg
+place egg in pan
+add cheese to egg
+cook egg
+flip egg
+cook other side of egg
+remove egg from pan
+place egg on plate
+take out bun
+place bun on plate
+add egg to bun
+add cheese to bun
+add bun to bun

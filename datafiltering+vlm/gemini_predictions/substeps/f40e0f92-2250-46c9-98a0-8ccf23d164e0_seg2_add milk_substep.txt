@@ -1,0 +1,6 @@
+stir liquid
+pour liquid
+stir liquid
+uncover pot
+cover pot
+stir liquid

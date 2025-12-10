@@ -1,0 +1,3 @@
+open can
+pour beans
+stir meal

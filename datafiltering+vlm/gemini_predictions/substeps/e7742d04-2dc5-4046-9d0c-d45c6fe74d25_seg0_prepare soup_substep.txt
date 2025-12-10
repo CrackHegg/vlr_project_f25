@@ -1,0 +1,11 @@
+unpack cheese
+remove cheese
+get grater
+grate cheese
+scoop_out cheese
+collect cheese
+scrape cheese
+discard packaging
+pour cheese
+grate cheese
+stir sauce

@@ -1,0 +1,11 @@
+get jar
+turn_on tap
+fill jar
+empty jar
+fill jar
+empty jar
+place jar
+rinse lid
+turn_off tap
+place lid
+discard lid

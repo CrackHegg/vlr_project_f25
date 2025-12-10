@@ -1,0 +1,4 @@
+slice sprouts
+remove leaves from sprouts
+cut sprouts
+"}

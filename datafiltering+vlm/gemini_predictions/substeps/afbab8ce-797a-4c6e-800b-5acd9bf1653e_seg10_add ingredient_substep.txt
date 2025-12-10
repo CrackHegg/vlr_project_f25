@@ -1,0 +1,7 @@
+get jug
+get scissors
+open packet
+pour spice
+open packet
+pour sauce
+discard packet

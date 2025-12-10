@@ -1,0 +1,9 @@
+```json
+[
+  {"verb": "inspect", "object": "pancake"},
+  {"verb": "remove", "object": "pancake"},
+  {"verb": "place", "object": "pancake"},
+  {"verb": "drain", "object": "pancake"}
+]
+```
+remove pancake

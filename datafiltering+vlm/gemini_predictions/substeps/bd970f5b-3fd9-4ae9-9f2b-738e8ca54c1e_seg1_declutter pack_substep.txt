@@ -1,0 +1,4 @@
+get egg carton
+break egg carton
+rinse egg carton
+discard egg carton

@@ -1,0 +1,11 @@
+remove tray
+turn_off oven
+unseal packet
+unpack slices
+add slices
+open jar
+add mayonnaise
+open jar
+add mustard
+add lettuce
+add pickles

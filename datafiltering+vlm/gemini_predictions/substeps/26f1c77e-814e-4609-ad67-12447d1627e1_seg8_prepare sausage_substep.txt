@@ -1,0 +1,16 @@
+open packaging
+take out sausage
+place sausage on cutting board
+cut sausage
+slice sausage
+remove casing from sausage
+place sausage on cutting board
+slice sausage
+slice sausage
+slice sausage
+slice sausage
+slice sausage
+slice sausage
+slice sausage
+slice sausage
+slice sausage

@@ -1,0 +1,4 @@
+open oven
+flip_over meat
+put tray
+close oven door

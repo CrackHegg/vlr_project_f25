@@ -1,0 +1,7 @@
+set oven mitt
+get paper towel
+wipe stovetop
+wipe counter
+wipe floor
+discard paper towel
+stir food

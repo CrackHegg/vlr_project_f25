@@ -1,0 +1,9 @@
+open door
+get box
+close door
+add vegetables
+stir vegetables
+break item
+stir vegetables
+adjust heat
+stir vegetables

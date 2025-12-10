@@ -1,0 +1,20 @@
+get plate
+set plate
+uncover pot
+set lid
+unpack lasagna sheets
+put lasagna sheets
+stir lasagna sheets
+remove lasagna sheet
+place lasagna sheet
+stir lasagna sheets
+remove lasagna sheet
+place lasagna sheet
+stir lasagna sheets
+remove lasagna sheet
+place lasagna sheet
+stir lasagna sheets
+remove lasagna sheet
+place lasagna sheet
+unpack lasagna sheets
+put lasagna sheets

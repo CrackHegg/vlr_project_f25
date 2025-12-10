@@ -1,0 +1,2 @@
+setup station
+clean kitchen

@@ -1,0 +1,14 @@
+cover bottle
+open refrigerator
+take_out bottle
+return bottle
+close refrigerator
+place bottle
+open refrigerator
+take_out bottle
+close refrigerator
+place bottle
+wipe counter
+get bag
+discard bag
+stir bowl

@@ -1,0 +1,21 @@
+open fridge
+get red pepper
+get yellow pepper
+close fridge
+place yellow pepper
+place red pepper
+wash red pepper
+wash yellow pepper
+cut red pepper
+remove core
+discard core
+slice red pepper
+dice red pepper
+transfer red pepper
+remove seeds
+dice red pepper
+transfer red pepper
+dice red pepper
+transfer red pepper
+dice red pepper
+transfer red pepper

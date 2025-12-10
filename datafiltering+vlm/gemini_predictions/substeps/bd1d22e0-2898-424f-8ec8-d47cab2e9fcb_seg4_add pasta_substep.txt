@@ -1,0 +1,15 @@
+get spoon
+open drawer
+get tongs
+close drawer
+open drawer
+get fork
+close drawer
+adjust hob
+transfer pasta
+transfer pasta
+transfer pasta
+transfer pasta
+transfer pasta
+put spoon
+stir pasta

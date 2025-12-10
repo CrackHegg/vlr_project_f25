@@ -1,0 +1,4000 @@
+0: Add wood to fire
+1: Set stands on fireplace
+2: Boil water
+3: Heat wok on fire
+4: Clean wok with cloth
+5: Adjust wood in fire
+6: Sieve flour
+7: Adjust wood in fire
+8: Sieve flour
+9: Add water to flour
+10: Knead flour into dough
+11: Add water
+12: Knead flour to dough
+13: Add water to flour
+14: Knead flour into dough
+15: Add water to flour
+16: Knead flour into dough
+17: Add water to flour
+18: Knead flour into dough
+19: Add water to flour
+20: Knead the flour into dough
+21: Add water to flour
+22: Knead flour into dough
+23: Add water to flour
+24: Knead flour into dough
+25: Add water to flour
+26: Knead flour into dough
+27: Add flour to tray
+28: Add water to flour
+29: knead flour into dough
+30: Add water to flour
+31: Knead flour into dough
+32: Add flour to dough
+33: Knead flour into dough
+34: Add water to flour
+35: Knead flour into dough
+36: Check rise in pot
+37: Knead dough
+38: Turn dough
+39: Add dough to batter
+40: Grate carrots
+41: Taste carrot
+42: Scrape carrot from grater
+43: Remove fried dough from pan
+44: Fry dough in oil
+45: Cover pan
+46: Add dough to batter
+47: Cut carrot's stem and root
+48: Peel carrot
+49: Rinse carrot
+50: Grate carrot
+51: Scrape carrot from grater 
+52: Rinse grater
+53: Remove fried dough from pan
+54: Fry dough in oil
+55: Add dough to batter 
+56: Taste fried dough
+57: Turn dough in pan
+58: Adjust air extractor
+59: Check dough 
+60: Stir dough in batter
+61: Remove fried dough  from pan
+62: Fry dough in oil
+63: Fry dough in oil
+64: Turn dough in pan
+65: Remove fried dough from
+66: Fry dough in oil
+67: Remove fried dough from pan
+68: Fry dough in oil
+69: Rinse hands
+70: Turn dough in pan
+71: Adjust Air extractor
+72: Check dough in pan
+73: Adjjust air extractor
+74: Remove fried dough from pan
+75: Turn off stove
+76: Fry batter in oil
+77: Cut lemon in half
+78: Squeeze juice from lemon
+79: Dispose Lemon
+80: Cut lemon in half
+81: Squeeze juice from lemon
+82: Rinse hands
+83: Add soy sauce to the grated ginger
+84: Add salt
+85: Add sesame oil to the brine
+86: Add cider vinegar to the brine
+87: Stir the brine
+88: Pour brine in the sliced zucchini
+89: Cover the bowl with a lid
+90: Shake to evenly mix the pickle
+91: slice the carrot
+92: slice the cucumber
+93: slice the mushroom
+94: cut the baby corn
+95: cut top part of the celery 
+96: peel the strings from the celery stalk
+97: slice the celery into cubes
+98:  sieve the kimchi juice into a bowl
+99: add sieved kimchi on the cutting board
+100: rinse utensils in the kitchen sink 
+101: arrange the bowls and cups in the cupboard
+102: dispose polythene waste
+103: arrange the bowls and cups in the cupboard
+104: Add spices in the  mortar
+105: Grind spices in the mortar
+106: Transfer ground spices to a plate
+107: Add spices to the mortar
+108: Grind spices in the mortar
+109: Add spices to the mortar
+110: Grind spices in the mortar
+111: Add dry leaves to the mortar
+112: Grind spices in the mortar
+113: Transfer spices to plate
+114: Add spices in a mortar
+115: Grind spices in the mortar
+116: Transfer spices to plate
+117: Add spice in the mortar
+118: Grind spices in a mortar 
+119: Transfer spices to plate
+120: Add spices to the mortar
+121: Grind spices in the mortar
+122: Transfer spices to plate
+123: Add spices to the mortar
+124: Grind spices in the mortar
+125: Transfer spices to plate
+126: Add spices in the mortar
+127: Grind spices in the mortar
+128: Transfer ground spices to a plate
+129: Add spices in the mortar
+130: Grind spices in the mortar
+131: Transfer ground spices to a plate
+132: Add spices in the mortar
+133: Grind spices in the mortar
+134: Transfer ground spices to a plate
+135: Stir sauce in pot
+136: Adjust the heat on the stovetop
+137: Stir sauce in the pot 
+138: Stir sauce in the pot 
+139: Stir sauce in the pot 
+140: wash pointed gourd
+141: cut pointed gourd
+142: pour sliced pointed gourd into bowl
+143: wash pointed gourd
+144: cut pointed gourd
+145: pour sliced pointed gourd into a bowl
+146: wash pointed gourd
+147: cut pointed gourd
+148: pour sliced pointed gourd into bowl
+149: wash pointed gourd
+150: cut pointed gourd
+151: pour sliced pointed gourd into bowl
+152: wash vegetable
+153: pluck vegetable leaves
+154: cut vegetable
+155: pour sliced vegetable into bowl
+156: set pot on cooking gas
+157: wash rice under tap
+158: turn on cooking gas
+159: add water in pot
+160: regulate cooking gas heat
+161: add rice in pot
+162: add water in pot
+163: stir rice in pot
+164: add water in rice
+165: stir rice in pot
+166: operate phone
+167: wash knife under tap
+168: break coconut shell
+169: rinse coconut under tap
+170: deshell coconut with knife
+171: regulate cooking gas heat
+172: rinse coconut under tap
+173: grate coconut with grater
+174: operate phone
+175: grate coconut with grater
+176: turn milk into pot
+177: Add water to the milk in the pot
+178: add nut into bowl
+179: dispose newspaper
+180: Stir the milk in the pot
+181: Clean the stove surface
+182: light stove
+183: Boil milk on stove
+184: Stir milk in pot
+185: Place nylon bags into shelve
+186: declutter dinning table surface
+187: Stir milk in pot
+188: Clean spilled milk on the cooker
+189: Stir milk in pot
+190: Stir milk in pot
+191: Add vermicelli into pot of milk
+192: Serve pudding in a bowl
+193: Stir pudding in pot
+194: drink pudding
+195: Stir pudding in pot
+196: turn off stove
+197: slice okra
+198: chop okra
+199: pack chopped okra into tray
+200: slice okra
+201: chop okra
+202: pack chopped okra inro tray 
+203: pack okra into cooler
+204: pluck vegetable leaves
+205: pack vegetable leaves into bowl
+206: pluck vegetable leaves
+207: pack vegetable stick
+208: knead dough
+209: dip dough in flour
+210: flattens dough with the rolling pin
+211: add flatbread to pan to cook
+212: knead dough
+213: dip dough into flour
+214: flattens dough with the rolling pin
+215: knead dough
+216: cook bread
+217: knead dough
+218: place flatbread on newspaper
+219: knead dough
+220: dip dough into flour
+221: flattens dough with the rolling pin
+222: add flour to flatbread
+223: flattens dough with the rolling pin
+224: place flatbread on newspaper
+225: knead dough
+226: dip dough into flour
+227: flattens dough with the rolling pin
+228: dip dough into flour
+229: flattens dough with the rolling pin
+230: put flatbread on newspaper
+231: knead dough
+232: dip dough into flour
+233: flattens dough with the rolling pin
+234: dip dough into flour
+235: flattens dough with the rolling pin
+236: knead dough
+237: dip dough into flour
+238: put flat bread into pan to cook
+239: put flatbread in newspaper
+240: take dough
+241: dip dough into flour
+242: knead dough
+243: dip dough into flour
+244: flattens dough with the rolling pin
+245: dip dough into flour 
+246: flattens dough with the rolling pin
+247: place flatbread on newspaper
+248: knead dough
+249: dip dough into flour
+250: flattens dough with the rolling pin
+251: dip dough into flour
+252: flattens dough with the rolling pin
+253: put flatbread into pan to cook
+254: knead dough
+255: dip dough into flour
+256: flattens dough with the rolling pin
+257: place flatbread on newspaper
+258: knead dough
+259: dip dough into flour
+260: flattens dough with the rolling pin
+261: dip dough into flour
+262: flattens dough with the rolling pin
+263: place flatbread on newspaper
+264: knead dough
+265: dip dough into flour
+266: add flour to tray
+267: dip dough into flour
+268: flattens dough with the rolling pin
+269: dip dough into flour
+270: flattens dough with the rolling pin
+271: place flatbread on newspaper
+272: knead dough
+273: drop dough into tray
+274: knead dough
+275: drop dough into bowl
+276: dip dough into flour
+277: flattens dough with the rolling pin
+278: dip dough into flour
+279: flattens dough with the rolling pin
+280: place flatbread on newspaper
+281: dip dough into flour
+282: flattens dough with the rolling pin
+283: dip dough into flour
+284: flattens dough with the rolling pin
+285: place flatbread on newspaper
+286: Fetch water into plate
+287: Add water into frying pan
+288: Arrange countertop
+289: Serve drink
+290: Heat oil in the pan
+291: Regulate the heat temperature of the gas
+292: Add the turkey the pan
+293: Add salt to the egg sauce
+294: Add ground curry powder to egg sauce 
+295: Heat the toast oven
+296: Add the bread to the toast oven
+297: Remove bread from the toast oven
+298: Add butter to the toasted bread
+299: Fill the cup with water
+300: Heat water in the microwave
+301: add salt
+302: Add pepper
+303: Add green spice
+304: Add meat
+305: Add olive oil
+306: Add salt
+307: Add pepper
+308: Add green spice
+309: Add slice potato
+310: Add pepper
+311: Add green spice
+312: Add sliced potato in pot
+313: Add sliced onions
+314:  Add olive oil
+315: adds salt
+316: Add pepper
+317: Add green spice
+318: Add mixed chocolate to cookie dough
+319: Spread mixed chocolate on dough cookie with spatula
+320: Stir dark chocolate
+321: Add dark chocolate to dough pie
+322: Spread dark chocolate on dough pie
+323: Clean plastic mold
+324: Mold dark chocolate with plastic mold
+325: Add chocolate milk to the dark chocolate mold
+326: Add dark chocolate to mold
+327: Add dark chocolate to mold
+328: Add chocolate milk to the dark chocolate mold
+329: Add dark chocolate to mold
+330: Remove bread from pan
+331: Fry dough in oil
+332: Flip dough to other side to fry
+333: Remove bread from pan
+334: Fry dough in hot oil
+335: Flip dough to other side to fry
+336: Remove bread from hot oil
+337: Flip dough to other side to fry
+338: Remove bread from hot oil
+339: Flip dough to other side to fry
+340: Remove bread from hot oil
+341: Flip dough to other side to fry
+342: prepare ingredients
+343: prepare utensils
+344: shred cheese
+345: whisk egg
+346: freeze whisked egg
+347: cut kale into a sieve
+348: dispose kale stem
+349: wash kale in the sieve
+350: drain water from kale
+351: cut broccoli
+352: put broccoli in refrigerator
+353: wash broccoli
+354: Preheat pan
+355: add oil to the pan
+356: add cheese to the whisked egg
+357: mix the cheese with the whisked egg
+358: Roll the dough into strips
+359:  Divide the dough strip
+360: Roll the dough into thin strips
+361: Divide the dough strip to size
+362: Roll dough into thin strips
+363: Divide the dough strip to size
+364: Roll dough into thin strips
+365: Divide the dough strip to size
+366: Roll dough into thin strips
+367: Divide the dough strip to size
+368: Roll dough into thin strips
+369: Divide the dough strip to size
+370: Divide the dough strip to size
+371: Roll dough into thin strips
+372: Divide the dough strip to size
+373: Roll dough into thin strips
+374: Divide the dough strip to size
+375: Roll dough into thin strips
+376: Divide the dough strip to size
+377: Roll dough into thin strips
+378: Divide the dough strip to size
+379: Roll dough into thin strips
+380: Divide the dough strip to size
+381: Divide the dough strip to size
+382: Divide the dough strip to size
+383: Roll dough into thin strips
+384: Divide the dough strip to size
+385: Divide the dough strip to size
+386: Roll dough into thin strips
+387: Divide the dough strip to size
+388: Roll the dough into strip
+389:  Divide the dough strip
+390: Scrub the tray with tissue paper 
+391: Trash the tissue paper 
+392: Scrub the tray with tissue paper 
+393: Trash the tissue paper 
+394: Cut cucumber
+395: Eat cucumber
+396: Cut cucumber
+397: Eat cucumber
+398: Cut cucumber
+399: Eat cucumber
+400: Get stone
+401: Get plate
+402: Get coconut
+403: Break coconut with a stone
+404: Cut coconut
+405: Break coconut with a stone
+406: Cut coconut
+407: Eat coconut
+408: Cut coconut
+409: Break coconut with a stone
+410: Cut coconut
+411: measure red lentils on scale
+412: wash red red lentils in a sieve
+413: add red lentils in a pot
+414: melt vegetable stock with hot water
+415: stir melted vegetable stock with whisk
+416: add ground tumeric to pot
+417: add ground cumin to pot
+418: add vegetable stock to pot
+419: add coconut milk to pot
+420: stir red lentil mixture in pot
+421: peel ginger skin with knife
+422: peel onion skin with kniffe
+423: dice onion on chopping board
+424: grate ginger with grater
+425: shred ginger with a grater
+426: chop ginger with knife
+427: cut ends of garlic with a knife
+428: peel garlic skin with garlic skin remover
+429: weigh cherries on scale
+430: chop cherries with knife
+431: add chopped cherries to red lentil soup
+432: stir red lentil soup with spatula
+433: regulate cooking gas heat
+434: stir red lentil soup with spoon
+435: add black pepper to red lentil soup
+436: adds salt to red lentil soup
+437: stir fry cloves in skillet
+438: add chopped onions to skillet
+439: stir fry chopped onions mix in skillet
+440: stir fry chopped onion mix in skillet
+441: add mashed garlic to skillet
+442: add grated ginger to skillet
+443: add chopped green pepper to skillet
+444: stir vegetable mix with spatula
+445: stir fry vegetable mix with spatula
+446: regulate cooking gas heat
+447: serve vegetable samosas on serving plate
+448: serve onion bhajis on serving plate
+449: wash coriander leaves under running water
+450: chop coriander leaves on chopping board
+451: add ground coffee in a bowl
+452: add water to bowl
+453: stir coffee mixture
+454: microwave coffee mixture
+455: fetch water into pot
+456: add water into pot
+457: turn on stove-top
+458: cool the espresso
+459: stir espresso
+460: measure egg yolk mixture
+461: add espresso to egg yolk
+462: stir egg yolk mixture
+463: poach the egg yolk mixture in the pan over the boiling water 
+464: clear kitchen top
+465: slice cake 
+466: stir egg yolk mixture
+467: adjust heat 
+468: stir egg yolk mixture
+469: add whip cream to bowl
+470: assemble electric hand mixer
+471: Whip cream in a bowl using an electric hand mixer
+472: Whisk whip cream in a bowl until fluffy
+473: Whip cream in a bowl using an electric hand mixer
+474: Whisk whip cream in a bowl until fluffy
+475: use phone
+476: Whisk whip cream in a bowl until fluffy
+477: Drain water from the mascarpone cheese
+478: Add the mascarpone cheese to the whip cream
+479: Whip the whip-cream mixture using a hand mixer
+480: whisk whip cream mixture
+481: Whip the whip-cream mixture using an electric hand mixer
+482: Fold the egg yolk mixture into the cream mixture 
+483: stir whip cream mixture with a spatula
+484: Cut the mango
+485: Add chopped mango into the pan
+486: slice mango
+487: add slice mango into the pot
+488: cut the mango
+489: add mango to pot
+490: cut the mango 
+491: add cut mango to pot
+492: cut the mango
+493: add ingredient to pot
+494: cut mango
+495: add mango to pan
+496: cut mango 
+497: cut mango 
+498: cut mango
+499: cut mango
+500: Add pepper to the sliced tomatoes 
+501: Add salt to the sliced tomatoes
+502: Add sauce to the sliced tomatoes
+503: Mix ingredients
+504: Add sandwich ingredients
+505: Add sandwich ingredients
+506: Add sandwich ingredients
+507: Add sandwich ingredients
+508: Add sandwich ingredients
+509: Add sandwich ingredients
+510: Add sandwich ingredients
+511: Add sandwich ingredients
+512: Add chicken to tray 
+513: Stir food in pot 
+514: Shred chicken 
+515: Scold dog 
+516: Shred chicken 
+517: Scold dog 
+518: Scold dog 
+519: Shred chicken 
+520: Scold dog 
+521: Shred chicken 
+522: Add shredded chicken to pot 
+523: Feed dog shredded chicken 
+524: Stir 
+525: Scold dog 
+526: Scold dog 
+527: Scold dog 
+528: Serve food 
+529: Add dried leaves into the fire
+530: Adjust firewood in the fire
+531: Add dried leaves into the fire
+532: Add dried leaves into the fire
+533: Adjust firewood in the fire
+534: Add dried leaves into the fire
+535: Adjust firewood in the fire
+536: Add dried leaves into the fire
+537: Adjust firewood in the fire
+538: Add dried leaves into the fire
+539: Check vegetables in pot
+540: Remove firewood and dried leaves
+541: Peel the banana blossom
+542: Lubricate both hands
+543: Wear a protective rubber on the finger
+544: Slice the florets 
+545: Remove the head of the banana blossom
+546: Chop the banana blossom
+547: Remove the banana blossom bract
+548: Chop the banana blossom
+549: Chop the banana blossom
+550: Mix the chop banana blossom together 
+551: Add oil to the banana blossom
+552: Add curry to the banana blossom
+553: Mix the banana blossom ingredients together
+554: Slice banana blossom
+555: Mix the banana blossom ingredients together
+556: Heat the pot
+557: Stir puffed rice
+558: Remove a part of the rice to check puffness
+559: Pour puff rice back in the pot
+560: Adjust heat
+561: Stir puff rice
+562: Pour rice in a flat sheet
+563: Stir syrup
+564: Drain syrup into the pot
+565: Stir syrup
+566: Heat the pot
+567: Drain syrup into the pot
+568: Rinse sieve
+569: Pours water into a bowl
+570: Preheat the cooker
+571: Transfer the soaked puffed rice in a pot
+572: Stir puffed rice
+573: Stir syrup
+574: Stir puff rice
+575: Adjust heat
+576: Stir puff rice
+577: Adjust heat
+578: Stir puff rice
+579: Adjust heat
+580: Stir puff rice
+581: Adjust heat
+582: Pours puff rice in a tray
+583: Stir syrup
+584: Check cooked syrup with hand
+585: Dissolve syrup in water
+586: Remove Syrup pot from the stove
+587: Preheat the stove
+588: Heat a pot of syrup
+589: Stir syrup
+590: Removes syrup pot
+591: Heat a pot of syrup
+592: Stit syrup on the stove
+593: Adjust heat
+594: Remove Syrup pot from the cooker
+595: Drains syrup in the pot on the stove
+596: Mixes puff rice with syrup soup
+597: Knead the mixture of puffrice and syrup
+598: Clean hands
+599: Heat the pot
+600: Stir syrup
+601: Dissolve syrup in water
+602: Remove pot of syrup from stove
+603: Turn off the stove
+604: Stir syrup in pot
+605: Mix puff rice with syrup
+606: Place the pot on a stove
+607: wash the jute leaves
+608: Dry jute leaves with a paper towel
+609: Dices jute leaves into smaller pieces
+610: arrange the just leaves on the cutting board
+611: Cut other vegetables
+612: pours rice into the pot
+613: add water to the pot of rice
+614: stir pot of rice
+615: Flattens dough with rolling pin
+616: places dough in a flour
+617: rubs the dough on tha surface
+618: Flattens dough with rolling pin
+619: places dough on a pan
+620: Places dough in a flour
+621: flattens the dough with a rolling pin
+622: Places the dough in a flour
+623: flattens the dough with a rolling pin
+624: Places the dough on a pan
+625: flattens the dough with a rolling pin
+626: Places the dough in a flour
+627: rubs the dough on the surface
+628: flattens the dough with a rolling pin
+629: Kneads the dough with hand
+630: Places the dough in a flour
+631: flattens the dough with a rolling pin
+632: Places the dough in a flour
+633: Rubs the dough in a 
+634: Places the dough in a flour
+635: flattens the dough with a rolling pin
+636: Places the dough in a flour
+637: rubs the dough on the surface
+638: Places the dough in a flour
+639: flattens the dough with a rolling pin
+640: flattens the dough with a rolling pin
+641: Places the dough in a flour
+642: flattens the dough with a rolling pin
+643: Places the dough on a pan
+644: Places the dough in a flour
+645: flattens the dough with a rolling pin
+646: flattens the dough with a rolling pin
+647: Cuts the Chhole Masala spice 
+648: Adds the Chhole Masala spice to the soup
+649: Stirs the soup together
+650: Adjust the heat of the cooker
+651: Stirs the soup together
+652: Adds water to the soup
+653: Stirs the soup together
+654: Adds curry spice to the soup
+655: Stirs the soup together
+656: Adjust the heat
+657: Stirs the soup together
+658: Adjust the heat
+659: Stirs the soup together
+660: Cleans the kitchen table with a napkin
+661: Stirs the soup together
+662: Cleans the kitchen table with a napkin
+663: Stirs the soup together
+664: Adjust the heat
+665: Stirs the soup together
+666: Cleans the kitchen table with a napkin
+667: Stirs the soup together
+668: Check and adjust the heat on the stovetop
+669: Cleans the kitchen table with a napkin
+670: Stirs the soup together
+671: Adjust the heat
+672: Cleans the kitchen table with a napkin
+673: Kneads the dough with hands
+674: Places the dough in a flour
+675: flattens the dough with a rolling pin
+676: Places the dough in a flour
+677: flattens the dough with a rolling pin
+678: flattens the dough with a rolling pin
+679: Stirs the ingredients together
+680: Adds chilli pepper to the pan
+681: Adds chopped green leafy vegetables
+682: Adds sliced potato
+683: Stirs vegetables together
+684: Places the dough in a flour
+685: flattens the dough with a rolling pin
+686: Places the dough on a pan
+687: Stir vegetables in the pan
+688: Adds blended sauce to pan
+689: Stir vegetables in the pan
+690: flip the dough on the pan
+691: Adds water to the blender
+692: Adds water to the vegetables in the pan
+693: Adds water to a plate
+694: cleans the plate with a napkin
+695: Stir vegetables in the pan
+696: Adds cinnamon spice to soup
+697: Adds salt to soup
+698: Adds paprika spice to soup
+699: Adds cayenne pepper spice
+700: Stir vegetables in the pan
+701: Stirs the soup together
+702: Heats soup over medium heat
+703: Stirs the soup together
+704: Adds water to the soup
+705: Stirs the soup together
+706: Adds tomato to the soup
+707: Adjust the heat of the stove
+708: Adds boiling water to the soup
+709: Stirs the soup together
+710: cut the roots of a green vegetable
+711: slices the vegetables
+712: Disposes the root of the vegetable
+713: Stirs the soup together
+714: Adjust the heat of the stove
+715: Cleans the kitchen surface with a napkin
+716: Stirs the soup together
+717: Cleans the kitchen surface with a napkin
+718: Adjust the heat of the stove
+719: Stirs the soup together
+720: Adds boiling water to the soup
+721: Stirs the soup together
+722: scrapes the residue of the soup from the cover
+723: Stirs the soup together
+724: turn on the stove with a match stick
+725: Cleans the kitchen surface with a napkin
+726: Stirs the soup together
+727: Adds a seasoning paste to the soup
+728: Stirs the soup together
+729: Stirs the soup together
+730: Adds water to the soup
+731: Stirs the soup together
+732: Adds boiled eggs to soup
+733: Stirs the soup together
+734: Adds sliced green vegetable to the soup
+735: get milk from shelf to countertop
+736: get hazelnut from shelf to countertop
+737: get oil from cabinet to countertop
+738: fix blender jar to jarbase
+739: get chocolate pack from refrigerator
+740: wash blender jar
+741: wash cup in sink
+742: wash knife
+743: rinse cup in sink
+744: measure out sugar on a measuring scale
+745: melt sugar in heated pan
+746: stir hazelnut caramel in pan
+747: adjust heat on cooker
+748: stir hazelnut caramel in pan
+749: adjust heat on cooker
+750: get scraper spatula from cabinet
+751: stir hazelnut caramel with spatula
+752: adjust heat on cooker
+753: stir hazelnut caramel in pan
+754: pour hazelnut caramel in plastic bag
+755: heat water in pot
+756: remove caramel from spatula
+757: couple detached blender jar
+758: pour hazelnut caramel in blender jar
+759: wash hands
+760: blend hazelnut caramel in blender
+761: measure oil to blender jar
+762: blend hazelnut caramel in blender
+763: delump hazelnut caramel with spoon
+764: blend hazelnut caramel in blender
+765: delump hazelnut caramel with spoon
+766: transfer hazelnut caramel from blender jar to mini dry mill grinder 
+767: blend hazelnut caramel in dry mill grinder
+768: transfer hazelnut caramel from blender jar to dry mill grinder
+769: blend hazelnut caramel in mini food processor
+770: add hazelnut caramel to dry mill grinder
+771: blend hazelnut caramel in dry mill grinder 
+772: transfer blended hazelnut from dry mill grinder to blender jar
+773: put hazelnut caramel in microwave
+774: add chocolate balls to blender jar
+775: remove hazelnut caramel from microwave
+776: blend hazelnut caramel in dry mill grinder
+777: put hazelnut caramel in microwave
+778: get frying pans on cooker
+779: add oil to plate
+780: adjust heat on cooker
+781: remove hazelnut caramel from microwave
+782: blend hazelnut in dry mill grinder
+783: scrape particles from plastic bag
+784: blend hazelnuts in dry mill grinder
+785: transfer blended hazelnuts from dry mill grinder to blender jar
+786: get kitchen brush to use
+787: grease pan with cooking oil
+788: adjust heat on cooker
+789: remove blender jar from motor base
+790: pour blended hazelnut into plate
+791: taste blended hazelnuts
+792: fetch tap water to blender jar
+793: move blended hazelnut from sink top to table 
+794: adjust keyboard
+795: turn on light
+796: use mouse
+797: flip pancakes in pan
+798: turn off running water
+799: cover microscope
+800: move books
+801: rearrange box and books
+802: adjust microscope
+803: adjust desktop
+804: adjust desktop position
+805: remove phone from table
+806: remove paper from table
+807: adjust mouse position
+808: remove box from table
+809: remove earphone from table
+810: cover table with table cloth
+811: arrange chairs around table
+812: turn pancake in pot
+813: adjust heat on cooker
+814: grease pan with cooking oil
+815: get eggs from refrigerator
+816: crack egg into pan 
+817: wash dry mill jar
+818: wash spoon
+819: wash spatula
+820: wash blender lid
+821: wash blender lid
+822: arrange spatula
+823: arrange utensils
+824: wash and arrange dry mill jar
+825: wash and arrange blender lid
+826: wash dry mill blade
+827: Pluck vegetable leaves from the stem 
+828: cut vegetable into smaller sizes 
+829: pluck vegetable leaves from stem 
+830: slice vegetable into smaller sizes 
+831: slice vegetables into smaller sizes 
+832: slice vegetable into smaller sizes 
+833: pluck vegetable leaves from stem 
+834: Cut other vegetables
+835: pluck vegetable leaves from the stem 
+836: slice vegetable into smaller sizes 
+837: pluck vegetable leaves from stem 
+838: slice vegetable into smaller sizes 
+839: pluck vegetable leaves from stem 
+840: cut vegetables into smaller sizes 
+841:  Pluck the vegetable leaves from the stem
+842: cut vegetables into smaller sizes 
+843: Pluck the vegetable leaves from the stem
+844: cut vegetables into smaller sizes 
+845:  Pluck the vegetable leaves from the stem
+846: cut vegetables into smaller sizes 
+847: Pluck the vegetable leaves from the stem
+848: cut vegetables into smaller sizes 
+849:  Pluck the vegetable leaves from the stem
+850: cut vegetables into smaller sizes 
+851:  Pluck the vegetable leaves from the stem
+852: cut vegetables into smaller sizes 
+853: Pluck the vegetable leaves from the stem
+854: cut vegetables into smaller sizes 
+855: Pluck the vegetable leaves from the stem
+856: cut vegetables into smaller sizes 
+857: pluck vegetable leaves from the stem 
+858: cut vegetables into smaller sizes 
+859: pluck vegetable leaves from the stem 
+860: cut vegetables into smaller sizes 
+861: pluck vegetable leaves from the stem 
+862: cut vegetables into smaller sizes 
+863:  Pluck the vegetable leaves from the stem
+864: cut vegetables into smaller sizes 
+865: Pluck the vegetable leaves from the stem
+866: cut vegetables into smaller sizes 
+867: Remove seed 
+868: Peel avocado
+869: Slice avocado
+870: Add diced avocado to bowl
+871: Wash hands
+872: Add lemon paste
+873: Reposition bowl
+874: Wipes hand with towel
+875: Cover bowl with cling film
+876: Check phone for recipe
+877: Add lemon paste
+878: Add spice
+879: Add pepper
+880: Check phone for recipe
+881: Stir ingredients
+882: Add garlic paste
+883: Stir ingredients
+884: Check phone for recipe
+885: Stir ingredients
+886: Add oil
+887: Stir ingredients
+888: Put cling film in the rack
+889: Wash chopping board
+890: Wash knife
+891: Wash spoon
+892: Wipes hands with towels
+893: Put knife in the cabinet
+894: hangs towel
+895: fry flattened dough
+896: roll dough on rolling board
+897: flatten dough in floured tray
+898: flatten dough with rolling pin
+899: roll dough with hands
+900: flatten dough in floured tray
+901: flatten dough with hands
+902: coat dough in flour
+903: roll dough with hands
+904: flatten dough in floured tray
+905: flatten dough with rolling pin
+906: flatten dough in floured tray
+907: flatten dough with rolling pin
+908: roll dough with hands
+909: flatten dough in floured tray
+910: flatten dough with rolling pin
+911: rolls dough with hands
+912: flatten dough in floured tray
+913: add flour to tray
+914: coat dough in flour
+915: rolls dough with hands
+916: flatten dough in floured tray
+917: flatten dough with hands
+918: coat dough in flour
+919: shape dough with hands
+920: roll dough with hands
+921: coat dough in flour
+922: flatten dough with rolling pin
+923: roll dough with hands
+924: flatten dough in floured tray
+925: flatten dough with a rolling pin
+926: flatten dough with hands
+927: coat dough in flour
+928: flatten dough with a rolling pin
+929: roll dough with hands
+930: flatten dough in floured tray
+931: flattens dough with hands
+932: flatten dough with rolling pin
+933: remove spoilt vegetable parts
+934: chop vegetables into bowl
+935: remove spoilt vegetable part
+936: chop vegetables into bowl
+937: remove spoilt vegetable parts
+938: chop vegetable into bowl
+939: unpack vegetables 
+940: remove spoilt vegetable parts
+941: chop vegetable into bowl
+942: remove spoilt vegetable parts
+943: chop vegetable into bowl 
+944: remove spoilt vegetable parts
+945: chop vegetable into bowl 
+946: remove spoilt vegetable part
+947: chop vegetable into bowl
+948: remove spoilt vegetable parts
+949: chop vegetable into bowl
+950: remove spoilt vegetable parts
+951: chop vegetable into bowl
+952: remove spoilt vegetable parts
+953: chop vegetable into bowl
+954: remove spoilt vegetable parts
+955: chop vegetable into bowl
+956: remove spoilt vegetable parts
+957: chop vegetable into bowl
+958: remove spoilt vegetable parts
+959: chop vegetable into bowl
+960: remove spoilt vegetable parts
+961: chop vegetable into bowl
+962: remove spoilt vegetable part
+963: chop vegetable into bowl
+964: remove spoilt vegetable part
+965: chop vegetables into bowl
+966: remove spoilt vegetable part
+967: chop vegetables into bowl
+968: remove spoilt vegetable parts
+969: chop vegetables into bowl
+970: cut jute root
+971: chop jute into bowl 
+972: remove jute root
+973: chop jute into bowl
+974: remove jute root
+975: chop jute into bowl
+976: remove jute root
+977: chop jute into bowl
+978: remove jute root 
+979: chop jute into bowl
+980: remove jute root 
+981: chop jute into bowl
+982: wash spatula
+983: clean the pan in the sink
+984: wash the kitchen knife in the sink
+985: arrange spatula in the cutlery rack
+986: arrange the kitchen surface
+987: Take out baked celery from oven
+988: Take out chicken from the oven
+989: Turn chicken over in pan
+990: Slice lime into two halves
+991: Wipe the lime with tissue
+992: Compress lime to get out juice
+993: Slice lime into smaller sizes
+994: Put ice in bottle
+995: Fetch water into bottle
+996: Serve tofu
+997: Serve celery 
+998: Serve celery
+999: Add sliced bell pepper into the blender jug.
+1000: wipe hands with towel 
+1001: add water into the  blender jug.
+1002: play music
+1003: Activate blender to blend bell pepper till paste 
+1004: rinse storage jams 
+1005: fill the storage jams with blended bell pepper 
+1006: add blended pepper into boiling soup
+1007: Add the diluted pepper paste to the soup. 
+1008: Seal the ziplock bags.
+1009: wipe the ziplock bags with towel
+1010: add teabag in mug
+1011: add hot water to the mug
+1012:  steep teabag in hot water
+1013: unwrap tofu 
+1014: add tofu to bowl 
+1015: get ingredient from cabinet 
+1016: wrap oven tray with foil paper 
+1017: add oil to tofu 
+1018: add soy sauce to tofu 
+1019: add arrowroot powder to tofu 
+1020: stir tofu 
+1021: pour tofu on baking tray 
+1022: rinse broccoli
+1023: slice broccoli
+1024: remove baked vegetables from oven 
+1025: scrape baked tofu from foil paper 
+1026: pour baked vegetable into bowl 
+1027: stir baked vegetables 
+1028: rinse measuring spoon 
+1029: add oil to broccoli 
+1030: add salt to broccoli
+1031: add pepper to broccoli
+1032: stir broccoli
+1033: rinse kitchen napkin 
+1034: clean measuring spoons 
+1035: clean kitchen knife 
+1036: rinse spoon 
+1037: clean chopping board 
+1038: rinse spoon 
+1039: clean knife 
+1040: clean chopping board
+1041: clean vegetable crusher 
+1042: clean container 
+1043: wash kitchen towel 
+1044: pare skin of yam
+1045: chop yam into smaller sizes
+1046: chop yam into smaller sizes
+1047: pare skin of yam
+1048: pare skin of yam
+1049: chop yam into smaller size
+1050: pare skin of yam
+1051: chop yam into smaller sizes
+1052: pare skin of yam
+1053: chop yam into smaller sizes
+1054: pare skin of yam
+1055: chop yam in smaller sizes
+1056: pare skin of yam
+1057: chop yam into smaller sizes
+1058: pare skin of yam
+1059: pare skin of yam
+1060: chop yam into smaller size
+1061: pare skin of yam
+1062: chop yam into smaller size
+1063: pare skin of yam
+1064: pare skin of yam
+1065: place pot on kitchen sink
+1066: rinse yam
+1067: chop yam into smaller pieces
+1068: place chopped yam in pot
+1069: add water to pot containing chopped yam
+1070: place pot on stovetop
+1071: place pot on stovetop
+1072: place pot o stovetop
+1073: place pot on stovetop
+1074: add tumeric
+1075: add tumeric
+1076: add salt to pot
+1077: add salt
+1078: heat oil in pan
+1079: stir pancake batter in bowl
+1080: add pancake batter to pan
+1081: stir pancake batter in bowl
+1082: whisk egg mixture in a bowl
+1083: heat oil in pan
+1084: whisk egg mixture in a bowl
+1085: add egg mixture to pan
+1086: flip pancake with spatula
+1087: serve pancake on a platter
+1088: heat oil in pan
+1089: stir pancake batter in bowl
+1090: add pancake batter to pan
+1091: flip egg in pan with spatula
+1092: spread mayonnaise on egg in pan
+1093: clean spoon with paper towel
+1094: flip pancake with spatula
+1095: serve pancake on platter
+1096: rinse knife with water
+1097: dry knife with paper towel
+1098: peel banana skin with hands
+1099: cut out banana tip with knife
+1100: set food platter on tray
+1101: wash tumbler with water
+1102: rinse tumbler with water
+1103: dry tumbler with paper towel
+1104: clean countertop with paper towel
+1105: serve juice in tumbler
+1106: serve syrup on tray
+1107: set cutlery on tray
+1108: Unwrap chicken from its pack
+1109: Unwrap chicken from its pack
+1110: Add chicken skin to the pan
+1111: Add chicken flesh to a plate
+1112: Add oil to the chicken flesh
+1113: Add ground red pepper to the chicken flesh
+1114: Add ground black pepper to the chicken flesh
+1115: Add ground thyme to the chicken flesh
+1116: Add ground herbs to the chicken flesh
+1117: Add salt to the chicken flesh
+1118: Rub the ingredients with the chicken flesh
+1119: Add ground thyme to the chicken
+1120: Add ground red pepper to the chicken
+1121: Add ground black pepper to the chicken
+1122: Add ground thyme to the chicken
+1123: Add salt to the chicken
+1124: Add curry powder to the chicken
+1125: Rub the seasonings with the chicken
+1126: Add boiled green beans  to the pan
+1127: Add mashed garlic to the pan
+1128: Add butter to the pan
+1129: Add curry powder to the vegetables
+1130: Add salt to vegetables in the pan
+1131: Add ground red pepper to the vegetables
+1132: Add lime to vegetables in pan
+1133: Stir the vegetables in the pan
+1134: Adjust heat on the vegetables in the pan
+1135: Stir the vegetables in the pan
+1136: Stir the vegetables in the pan
+1137: Add lime to vegetables in pan
+1138: Stir the vegetables in the pan
+1139: Peel the potato
+1140: Dispose the potato peel
+1141: Dice the potatoes
+1142: Rinse the celery
+1143: Cut off the end of the celery
+1144: Slice the celery
+1145: Peel off the outer skin of the celery
+1146: Rinse the celery
+1147: Slice the celery
+1148: Peel off the outer skin of the celery
+1149: Rinse the celery
+1150: Slice the celery
+1151: Dispose the celery peel
+1152: Slice the celery
+1153: Dispose the celery peel
+1154: Dispose the celery peel
+1155: Rinse the celery
+1156: Slice off the end of the celery
+1157: Dispose the end of the celery
+1158: Slice the celery
+1159: Add the celery to the vegetables in the pot
+1160: Rinse the carrots
+1161: Slice off the ends of the carrots
+1162: Dispose the ends of the carrots
+1163: Slice the carrots
+1164: Add the carrots to the vegetables in the pot
+1165: Wash the knife
+1166: Add the green beans to the vegetables in the pot
+1167: Stir the vegetables in the pot
+1168: Sweep the dirt on the floor
+1169: Pour trash into the sink
+1170: Rinse the detergent holder
+1171: Sieve tomatoes
+1172: Blend tomatoes
+1173: Add tomatoes to pan
+1174: Stir tomatoes in pan
+1175: Blend tomatoes
+1176: Sieve tomatoes
+1177: Add tomatoes to pan
+1178: Wash hands
+1179: Stir tomato in pan
+1180: Sieve tomatoes
+1181: Sieve tomatoes
+1182: Add water to tomato sauce
+1183: Add spice to tomato sauce
+1184: Add tomato paste
+1185: Add spices
+1186: Add water to tomato sauce
+1187: Refrigerate tomato paste
+1188: Stir tomato sauce
+1189: Remove onions from the refrigerator
+1190: Remove the outer skin of the onion
+1191: Clean countertop
+1192: Remove the end of the onion
+1193: Dice onions
+1194: Preheat a pan over the cooker 
+1195: Add oil to the pan
+1196: Operate phone
+1197: Spread the oil in the pan
+1198: Dispose of onion waste
+1199: Add diced onions to the pan
+1200: Stir diced onions in the pan
+1201: Wash the grater
+1202: Wipe the grater with towel
+1203: Stir the onions in the pan
+1204: Turn off the cooker
+1205: Stir the onions in the pan
+1206: Heat onions in the pan
+1207: Stir the onions in the pan
+1208: Adjust the heat on the pan
+1209: Stir the onions in the pan
+1210: Taste the sauteed onions
+1211: Stir the onions in the pan
+1212: Remove the outer skin of the potatoes
+1213: Grate the potatoes
+1214: Unpack onion
+1215: Adjust the heat temperature on the cooker
+1216: Remove the ends of the onion
+1217: Remove the outer skinof the onion
+1218:  Dice the onions
+1219: Preheat the pan on the cooker
+1220: Spread the oil in the pan
+1221: Add diced onions to the pan
+1222: Stir the onions in the pan
+1223: Adjust the heat on the pan
+1224: Stir the onions in the pan
+1225: Adjust the temperature on the pan
+1226: Add the grated potatoes to the onions in a bowl
+1227: Dispose of paper towel waste
+1228: Add pepper spice to the vegetables
+1229: Add pepper spice to the pan
+1230: Stir the seasoned onions in the pan
+1231: Stir the onions in the pan
+1232: Adjust the heat on the pan
+1233: Stir the onions in the pan
+1234: Add pepper spice to the onions in the pan
+1235: Stir the seasoned onions in the pan
+1236: Add henderson relish spicy table sauce  to the onions
+1237: Add tamari sauce to the onions in the pan
+1238: Add blended spices to onions in the pan
+1239: Stir the seasoned onions in the pan
+1240: Add sauteed onions to the saucepan
+1241: Stir the onions in the saucepan
+1242: Adjust the heat on the saucepan
+1243: Stir the onions in the saucepan
+1244: Adjust the heat on the saucepan
+1245: Stir the onions in the saucepan
+1246: Declutter used grater from countertop
+1247: Remove waste from the chopping board on the countertop
+1248: Unwrap sausage from its pack
+1249: Add sausage to the pan
+1250: Refrigerate the unused sausage
+1251: Add sausage to the pan
+1252: Unwrap black pudding
+1253: Slice the black pudding 
+1254: Package the remaining black pudding
+1255: Remove the outer skin of the black pudding
+1256: Add sliced black pudding to sausages in pan
+1257: Dispose of waste on the chopping board
+1258: Remove the knife from the chopping board 
+1259: Wash the knife
+1260: Wipe the knife with a towel
+1261: Turn over sausages in the pan
+1262: Add baked beans to sauteed onions in the saucepan
+1263: Dispose of baked beans can
+1264: Adjust the heat on the saucepan
+1265: Stir the sauteed beans and onions
+1266: Turn over sausages in the pan
+1267: Stir grated potatoes in the bowl
+1268: Add the grated potatoes to the pan
+1269: Turn over sausages in the pan
+1270: Organise ingredients on the countertop
+1271: Chop mushroom
+1272: Slice tomatoes
+1273: Add the sliced tomatoes to the pan
+1274: Stir the sauteed beans and onions in the saucepan
+1275: Taste the sauteed beans and onions
+1276: Add sauteed mushroom to the saucepan
+1277: Stir bean medley in the saucepan 
+1278: Taste the beans medley
+1279: Turn over the grated potatoes in the pan
+1280: Add the sliced mushrooms to the pan
+1281: Stir ingredients in the pan
+1282: Adjust the heat temperature on the pan
+1283: Turn over the ingredients in the pan
+1284: Unpack bread
+1285: Slice bread into smaller sizes
+1286: Add sliced bread to a toaster
+1287: Activate the bread toaster
+1288: Wrap the remaining bread
+1289: Turn over the sauteed potatoes in the pan
+1290: Add oil to the pan
+1291: Turn over the sauteed potatoes in the pan
+1292: Adjust the heat on the pan
+1293: Stir mushrooms in the pan
+1294: Add sauteed mushroom to the plate
+1295: Turn over the grated potatoes in the pan
+1296: Adjust the heat temperature on the pan
+1297: Remove bread from the bread toaster
+1298: Apply butter on the toasted bread
+1299: Add garnished toasted  bread to the plate
+1300: Turn off the cooker
+1301: Add the sauteed potatoes to the plate
+1302: Add ketchup to the plate
+1303: Pours water into a bottle
+1304: Rinse the towel in the kitchen sink
+1305: covers the bottle with a lid
+1306: Leans the bottle with the towel
+1307: places the bottle in the refrigerator
+1308: picks lime from the refrigerator
+1309: slice the lime with a knife
+1310: crush the lime into a cup
+1311: Pours salt into the crushed lime
+1312: Unwrap the butter
+1313: Heat the butter in the microwave
+1314: Add melted butter to the eggs
+1315: Add flavor to the egg mixture
+1316: Add sugar to the egg and butter mixture
+1317: Whisk the mixture
+1318: Grate the carrots
+1319: Add the grated carrots to the mixture
+1320: Add cinnamon powder to the batter
+1321: Add cocoa powder to the batter
+1322: Grease the baking pan
+1323: Spread flour on the baking pan
+1324: Spray the countertop
+1325: Wipe the countertop
+1326: flip steaks in the pan
+1327: stir steaks in pan
+1328: flip steaks in the pan
+1329: stir steaks in pan
+1330: add salt to the potato
+1331: add black pepper
+1332: add garlic to the potato
+1333: mash the potatoes with fork
+1334: Add seasoning to the potato
+1335: mash the potatoes with fork
+1336: Peel the outer slin of the onions
+1337: Regulate the heat temperature of the gas
+1338: Peel the outer skin of the potatoes
+1339: Regulate the heat temperature of the gas
+1340: Peel the outer skin of the potatoes
+1341: Add diced potatoes to the peeled potatoes
+1342: Pack remnants in a pack
+1343: Regulate the heat temperature of the gas
+1344: Dice potatoes
+1345: Add water to the potatoes in a bowl
+1346: Slice onions
+1347: Rinse the grinding stone
+1348: Grate dry pepper
+1349: Add ground pepper to the cooked beans
+1350: Sieve soy milk into a pot
+1351: Heat soy milk on the stovetop
+1352: Grate dry pepper
+1353: Grate nut meg mill on the grinding stone
+1354: Add grated nut meg mill into a bowl
+1355: Grate garlic on the grinding stone
+1356: Grate ginger on the grinding stone
+1357: Add ground ginger into a bowl
+1358: Rinse grinding stone with water
+1359: Slice onions
+1360: Add leaves to the plate
+1361: Slice onions
+1362: Slice garlic
+1363: Grind ginger on the gringind stone
+1364: Dice pepper into uniform cube
+1365: Filter flour with the sieve
+1366: Add flour to the sieve
+1367: Check the doneness of the cooked beans
+1368: Filter flour with a seive
+1369: Filter flour with a sieve
+1370: Measure rice into a tray
+1371: Sort out dirts in the rice
+1372: Check the doneness of the beans
+1373: Sort out dirts in the rice
+1374: Drain water from the beans
+1375: Serve beans in a tray
+1376: Wash rice
+1377: Add rice in a pot
+1378: Mix water with the flour
+1379: Regulate the heat temperature of the stove
+1380: Knead dough with hands
+1381: Regulate the heat temperature of the gas
+1382: Knead dough with hands
+1383: Pre heat pan on the stove 
+1384: Stir rice in the pot
+1385: Rinse hands
+1386: Knead dough with hands
+1387: Add flour in a tray
+1388: Serve sieved tea in each of the cups
+1389: Add milk to tea in each of the cups
+1390: Regulate the heat temperature of the gas
+1391: Stir cooked potatoe
+1392: Regulate the heat temperature of the gas
+1393: Add water to the cooked potatoe
+1394: Roast seeds on the stove
+1395: Roast groundnut on the stove
+1396: Mix corn flour with hands
+1397: Regulate the heat temperature of the gas
+1398: Knead dough with hands
+1399: Heat the dough
+1400: Flatten the dough
+1401: Add oil to a bowl
+1402: Flatten the dough
+1403: Heat dough on the stove
+1404: Regulate the heat temperature of the stove
+1405: Roll the dough into a round shape
+1406: Add oil to the heated dough
+1407: Heat dough on the stove
+1408: Add oil to the heated dough
+1409: Heat dough on the stove
+1410: Regulate heat temperature of the gas
+1411: Roll dough with hands
+1412: Stir cooked potatoe
+1413: Regulate heat temperature of the gas
+1414: Add oil to the heated dough
+1415: Heat dough on the stove
+1416: Add oil to the heated dough
+1417: wash egg
+1418: fetch water into pot
+1419: boil egg in boiling water
+1420: wash egg
+1421: add egg into pot
+1422: wash egg
+1423: add egg into pot
+1424: wash egg
+1425: add egg into pot
+1426: wash egg
+1427: add egg into pot
+1428: wash egg
+1429: add egg into pot
+1430: wash egg
+1431: add egg into pot
+1432: wash egg
+1433: add egg into pot
+1434: fetch water into kettle
+1435: boil water in kettle
+1436: wash orange
+1437: serve orange in plat
+1438: cut orange
+1439: peel outer skin of orange
+1440: turn chakli snack in pan
+1441: strain oil from chakli snack 
+1442: serve chakli snack on a tray
+1443: turn chakli snacks in frying pan
+1444: serve chakli snacks on tray
+1445: turn chakli snacks in pan
+1446: Add the flatbreads to the oil in the pan
+1447: Flip the flatbreads in the oil
+1448: Transfer the flatbreads into a sieve
+1449: Add the flatbreads to the oil in the pan
+1450: Flip the flatbreads in the oil
+1451: Transfer the flatbreads into a sieve
+1452: Add the flatbreads to the oil in the pan
+1453: Flip the flatbreads in the oil
+1454: Transfer the flatbreads into a sieve
+1455: Add the flatbreads to the oil in the pan
+1456: Flip the flatbreads in the oil
+1457: Drain the oil in the flatbreads
+1458: Transfer the flatbreads into a sieve
+1459: Add the flatbreads to the oil in the pan
+1460: Flip the flatbreads in the oil
+1461: Drain the oil in the flatbreads
+1462: Transfer the flatbreads into a sieve
+1463: Stir pastry mix
+1464: Fill a piping bag with the pastry mix
+1465: Designs goyna bori
+1466: Stir pastry mix
+1467: Fill a piping bag with pastry
+1468: Designs goyna bori
+1469: Put chia seed in pastry mix
+1470: Mix ingredients
+1471: Fill piping bag with pastry mix
+1472: Designs goyna bori
+1473: Arranges cookware on a sack
+1474: Rinse hands
+1475: Mix pastry mix
+1476: Put salt in pastry mix
+1477: Stir pastry mix
+1478: Put chia seed in pastry mix
+1479: Mix pastry mix
+1480: Scrape pastry mix from the tray and hands
+1481: Mix pastry mix
+1482: Fill piping bag with pastry mix
+1483: Design goyna bori
+1484: Stir pastry mix
+1485: Fill piping bag with pastry mix
+1486: Designs goyna bori
+1487: breaks egg into bowl
+1488: measures oil in container
+1489: measures milk into container
+1490: adds flour into bowl
+1491: add butter into recipe
+1492: add sugar into recipe
+1493: Adds Baking powder into recipe 
+1494: mixes recipe in bowl
+1495: Adds butter to pan
+1496: puts pancake cover on pan
+1497: puts ingredients into pancake cover
+1498: puts flour inside freezer
+1499: puts sugar inside freezer
+1500: puts egg into refrigerator 
+1501: slice bread 
+1502: places pan on stovetop
+1503: Apply butter on bread
+1504: fries sandwich bread in pan 
+1505: puts sandwich in plate
+1506: fries sandwich bread in pan
+1507: slice sandwich in plate
+1508: slice orange
+1509: squeeze oranges into cup
+1510: puts utensils inside cabinets
+1511: cleans kitchen  utensils
+1512: cleans kitchen space
+1513: cleans kitchen utensils
+1514: place chopping board on the counter top
+1515: add oil to pot
+1516: cut both ends of onions
+1517: heat pot 
+1518: peel outer skin of onions 
+1519: dice onions 
+1520: peel onions outer skin
+1521: dice onions 
+1522: add diced onions to pot
+1523: peel outer skin of onions 
+1524: dice onions 
+1525: get carrot from fridge 
+1526: peel outer sin of carrot
+1527: dice carrot 
+1528: add diced carrot to pot
+1529: peel outer skin of carrot
+1530: dice carrot 
+1531: add diced carrot to pot 
+1532: add carrot to pot 
+1533:  Pours hot water in vegetables
+1534: Places pot in cooker
+1535:  Fetches water into an electric kettle
+1536: boil water
+1537: peel outer skin of carrot
+1538: dice carrot
+1539: add diced carrot to pan 
+1540: dice carrot 
+1541: add diced carrot to pot
+1542: add carrot to pot 
+1543: dice ingredient 
+1544: slice leek 
+1545: add outer skin of leek to pot
+1546: slice leek 
+1547: add leek to pot
+1548: add leek to pot
+1549: cut leek 
+1550: add diced leek to pot
+1551: dice leek 
+1552: add diced leek to pot 
+1553: dice leek 
+1554: add diced leek to pot 
+1555: Remove garlic from container
+1556: peel outer skin of garlic 
+1557: peel garlic skin 
+1558: mash garlic 
+1559: mash garlic 
+1560: dice garlic 
+1561: add diced garlic into pot 
+1562: peel outer skin of potato 
+1563: slice potato 
+1564: add diced potato to pot 
+1565: Stirs sauce in pot
+1566: add hot water to pot 
+1567:  Drains water from vegetable in sauce 
+1568: add hot water into pot of vegetables
+1569: stir soup
+1570: add garlic to soup
+1571: Pours water from seasoning bottle into sauce 
+1572: cut lemon 
+1573: stir soup
+1574: squeeze lemon into soup
+1575: stir soup 
+1576: get seasoning from fridge 
+1577: add spice to soup 
+1578: dispose kitchen waste 
+1579: rinse bowl 
+1580: move kitchen utensils from work surface 
+1581: drinks water 
+1582: rinse sieve 
+1583: rinse spoon 
+1584: rinse knives 
+1585: rinse vegetable peeler 
+1586: rinse knife 
+1587: wash chopping board 
+1588: dry glass cup with kitchen towel
+1589: discard kitchen waste 
+1590: stir soup 
+1591: check if carrot is cooked 
+1592: stir soup 
+1593: divide soup 
+1594: add vegetable stock water to soup 
+1595: return carrot to fridge 
+1596: rinse bowl 
+1597: rinse sieve 
+1598: rinse spoon
+1599: rinse knife 
+1600: wash soup ladle
+1601: wash chopping board 
+1602: drink water 
+1603: serve soup 
+1604: add pepper to soup 
+1605: add seasoning to soup 
+1606: add oil to soup 
+1607: add seasoning to soup 
+1608: cut the mango into small pieces
+1609: add diced mangoes in bowl
+1610: cut out stalk of mango
+1611: cut out damaged part of mango
+1612: cut the mango into small pieces
+1613: add diced mangoes in bowl
+1614: cut the mango into small pieces
+1615: add diced mangoes in bowl
+1616: cut the mango into small pieces
+1617: add diced mangoes in bowl
+1618: slice improperly diced mangoes in bowl
+1619: cut the mango into small pieces
+1620: add diced mangoes in bowl
+1621: cut the mango into small pieces
+1622: add diced mangoes in bowl
+1623: cut out stalk of mango
+1624: cut the mango into small pieces
+1625: add diced mangoes in bowl
+1626: cut the mango into small pieces
+1627: add diced mangoes in bowl
+1628: cut out stalk of mango
+1629: cut the mango into small pieces
+1630: add diced mangoes in bowl
+1631: cut the mango into small pieces
+1632: add diced mangoes in bowl
+1633: cut the mango into small pieces
+1634: add diced mangoes in bowl
+1635: cut the mango into small pieces
+1636: add diced mangoes in bowl
+1637: stir the diced mangoes in bowl
+1638: cut the mango into small pieces
+1639: add diced mangoes in bowl
+1640: Preheat the stovetop
+1641: Preheat a pan over the stovetop
+1642: Add seasonings
+1643: Add seasonings
+1644: Wet hands
+1645: Knead dough with hands
+1646: Wet hands
+1647: Knead dough with hands
+1648: Knead dough with hands
+1649: Wet hands
+1650: Knead dough with hands
+1651: Cut pepper
+1652: Cut dough
+1653: Mold dough with hands
+1654: Adjust stove heat
+1655: Mold dough with hands
+1656: Flat dough
+1657: Bake flatbread on the skillet
+1658: Bake flatbread on the skillet
+1659: Adjust stove heat
+1660: Bake flatbread on the skillet
+1661: Cut dough
+1662: Mold dough with hands
+1663: Bake flatbread on the skillet
+1664: Mold dough with hands
+1665: Bake flatbread on the skillet
+1666: Bake flatbread on the skillet
+1667: Remove baked flatbread from skillet
+1668: Mold dough with hands
+1669: flat dough
+1670: Bake flatbread on the skillet
+1671: Cut dough
+1672: Mold dough with hands
+1673: Bake flatbread on the skillet
+1674: Mold dough with hands
+1675: Bake flatbread on the skillet
+1676: Bake flatbread on the skillet
+1677: Remove baked flatbread from skillet
+1678: Flat dough
+1679: Bake flatbread on the skillet
+1680: Bake flatbread on the skillet
+1681: Bake flatbread on the skillet
+1682: Remove baked flatbread from skillet
+1683: Remove pot of vegetable from stovetop
+1684: Cut dough
+1685: Mold dough with hands
+1686: Flat dough
+1687: Bake flatbread on the skillet
+1688: Cut dough
+1689: Mold dough with hands
+1690: Bake flatbread on the skillet
+1691: Mold dough with hands
+1692: Bake flatbread on the skillet
+1693: Mold dough with hands
+1694: Bake flatbread on the skillet
+1695: Remove baked flatbread from skillet
+1696: Flat dough
+1697: Bake flatbread on the skillet
+1698: Adjust stove heat
+1699: Bake flatbread on the skillet
+1700: Adjust stove heat
+1701: Bake flatbread on the skillet
+1702: Bake flatbread on the skillet
+1703: Remove baked flatbread from skillet
+1704: Cut dough
+1705: Mold dough with hands
+1706: Flat dough
+1707: Bake flatbread on the skillet
+1708: Bake flatbread on the skillet
+1709: Cut dough 
+1710: Mold dough with hands
+1711: Bake flatbread on the skillet
+1712: Mold dough with hands
+1713: Bake flatbread on the skillet
+1714: Remove baked flatbread from skillet
+1715: Flat dough
+1716: Bake flatbread on the skillet
+1717: Cut dough 
+1718: Mold dough with hands
+1719: Bake flatbread on the skillet
+1720: Mold dough with hands
+1721: Bake flatbread on the skillet
+1722: Flat dough
+1723: Bake flatbread on the skillet
+1724: Remove baked flatbread from skillet
+1725: Bake flatbread on heated skillet
+1726: Adjust stove heat
+1727: Bake flatbread on the skillet
+1728: Pour vegetable into pot
+1729: Pour vegetable into pot
+1730: Pour vegetable into pot
+1731: Cut dough
+1732: Mold dough with hands
+1733: Flat dough
+1734: Bake flatbread on heated skillet
+1735: Adjust stove heat
+1736: Bake flatbread on the skillet
+1737: Cut dough
+1738: Mold dough with hands
+1739: Bake flatbread on the skillet
+1740: Bake flatbread on the skillet
+1741: Remove baked flatbread
+1742: Flat dough
+1743: Bake flatbread on the skillet
+1744: Adjust stove heat
+1745: Bake flatbread on the skillet
+1746: Cut dough
+1747: Mold dough with hands
+1748: Bake flatbread on the skillet
+1749: Shape dough with hands
+1750: Dust hand-shaped-dough with flour
+1751: Shape dough with hands
+1752: Dust hand-shaped-dough with flour
+1753: Place hand-shaped dough on kneading board
+1754: Adjust baking flatbread on the skillet
+1755: Roll out dough on kneading board
+1756: Adjust baking flatbread on the skillet
+1757: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1758: Remove baked flatbread from skillet
+1759: Dust roll-out-dough with flour
+1760: Spread dusted flat-dough on kneading board
+1761: Roll out dough on kneading board
+1762: Place flatted dough on heated skillet
+1763: Adjust stove heat
+1764: Bake flatbread on heated skillet rolling round the skillet surface
+1765: Cut dough into desire shape
+1766: Bake both sides of flatbread
+1767: Shape dough with hands
+1768: Adjust baking flatbread on the skillet
+1769: Dust hand-shaped-dough with flour
+1770: Shape dough with hands
+1771: Dust hand-shaped-dough with flour
+1772: Place hand-shaped dough on kneading board
+1773: Adjust baking flatbread on the skillet
+1774: Bake flatbread on heated skillet rolling round the skillet surface
+1775: Remove baked flatbread from skillet
+1776: Roll out dough on kneading board
+1777: Dust roll-out-dough with flour
+1778: Spread dusted flat-dough on kneading board
+1779: Roll out dough on kneading board
+1780:  Place flatted dough on heated skillet
+1781: Adjust stove heat
+1782: Adjust baking flatbread on the skillet
+1783: Cut dough into desire shape
+1784: Shape dough with hands
+1785: Bake both sides of flatbread on heated skillet
+1786: Shape dough with hands
+1787: Dust hand-shaped-dough with flour
+1788: Shape dough with hands
+1789: Dust hand-shaped-dough with flour
+1790: Place hand-shaped dough on kneading board
+1791: Adjust baking flatbread on the skillet
+1792: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1793: Remove baked flatbread from skillet
+1794: Adjust stove heat
+1795: Roll out dough on kneading board
+1796: Dust roll-out-dough with flour
+1797: Spread dusted flat-dough on kneading board
+1798: Roll out dough on kneading board
+1799: Place flatted dough on heated skillet
+1800: Bake flatbread on heated skillet
+1801: Cut dough into desire shape
+1802: Shape dough with hands
+1803: Flip baking flatbread to the other side on the skillet
+1804: Dust hand-shaped-dough with flour
+1805: Shape dough with hands
+1806: Dust hand-shaped-dough with flour
+1807: Place hand-shaped dough on kneading board
+1808: Flip baking flatbread to the other side on the skillet
+1809: Roll out dough on kneading board
+1810: Flip baking flatbread to the other side on the skillet
+1811:  Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1812: Remove baked flatbread from skillet
+1813: Dust roll-out-dough with flour
+1814: Spread dusted flat-dough on kneading board
+1815: Roll out dough on kneading board
+1816: Bake both sides of flatbread on heated skillet
+1817: Cut dough into desire shape
+1818: Shape dough with hands
+1819: Adjust baking flatbread on the skillet
+1820: Dust hand-shaped-dough with flour
+1821: Shape dough with hands
+1822: Dust hand-shaped-dough with flour
+1823: Place hand-shaped dough on kneading board
+1824: Flip baking flatbread to the other side on the skillet
+1825: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1826: Remove baked flatbread from skillet
+1827: Roll out dough on kneading board
+1828: Dust roll-out-dough with flour
+1829: Spread dusted flat-dough on kneading board
+1830: Roll out dough on kneading board
+1831: Bake flatbread on heated skillet
+1832: Cut dough into desire shape
+1833: Shape dough with hands
+1834: Flip baking flatbread to the other side on the skillet
+1835: Shape dough with hands
+1836: Bake both sides of flatbread on heated skillet
+1837: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1838: Dust cut dough with flour
+1839: Shape dough with hands
+1840: Dust hand-shaped-dough with flour
+1841: Roll out dough on kneading board
+1842: Dust roll-out-dough with flour
+1843: Roll out dough on kneading board
+1844: Bake flatbread on heated skillet
+1845: Flip baking flatbread to the other side on the skillet
+1846: Adjust stove heat
+1847: Adjust baking flatbread on the skillet
+1848: Flip baking flatbread to the other side on the skillet
+1849: Place baked flatbread on baking flatbread
+1850: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1851: Remove baked flatbread from skillet
+1852: Cut dough into desire shape
+1853: Shape dough with hands
+1854: Cut dough into desire shape
+1855: Shape dough with hands
+1856: Dust hand-shaped-dough with flour
+1857: Roll out dough on kneading board
+1858: Dust hand-shaped-dough with flour
+1859: Place hand-shaped dough on kneading board
+1860: Roll out dough on kneading board
+1861: Roll out dough on kneading board
+1862: Dust roll-out-dough with flour
+1863: Spread dusted flat-dough on kneading board
+1864: Roll out dough on kneading board
+1865: Bake flatbread on heated skillet
+1866: Adjust stove heat
+1867: Flip baking flatbread to the other side on the skillet
+1868: Adjust baking flatbread on the skillet
+1869: Adjust baking flatbread on the skillet
+1870: Flip baking flatbread to the other side on the skillet
+1871: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1872: Remove baked flatbread from skillet
+1873: Adjust stove heat
+1874: Add salt to vegetable
+1875: Dust cut dough with flour
+1876: Shape dough with hands
+1877: Dust hand-shaped-dough with flour
+1878: Roll out dough on kneading board
+1879: Dust roll-out-dough with flour
+1880: Spread dusted flat-dough on kneading board
+1881: Roll out dough on kneading board
+1882: Roll out dough on kneading board
+1883: Bake flatbread on heated skillet
+1884: Adjust stove heat
+1885: Adjust baking flatbread on the skillet
+1886: Collect dry cow dung
+1887: Flip baking flatbread to the other side on the skillet
+1888: Adjust stove heat
+1889: Adjust baking flatbread on the skillet
+1890: Adjust baking flatbread on the skillet
+1891: Bake both sides of flatbread on heated skillet
+1892: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1893: Remove baked flatbread from skillet
+1894: Cut dough into desire shape
+1895: Shape dough with hands
+1896: Dust hand-shaped-dough with flour
+1897: Shape dough with hands
+1898: Dust hand-shaped-dough with flour
+1899: Roll out dough on kneading board
+1900: Dust roll-out-dough with flour
+1901: Roll out dough on kneading board
+1902: Bake flatbread on heated skillet
+1903: Flip baking flatbread to the other side on the skillet
+1904: Adjust stove heat
+1905:  Adjust baking flatbread on the skillet
+1906: Cut dough into desire shape
+1907: Shape dough with hands
+1908: Flip baking flatbread to the other side on the skillet
+1909: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1910: Remove baked flatbread from skillet
+1911: Shape dough with hands
+1912: Dust hand-shaped-dough with flour
+1913: Shape dough with hands
+1914: Dust hand-shaped-dough with flour
+1915: Roll out dough on kneading board
+1916: Dust roll-out-dough with flour
+1917: Spread dusted flat-dough on kneading board
+1918: Roll out dough on kneading board
+1919: Bake flatbread on heated skillet
+1920: Bake flatbread on heated skillet
+1921: Bake both sides of flatbread on heated skillet
+1922: Adjust stove heat
+1923: Adjust baking flatbread on the skillet
+1924: Adjust stove heat
+1925: Adjust baking flatbread on the skillet
+1926: Flip baking flatbread to the other side on the skillet
+1927: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1928: Remove baked flatbread from skillet
+1929: Adjust stove heat
+1930: Cut dough into desire shape
+1931: Shape dough with hands
+1932: Dust hand-shaped-dough with flour
+1933: Shape dough with hands
+1934: Dust hand-shaped-dough with flour
+1935: Roll out dough on kneading board
+1936: Dust roll-out-dough with flour
+1937: Roll out dough on kneading board
+1938: Bake flatbread on heated skillet
+1939: Adjust stove heat
+1940: Flip baking flatbread to the other side on the skillet
+1941: Cut dough into desire shape
+1942: Shape dough with hands
+1943: Dust hand-shaped-dough with flour
+1944: Shape dough with hands
+1945: Dust hand-shaped-dough with flour
+1946: Place hand-shaped dough on kneading board
+1947: Flip baking flatbread to the other side on the skillet
+1948: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1949: Remove baked flatbread from skillet
+1950: Roll out dough on kneading board
+1951: Dust roll-out-dough with flour
+1952: Roll out dough on kneading board
+1953: Bake flatbread on heated skillet
+1954: Bake flatbread on heated skillet
+1955: Adjust stove heat
+1956: Shape dough with hands
+1957: Flip baking flatbread to the other side on the skillet
+1958: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1959: Remove baked flatbread from skillet
+1960: Shape dough with hands
+1961: Dust hand-shaped-dough with flour
+1962: Roll out dough on kneading board
+1963: Dust roll-out-dough with flour
+1964: Spread dusted flat-dough on kneading board
+1965: Roll out dough on kneading board
+1966: Bake flatbread on heated skillet
+1967: Adjust stove heat
+1968: Flip baking flatbread to the other side on the skillet
+1969: Cut dough into desire shape
+1970: Shape dough with hands
+1971: Adjust baking flatbread on the skillet
+1972: Dust hand-shaped-dough with flour
+1973: Shape dough with hands
+1974: Dust hand-shaped-dough with flour
+1975: Roll out dough on kneading board
+1976:  Flip baking flatbread to the other side on the skillet
+1977: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1978: Remove baked flatbread from skillet
+1979: Dust roll-out-dough with flour
+1980: Spread dusted flat-dough on kneading board
+1981:  Roll out dough on kneading board
+1982: Bake flatbread on heated skillet
+1983: Adjust stove heat
+1984: Bake both sides of flatbread on heated skillet
+1985: Adjust stove heat
+1986: Adjust baking flatbread on the skillet
+1987: Cut dough into desire shape
+1988: Shape dough with hands
+1989: Flip baking flatbread to the other side on the skillet
+1990: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+1991: Remove baked flatbread from skillet
+1992: Dust hand-shaped-dough with flour
+1993: Shape dough with hands
+1994: Dust out flour from the hand
+1995: Adjust stove heat
+1996: Dust hand-shaped-dough with flour
+1997: Roll out dough on kneading board
+1998: Dust roll-out-dough with flour
+1999: Spread dusted flat-dough on kneading board
+2000: Roll out dough on kneading board
+2001: Bake flatbread on heated skillet
+2002: Adjust baking flatbread on the skillet
+2003: Cut dough into desire shape
+2004: Shape dough with hands
+2005: Flip baking flatbread to the other side on the skillet
+2006: Flip baking flatbread to the other side on the skillet
+2007: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+2008: Remove baked flatbread from skillet
+2009: Clean heated skillet with dry cow dung
+2010: Clean heat skillet surface with cloth
+2011: Dust hand-shaped-dough with flour
+2012: Shape dough with hands
+2013: Dust hand-shaped-dough with flour
+2014: Roll out dough on kneading board
+2015: Dust roll-out-dough with flour
+2016: Spread dusted flat-dough on kneading board
+2017: Roll out dough on kneading board
+2018: Bake both sides of flatbread on heated skillet
+2019: Cut dough into desire shape
+2020: Shape dough with hands
+2021: Adjust baking flatbread on the skillet
+2022: Shape dough with hands
+2023: Adjust baking flatbread on the skillet
+2024: Dust hand-shaped-dough with flour
+2025: Shape dough with hands
+2026: Dust hand-shaped-dough with flour
+2027: Roll out dough on kneading board
+2028: Flip baking flatbread to the other side on the skillet
+2029: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+2030: Remove baked flatbread from skillet
+2031: Dust roll-out-dough with flour
+2032: Roll out dough on kneading board
+2033: Adjust stove heat
+2034: Bake flatbread on heated skillet
+2035: Cut dough into desire shape
+2036: Flip baking flatbread to the other side on the skillet
+2037: Roll out dough on kneading board
+2038: Adjust baking flatbread on the skillet
+2039: Dust hand-shaped-dough with flour
+2040: Shape dough with hands
+2041: Dust hand-shaped-dough with flour
+2042: Place hand-shaped dough on kneading board
+2043: Flip baking flatbread to the other side on the skillet
+2044: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+2045: Remove baked flatbread from skillet
+2046: Adjust stove heat
+2047: Roll out dough on kneading board
+2048: Dust roll-out-dough with flour
+2049: Roll out dough on kneading board
+2050: Bake both sides of flatbread on heated skillet
+2051: Cut dough into desire shape
+2052: Shape dough with hands
+2053: Adjust baking flatbread on the skillet
+2054: Dust hand-shaped-dough with flour
+2055: Shape dough with hands
+2056: Dust hand-shaped-dough with flour
+2057: Roll out dough on kneading board
+2058: Flip baking flatbread to the other side on the skillet
+2059: Bake flatbread evenly rolling with already baked flatbread on heated skillet
+2060: Remove baked flatbread from skillet
+2061: Dust roll-out-dough with flour
+2062: Roll out dough on kneading board
+2063: Bake flatbread on heated skillet
+2064: Cut dough
+2065: Mold dough with hands
+2066: Bake flatbread on the skillet
+2067: Mold dough with hands
+2068: Bake flatbread on the skillet
+2069: Bake flatbread on heated skillet
+2070: Adjust stove heat
+2071: Bake flatbread on the skillet
+2072: Bake flatbread on the skillet
+2073: Bake flatbread on the skillet
+2074: Adjust stove heat
+2075: Bake flatbread on the skillet
+2076: Remove baked flatbread from the skillet
+2077: Cut dough
+2078: Mold dough with hands
+2079: Flat dough
+2080: Flat dough
+2081: Bake flatbread on the skillet
+2082: Adjust stove heat
+2083: Bake flatbread on the skillet
+2084: Bake flatbread on the skillet
+2085: Adjust stove heat
+2086: Bake flatbread on the skillet
+2087: Cut dough
+2088: Mold dough with hands
+2089: Bake flatbread on the skillet
+2090: Remove baked flatbread from the skillet
+2091: Flat dough
+2092: Flat dough
+2093: Bake flatbread on the skillet
+2094: Adjust stove heat
+2095: Bake flatbread on the skillet
+2096: Cut dough
+2097: Mold dough with hands
+2098: Bake flatbread on the skillet
+2099: Mold dough with hands
+2100: Bake flatbread on the skillet
+2101: Mold dough with hands
+2102: Bake flatbread on the skillet
+2103: Remove baked flatbread from the skillet
+2104: Flat dough
+2105: Bake flatbread on the skillet
+2106: Cut dough
+2107: Mold dough with hands
+2108: Bake flatbread on the skillet
+2109: Mold dough with hands
+2110: Bake flatbread on the skillet
+2111: Mold dough with hands
+2112: Bake flatbread on the skillet
+2113: Flat dough
+2114: Bake flatbread on the skillet
+2115: Remove baked flatbread from the skillet
+2116: Flat dough
+2117: Bake flatbread on the skillet
+2118: Cut dough
+2119: Mold dough with hands
+2120: Bake flatbread on the skillet
+2121: Mold dough with hands
+2122: Bake flatbread on the skillet
+2123: Bake flatbread on the skillet
+2124: Mold dough with hands
+2125: Bake flatbread on the skillet
+2126: Remove baked flatbread from the skillet
+2127: Flat dough
+2128: Bake flatbread on the skillet
+2129: Bake flatbread on the skillet
+2130: Bake flatbread on the skillet
+2131: Adjust stove heat
+2132: Bake flatbread on the skillet
+2133: Cut dough 
+2134: Bake flatbread on the skillet
+2135: Mold dough with hands
+2136: Bake flatbread on the skillet
+2137: Remove baked flatbread from the skillet
+2138: Mold dough with hands
+2139: Flat dough
+2140: Bake flatbread on the skillet
+2141: Bake flatbread on the skillet
+2142: Cut dough
+2143: Mold dough with hands
+2144: Flat dough
+2145: Bake flatbread on the skillet
+2146: Cut dough
+2147: Bake flatbread on the skillet
+2148: Mold dough with hands
+2149: Bake flatbread on the skillet
+2150: Mold dough with hands
+2151: Bake flatbread on the skillet
+2152: Flat dough
+2153: Flat dough
+2154: Flat dough
+2155: Bake flatbread on the skillet
+2156: Adjust stove heat
+2157: Bake flatbread on the skillet
+2158: Cut dough
+2159: Bake flatbread on the skillet
+2160: Mold dough with hands
+2161: Bake flatbread on the skillet
+2162: Mold dough with hands
+2163: Bake flatbread on the skillet
+2164: Flat dough
+2165: Bake flatbread on the skillet
+2166: Flat dough
+2167: Bake flatbread on the skillet
+2168: rinse pot with water
+2169: heat water on cooker
+2170: rinse plate
+2171: dry plate with napkin
+2172: set tray of baked dough on cooker top
+2173: stir dough with spatula
+2174: regulate oven heat
+2175: reposition ingredients in oven
+2176: regulate oven heat
+2177: Remove the walnut shells to a bowl 
+2178: Remove the walnut kernels to a bowl
+2179: Remove the walnut shells and kernels to the bowls
+2180: remove the walnut shells to a bowl 
+2181: remove the walnut kernels to a bowl
+2182: Add mashed green cumin seed to flour
+2183: Add water to flour
+2184: knead dough with hand in bowl
+2185: Add water to dough
+2186: knead dough with hands
+2187: Add water to dough
+2188: knead dough in the pan 
+2189: clean hands 
+2190: clean jug
+2191: clean hands
+2192: clean dough blender 
+2193: clean jug
+2194: heat the pan on the stovetop
+2195: trash dirt on countertop 
+2196: clean ingredient can
+2197: regulate fried murukku in the pan
+2198: Regulate the fried murukku in the pan
+2199: remove fried murukku in the pan
+2200: Add dough murukku in the pan
+2201: mold dough with hand
+2202: Add dough to shredder
+2203: Flip fried murukku in pan 
+2204: Remove fried murukku from pan
+2205: Put murukku dough in the oil pan
+2206: knead dough
+2207: Put knead dough in the shedder
+2208: Flip fried murukku in the pan
+2209: Knead murukku dough on the pan
+2210: remove fried murukku from pan
+2211: put murukku dough in the pan 
+2212: fill the murukku mould
+2213: shred dough through murukku mould
+2214: knead dough in the pan with hand
+2215: Flip fried murukku dough in the pan
+2216: Adjust murukku dough
+2217: Remove fried murukku from the pan
+2218: Add murukku dough to pan
+2219: shift murukku dough in the pan
+2220: Knead dough in the pan with hand
+2221: Add murukku dough to mould
+2222: knead dough with hand in the pan
+2223: regulate heat in stove
+2224: remove fried murukku dough from pan
+2225: add murukku dough to pan
+2226: Add water to to dough
+2227: knead dough in plate
+2228: add water to dough on plate
+2229: knead dough in the plate
+2230: knead dough in the plate 
+2231: cut dough in the plate
+2232: checking the doughiness of the fried murukku dough in pan
+2233: regulate the heat of the stove
+2234: checking the doughiness of the fried murukku dough in pan
+2235: knead dough on the pan
+2236: coat dough in flour
+2237: smooth dough into a thin circle
+2238: coat smooth dough in flour
+2239: smooth dough on the rolling pin
+2240: knead dough on pan
+2241: Fill murukku dough with mould
+2242: Pressing out the dough through the murukku mould
+2243: remove fried murukku from pan 
+2244: Add unfried dough to the pan
+2245: Checking the fried murukku
+2246: flip fried murukku in the pan
+2247: knead dough on the plate
+2248: Fill murukku mould with dough
+2249: Checking the fried murukku in the pan
+2250: regulate heat in the stove
+2251: Removing the fried murukku from the pan
+2252: check fried murukku 
+2253: set paper for raw dough 
+2254: squeeze murukku dough through mould
+2255: squeeze murukku dough through mould
+2256: get cooking utensils to use
+2257: dice onion into tiny cubes
+2258: pack remaining onions into a container
+2259: get mushroom from plastic container
+2260: Gather ingredients 
+2261: dice onion 
+2262: peel onion
+2263: dice onion
+2264: wash garbage 
+2265: dice cabbage
+2266: add oil
+2267: simmer ingredients 
+2268: stir ingredients 
+2269: separate seed from pepper
+2270: separate seed from pepper
+2271: slice pepper
+2272: add pepper
+2273: stir pepper 
+2274: clean pan 
+2275: cut lime
+2276: squeeze lime in the pan
+2277: stir ingredients
+2278: clean cherry
+2279: slice cherry
+2280: add cherry
+2281: stir cherry 
+2282: add fish
+2283: sear fish in the pan
+2284: clean kitchen
+2285: add seasoning 
+2286: sear fish 
+2287: clean utensils
+2288: dish food 
+2289: rinse potato under tap  with sponge
+2290: wipe hands with towel
+2291: fetch water in pot
+2292: cut potato on chopping board
+2293: put diced potato in pot
+2294: rinse chopping board with knife under tap
+2295: remove celery in wrapper
+2296: store celery in fridge
+2297: rinse celery under tap
+2298: cut celery end
+2299: dispose unwanted celery part in container
+2300: slice celery into thin even pieces
+2301: unwrap fish wrapper
+2302: peel fish skin
+2303: mash fish in bowl with fork
+2304: check diced potato on cooking gas
+2305: mash fish in bowl with fork
+2306: store mashed fish in fridge
+2307: Flatten dough with tortilla press
+2308: Place flattened dough on mat
+2309: Flatten dough with tortilla press
+2310: Place flattened dough on mat
+2311: Flatten dough with tortilla press
+2312: Place flattened dough on mat
+2313: Fill a pot with water
+2314: Adjust heat
+2315: Put chips in a plate
+2316: Put green beans on the plate
+2317: Pour boiled water into the plate
+2318: Mix ingredients
+2319: Dispose of dirt
+2320: Put syrup in ingredient
+2321: Pour boiled water in the ingredient
+2322: Mix ingredients
+2323: Put spice in the ingredients
+2324: Mix ingredients
+2325: Cut cabbage
+2326: Wash cabbage
+2327: Put meat in a pot
+2328: Adjust gas cooker heat
+2329: Stir fry meat
+2330: Adjust heat
+2331: Stir fry meat
+2332: Adjust heat
+2333: Stir fry meat
+2334: Sieve water in cucumber
+2335: Stir fry meat
+2336: Put cucumber in pan
+2337: Stir fry ingredients
+2338: Adjust heat
+2339: Covers pot
+2340: Remove egg and foil in a rice cooker
+2341: Stir rice
+2342: Serve rice on a plate
+2343: replace the cooking pot with a pan on the stove
+2344: dust pan surface
+2345: regulate cooker heat
+2346: arrange the kitchen utensils in cooking area
+2347: sieve flour
+2348: dispose flour dirt
+2349: adjust cooker heat
+2350: arrange cooking utensils
+2351: regulate cooker heat
+2352: regulate cooker heat
+2353: serve milk
+2354: knead dough
+2355: form a thin circle
+2356: add yeast to dough
+2357: knead dough
+2358: cover milk
+2359: form the dough into a thin circle
+2360: flatten dough
+2361: add flour to flatten dough
+2362: flatten dough
+2363: add flour to flatten bread
+2364: flatten bread
+2365: add flat bread to pan
+2366: knead dough 
+2367: cook bread
+2368: knead dough
+2369: add flour to dough
+2370: Press down the dough to flatten it
+2371: cook bread
+2372: regulate heat
+2373: roll out the dough into a thin circle
+2374: flip the bread to cook
+2375: roll out dough into a thin circle
+2376: add yeast to dough
+2377: shape dough into balls
+2378: flip the bread to cook
+2379: roll out the dough into a thin circle
+2380: add flour to dough
+2381: roll out the dough into a thin circle
+2382: add flour to dough
+2383: roll out the dough into a thin circle
+2384: flip the bread to cook
+2385: clean cup
+2386: grease flatbread
+2387: flip bread to cook other side
+2388: transfer cooked flatbread into a tray
+2389: flatten dough with rolling pin
+2390: dip dough into flour
+2391: flatten bread with rolling pin
+2392: add flatbread to pan
+2393: knead dough
+2394: flip bread to cook other side
+2395: roll out dough into a thin circle
+2396: regulate cooker heat
+2397: flip bread to cook other side
+2398: roll out the dough into a thin circle
+2399: flip bread to cook other side
+2400: add yeast to dough
+2401: add flour to dough
+2402: flip bread to cook other side
+2403: grease flatbread with oil
+2404: flatten dough with rolling pin
+2405: flip bread to cook other side
+2406: add flour to dough
+2407: transfer cooked flatbread into tray
+2408: flatten dough with rolling pin
+2409: place flatbread on pan
+2410: knead dough
+2411: flip bread to cook other side
+2412: knead dough
+2413: flip bread to cook other side
+2414: add flour to dough
+2415: flip bread to cook other side
+2416: add yeast to dough
+2417: flip bread to cook other side
+2418: regulate cooker heat
+2419: knead dough
+2420: flip bread to cook other side
+2421: add flour to dough
+2422: flip bread to other side to cook
+2423: flatten dough with rolling pin
+2424: flip bread to other side to cook
+2425: flatten dough with rolling pin
+2426: transfer cooked flat bread to tray
+2427: place flat bread on pan
+2428: regulate cooker heat
+2429: knead dough
+2430: flip bread to cook other side
+2431: knead dough
+2432: flip bread to other side to cook
+2433: add flour to dough
+2434: flip bread to other side to cook
+2435: roll out dough into a thin circle
+2436: flip bread to cook other side
+2437: knead dough
+2438: flip bread to other side to cook
+2439: add yeast to dough
+2440: flip bread to cook other side
+2441: flip bread to cook other side
+2442: add flour to dough
+2443: grease flatbread with oil
+2444: knead dough
+2445: flip bread to cook other side
+2446: flip flatbread to cook other side
+2447: add flour to dough
+2448: put cooked flatbread on tray
+2449: add yeast to dough
+2450: place flatbread on pan
+2451: flip flatbread to other side to cook
+2452: knead dough
+2453: knead dough
+2454: flip bread to cook other side
+2455: knead dough
+2456: flip flatbread to cook other side
+2457: add flour to dough
+2458: flip bread to cook other side
+2459: flatten dough with rolling pin
+2460: grease flatbread
+2461: flatten dough with rolling pin
+2462: knead dough
+2463: flip bread to cook other side
+2464: flatten dough with rolling pin
+2465: flip bread to cook other side
+2466: flip bread to cook other side
+2467: flatten dough with rolling pin
+2468: flip bread to cook other side
+2469: flatten dough with rolling pin
+2470: flip bread to cook other side
+2471: knead dough
+2472: flip to cook other side
+2473: knead dough
+2474: grease flatbread with oil
+2475: knead dough
+2476: add flour to dough
+2477: flatten dough with rolling pin
+2478: flatten dough with rolling pin
+2479: regulate cooker heat
+2480: add flour to dough
+2481: flip bread to cook other side
+2482: flatten dough with rolling pin
+2483: flip bread to cook other side
+2484: roll out dough into thin circle
+2485: flip bread to cook other side
+2486: place flat bread in pan to cook
+2487: knead dough
+2488: flip bread to cook
+2489: flatten dough with rolling pin
+2490: flip bread to cook other side
+2491: dip dough into flour
+2492: flip bread to other side to cook
+2493: flatten dough with rolling pin
+2494: flip bread to other side to cook
+2495: flip bread to other side to cook
+2496: flip bread to other side to cook
+2497: flip bread to cook other side
+2498: add flatbread to pan to heat
+2499: transfer cooked flatbread to a tray
+2500: put flatbread into pan
+2501: dip dough into flour
+2502: flip the bread to cook
+2503: flatten dough with rolling pin
+2504: flatten dough with rolling pin
+2505: flip bread to cook other side
+2506: add flour to dough
+2507: flip bread to cook other side
+2508: flatten dough with rolling pin
+2509: flip bread to cook other side
+2510: flatten bread with rolling pin
+2511: flip bread to cook other side
+2512: place cooked flatbread in a tray
+2513: place flatbread on pan
+2514: clear kitchen surface
+2515: eat fish roll
+2516: flip bread to cook other side
+2517: regulate cooker heat
+2518: flip bread to cook
+2519: regulate heat
+2520: flip flatbread
+2521: add flat bread to pan
+2522: transfer cooked flatbread to tray
+2523: regulate cooker heat
+2524: eat fish roll
+2525: add rice to pot of sand
+2526: stir rice until puffed
+2527: add rice to pot of sand
+2528: stir rice until puffed
+2529: add rice to pot of sand
+2530: stir rice until puffed
+2531: add rice to pot of sand
+2532: stir rice until puffed
+2533: add rice to pot of sand
+2534: stir rice until puffed
+2535: add rice to pot of sand
+2536: stir rice until puffed
+2537: add rice to pot of sand
+2538: stir rice until puffed
+2539: add rice to pot of sand
+2540: stir rice until puffed
+2541: add rice to pot of sand
+2542: stir rice until puffed
+2543: add rice to pot of sand
+2544: stir rice until puffed
+2545: add rice to pot of sand
+2546: stir ice until puffed
+2547: add rice to pot of sand
+2548: stir rice until puffed
+2549: add rice to pot of sand
+2550: stir rice until puffed
+2551: add rice to pot of sand
+2552: stir rice until puffed
+2553: add rice to pot of sand
+2554: stir rice until puffed
+2555: add rice to pot of sand
+2556: stir rice until puffed
+2557: add rice to pot of sand
+2558: stir rice until puffed
+2559: add rice to pot of sand
+2560: stir rice until puffed
+2561: add rice to pot of sand
+2562: stir rice until puffed
+2563: add rice to pot of sand
+2564: stir rice until puffed
+2565: add rice
+2566: stir rice until puffed
+2567: add rice to pot of sand
+2568: stir rice until puffed
+2569: add rice to pot of sand
+2570: stir rice until puffed
+2571: add rice to pot of sand
+2572: stir rice until puffed
+2573: add rice to pot of sand
+2574: stir rice until puffed
+2575: add rice to pot of sand
+2576: stir rice until puffed
+2577: add rice to pot of sand
+2578: stir rice until puffed
+2579: add rice to pot of sand
+2580: stir rice until puffed
+2581: add rice to pot of sand
+2582: stir rice until puffed
+2583: add rice to pot of sand
+2584: stir rice until puffed
+2585: add rice to pot of sand
+2586: stir rice until puffed
+2587: add rice to pot of sand
+2588: stir rice until puffed
+2589: add rice to pot of sand
+2590: stir rice until puffed
+2591: add rice to pot of sand
+2592: stir rice until puffed
+2593: add rice to pot of sand
+2594: stir rice until puffed
+2595: add rice to pot of sand
+2596: stir rice until puffed
+2597: add rice to pot of sand
+2598: stir rice until puffed
+2599: add rice to pot of sand
+2600: stir rice until puffed
+2601: add rice to pot of sand
+2602: stir rice untl puffed
+2603: add rice to pot of sand
+2604: stir rice until puffed
+2605: add rice to pot of sand
+2606: stir rice until puffed
+2607: add rice to pot of sand
+2608: stir rice until puffed
+2609: add rice to pot of sand
+2610: stir rice until puffed
+2611: add rice to pot of sand
+2612: stir rice until puffed
+2613: add rice to pot of sand
+2614: stir rice until puffed
+2615: add rice to pot of sand
+2616: stir rice until puffed
+2617: add rice to pot of sand
+2618: stir rice until puffed
+2619: add rice to pot of sand
+2620: stir rice until puffed
+2621: add rice to pot of sand
+2622: stir rice until puffed
+2623: add rice to pot of sand
+2624: stir rice until puffed
+2625: add rice to pot of sand
+2626: stir rice until puffed
+2627: add rice to pot of sand
+2628: stir rice until puffed
+2629: add rice to pot of sand
+2630: stir rice until puffed
+2631: add rice to pot of sand
+2632: stir rice until puffed
+2633: add rice to pot of sand
+2634: stir rice until puffed
+2635: add rice to pot of sand
+2636: stir rice until puffed
+2637: add rice to pot of sand
+2638: stir rice until puffed
+2639: add rice to pot of sand
+2640: stir rice until puffed
+2641: filter rice with siever
+2642: pour rice into storage container
+2643: filter rice using siever
+2644: pour rice in storage container
+2645: filter rice using siever
+2646: pour rice in storage container
+2647: filter rice using siever
+2648: pour rice into storage container
+2649: slice bread into two
+2650: spread mayonnaese on bread
+2651: place cheese on sliced bread
+2652: spread ketchup on bread
+2653: store ketchup and mayo in refrigerator
+2654: slice grapes on bread
+2655: rinse grapes in kitchen sink
+2656: slice grapes on bread
+2657: rinse hands in sink
+2658: clean hands with cloth
+2659: Stir flatbread in the frypan
+2660: Move the flatbread from the frypan into a bowl
+2661: Put flatbread into the frypan
+2662: Stir flatbread in the frypan
+2663: Stir flatbread in the frypan
+2664: Stir flatbread in the frypan
+2665: Move the flatbread from the frypan into the bowl
+2666: Stir flatbread in the frypan
+2667: Stir flatbread in the frypan
+2668: Stir flatbread in the frypan
+2669: Adjust the bowl on the floor 
+2670: Stir flatbread in the frypan
+2671: Stir flatbread in the frypan
+2672: Move the flatbread from the frypan into the bowl
+2673: Stir flatbread in the frypan
+2674: Stir flatbread in the frypan
+2675: Stir flatbread in the frypan
+2676: Adjust the flatbread in the bowl
+2677: Stir flatbread in the frypan
+2678: Stir flatbread in the frypan
+2679: Move flatbread from the frypan into the bowl
+2680: Stir flatbread in the frypan
+2681: Stir flatbread in the frypan
+2682: Stir flatbread in the frypan
+2683: Stir flatbread in the frypan
+2684: Stir flatbread in the frypan
+2685: Move the flatbread from the frypan into the bowl
+2686: activate the cooker
+2687: stir flour in the pan
+2688: adjust the cooker heat
+2689: stir flour in the pan
+2690: stir flour in the pan
+2691: adjust the cooker heat
+2692: stir flour in the pan
+2693: adjust the cooker heat
+2694: stir flour in the pan
+2695: adjust the cooker heat
+2696: stir flour in the pan
+2697: peel onion
+2698: dice onion
+2699: peel garlic
+2700: dice garlic
+2701: pour vegetable into bowl
+2702: peel carrot
+2703: chop the carrot
+2704: wash mushroom
+2705: dice mushroom
+2706: wash spring onion
+2707: dice spring onion
+2708: de seed red bell pepper
+2709: dice red bell pepper
+2710: regulate cooker heat
+2711: add oil to pan 
+2712: check oil level
+2713: regulate cooker heat
+2714: arrange ingredients
+2715: regulate cooker heat
+2716: check oil level
+2717: regulate cooker heat
+2718: add onion and garlic into pan
+2719: regulate cooker heat
+2720: stir fry onion and garlic
+2721: regulate cooker heat
+2722: stir fry onions and garlic
+2723: cook onions and garlic
+2724: stir fry onions and garlic
+2725: regulate cooker heat
+2726: stir onion and garlic
+2727: add spring onion into pan
+2728: add diced carrot into pan
+2729: stir fry vegetables
+2730: regulate cooker heat
+2731: add diced red pepper to vegetable sauce
+2732: regulate cooker heat
+2733: stir vegetable sauce
+2734: stir vegetable sauce
+2735: regulate cooker heat
+2736: stir vegetable sauce
+2737: regulate cooker heat
+2738: stir fry vegetable
+2739: add salt to vegetable sauce
+2740: add black pepper to vegetable sauce
+2741: regulate cooker heat
+2742: stir vegetable sauce
+2743: add crushed tomato to vegetable sauce
+2744: regulate cooker heat
+2745: stir vegetable sauce
+2746: regulate cooker heat
+2747: add water to vegetable sauce
+2748: regulate cooker heat
+2749: stir vegetable sauce
+2750: stir vegetable sauce
+2751: add thyme to vegetable sauce
+2752: add curry to vegetable sauce
+2753: regulate cooker heat
+2754: stir vegetable sauce
+2755: regulate cooker heat
+2756: stir vegetable sauce
+2757: add mushroom to vegetable sauce
+2758: regulate cooker heat
+2759: stir vegetable sauce
+2760: stir vegetable sauce
+2761: cook vegetable sauce
+2762: add soy sauce to vegetable sauce
+2763: stir vegetable sauce
+2764: regulate heat
+2765: add salt to vegetable sauce
+2766: add black pepper to vegetable sauce
+2767: stir vegetable sauce
+2768: measure pasta
+2769: add boiled water to pan
+2770: regulate cooker heat
+2771: add oil into pan
+2772: add salt to pan
+2773: regulate cooker heat
+2774: add pasta to pan
+2775: adjust water level
+2776: cover pan with lid
+2777: Remove the seeds in the bell pepper
+2778: Cut the bell pepper
+2779: Remove the seeds in the bell pepper
+2780: Cut the bell pepper
+2781: Remove seeds from the bell pepper
+2782: Cut the bell pepper
+2783: Cut the bell pepper
+2784: Peel outer layer of the onion
+2785: Clean onions
+2786: Cut onions into thin slices
+2787: Preheat nonstick tray
+2788: Clean nonstick tray
+2789: Clean nonstick tray
+2790: Mold dough into balls
+2791: Flatten the dough balls with hands
+2792: prepare ingredients
+2793: remove onion outer skin
+2794: cut onions
+2795: detach broccoli vegetable from stem
+2796: cut broccoli vegetable
+2797: clean cauliflower
+2798: remove Boiled Eggs from egg boiler
+2799: cool boiled eggs in water
+2800: wash cauliflower
+2801: cut cauliflower
+2802: cut cauliflower
+2803: wash vegetables
+2804: store vegetable in bag
+2805: refrigerate ingredients
+2806: slice corn
+2807: wash utensils
+2808: clean hands
+2809: dish meal
+2810: add Ingredients to pan
+2811: add sauce to pan
+2812: cover pan
+2813: Lay down the wax paper
+2814: grate dough with grater
+2815: Remove stuck dough on the grater
+2816: Remove dough stick to hands
+2817: store food products in the fridge
+2818: Put the box on the shelf
+2819: Store the bags in the shelf
+2820: Wash hands
+2821: Dry wet hands with napkin
+2822: check the pastrery
+2823: Use the grater to grate the dough
+2824: Remove the dough on the grater
+2825: Separate dough pieces on the wax paper
+2826: Grate dough
+2827: Remove stuck dough on the grater
+2828: Grate dough
+2829: Remove stuck dough on the grater
+2830: Grate dough
+2831: Remove stuck dough on the grater
+2832: Remove stuck dough pieces from both hands
+2833: Separate stuck dough pieces on the wax paper
+2834: Put wax paper on the oven tray
+2835: Put the tray in the oven
+2836: Operate the oven
+2837: Place dirty cooking items in the sink
+2838: Put the nylons in the bin
+2839: Wash clean both hands
+2840: Add oil to tray
+2841: Add flour to oil in tray
+2842: Stir flour mixture
+2843: Grate zucchini
+2844: Clean kitchen utensil
+2845: Dispose zucchini peels
+2846: Mix crepe dough mixture
+2847: Add spice to the mixture
+2848: Mix crepe dough mixture
+2849: Add salt to crepe dough mixture
+2850: Stir crepe dough mixture
+2851: Add spice to oil in pan
+2852: Mix crepe dough 
+2853: Add crepe dough mixture to pan
+2854: Clean hands
+2855: Mix crepe dough mixture in pan
+2856: Add crepe dough mixture to pan
+2857: Add spice to crepe dough mixture in pan
+2858: Steam crepe dough in pan
+2859: Mix dough evenly
+2860: Mix flour
+2861: Mix dough evenly
+2862: Add flour to dough
+2863: Mix dough evenly
+2864: Add flour to dough
+2865: Mix dough evenly
+2866: Add flour to dough
+2867: Mix dough evenly
+2868: Mix dough evenly
+2869: Add flour to dough
+2870: Mix dough evenly
+2871: Mold dough into balls
+2872: Mix dough evenly
+2873: Drain water from washing machine
+2874: Wash clothes in the washing machine
+2875: Scorch dough in microwave
+2876: Set baking conditions on microwave
+2877: Set baking conditions on microwave
+2878: Peel outer skin of garlic
+2879: Gather cooking utensils
+2880: Slice green pepper
+2881: Peel outer skin of garlic
+2882: Cut ginger
+2883: Blend ingredients
+2884: Peel zucchini
+2885: Grate zucchini
+2886: Cut zucchini into smaller parts
+2887: Grate zucchini
+2888: Parch fries with cloth
+2889: Parch fries with cloth
+2890: Add spice to fries
+2891: Melt oil on stovetop
+2892: Mix spice with fries
+2893: Add oil to fries
+2894: Mix fries with ingredients
+2895: Peel potato
+2896: Clean potato
+2897: Slice potato
+2898: Preheat pan with oil on stovetop
+2899: Add crepe dough to hot oil in pan
+2900: Add spice to crepe dough
+2901: Mix crepe dough with spice
+2902: Steam crepe dough in pan
+2903: Check crepe dough in pan
+2904: Regulate heat on stove top
+2905: Turn crepe dough in pan
+2906: Grate ginger
+2907: Light the stove top
+2908: Add ginger to pot
+2909: Checks recipe Book
+2910: Places Ingredients on Kitchen Countertop
+2911: Checks Recipe
+2912: Places Green Peas on the Kitchen Countertop
+2913: Places Ginger on the Kitchen Countertop
+2914: Disposes Trash
+2915: Checks recipe
+2916: Checks Recipe
+2917: Cuts Eggplant Stalk
+2918: Peels Outerskin of Eggplant
+2919: Trashes the Peel of the Eggplant
+2920: Cuts eggplat into smaller pieces
+2921: Checks Recipe
+2922: Peels Outer skin of Onion
+2923: Puts Pot on the stovetop
+2924: Heat up Oil in the Pot
+2925: Saute Ingredients in the Pot
+2926: Pours Eggplant into the Pot
+2927: Adds Soy sauce to the Recipe
+2928: Stirs Ingredients together in the Pot
+2929: Checks rescipe
+2930: Stirs Ingredients in the Pot
+2931: Checks Recipe
+2932: Stirs ingredients together in the Pot
+2933: Adds water to the Ingredients in the pot
+2934: Stirs Ingredients together
+2935: Clean Kitchen floor
+2936: Wipe Kitchen floor with a tissue
+2937: Disposes trash
+2938: Stirs Ingredients in the Pot
+2939: Washes hands
+2940: Stirs Ingredients in the Pot
+2941: Checks Recipe
+2942: Opens can Ingredients
+2943: Stirs Ingredients in Pot
+2944: Adds Sweet corn to the Recipe
+2945: Wash Corander
+2946: Shreds Corander
+2947: Adds Corander into the Recipe
+2948: Clean Hands
+2949: Stirs Ingredients in the Pot
+2950: Adds tomatoe puree to the Recipe
+2951: Adds Milk to the recipe
+2952: Transfers Pot to another stovepot
+2953: Stir fry Sauce
+2954: Reduces Heat
+2955: Adjusts Heat
+2956: Checks recipe
+2957: Adds oil to the recipe
+2958: Adds black pepper to the sauce
+2959: Returns the Kettle
+2960: Returns Black pepper spice
+2961: Retutrns Onions
+2962: Chop onions to smaller sizes
+2963: Gather chopped onions
+2964: Chop onions into smaller sizes
+2965: Heat the oil 
+2966: Add chopped onions to the oil in the pan
+2967: Stir fry the onions in the pan
+2968: roll dough into thin circle
+2969: cook flatbread on skillet
+2970: roll dough into thin circle
+2971: cook flatbread on skillet
+2972: roll dough into thin circle
+2973: cook flatbread on skillet
+2974: roll dough into thin circle
+2975: cook flatbread on skillet
+2976: roll dough into thin circle
+2977: cook flatbread on skillet
+2978: roll dough into thin circle
+2979: roll dough into thin circle
+2980: cook flatbread on a skillet
+2981: roll dough into thin circle
+2982: use phone
+2983: cook flatbread on skillet
+2984: roll dough into thin circle
+2985: cook flatbread on skillet
+2986: roll dough into thin circle
+2987: cook flatbread on skillet
+2988: roll dough into thin circle
+2989: cook flatbread on skillet
+2990: roll dough into thin circle
+2991: Peel outer skin of potato
+2992: Slice potato
+2993: Pour sliced potato into bowl
+2994: Peel outer skin of lotus roots
+2995: Slice lotus roots
+2996: Pour sliced lotus roots into bowl
+2997: Peel outer skin of lotus roots
+2998: Slice lotus roots
+2999: Pour sliced lotus roots into bowl
+3000: Slice mushroom
+3001: Pour sliced mushroom into bowl
+3002: Slice mushroom
+3003: Pour sliced mushroom into bowl
+3004: Slice mushroom
+3005: Pour sliced mushroom into bowl
+3006: Unpack sausage
+3007: Slice sausage
+3008: Slice tofu
+3009: Pour sliced tofu into bowl
+3010:  Regulate heat of the cooker.
+3011: Slice tomato
+3012: Transfer sliced tomato to a bowl
+3013: Add lettuce to a bag
+3014: Add tomato the bag
+3015: Slice tomato
+3016: Add oil to pan
+3017:  Add sliced tomato to the frying pan.
+3018: Dispose tomato in the trash bag
+3019: Peel onion
+3020: Put sliced onion in the pan
+3021: Stir fry ingredients in the pan
+3022: Regulate heat of the cooker.
+3023: Stir fry ingredients in the pan
+3024: Peel mushrooms
+3025: Adjust pan
+3026: Add sliced mushroom to the pan.
+3027: Regulate heat of cooker
+3028: Stir ingredients in the pan
+3029: Peel mushroom
+3030: Add sliced mushroom in the pan
+3031: Peel mushroom
+3032: Add sliced mushroom in the pan
+3033: Put washed mushroom in the pan
+3034: Rinse knife
+3035: Dispose bowl in the trash bag
+3036: Rinse chopping board
+3037: Stir ingredients in the pan.
+3038: Regulate heat of the cooker
+3039:  Add salt to the ingredients in the pan
+3040: Stir ingredients in the pan.
+3041:  Add eggs to veggies
+3042: Wipe hands with towel
+3043: Stir ingredients in the pan.
+3044: Stir egg in the frying pan.
+3045:  Add egg to plate.
+3046: Slice yam
+3047: Add yam to frying pan.
+3048: Slice yam
+3049: Add yam to frying pan.
+3050: Slice yam
+3051: Add yam to frying pan.
+3052: Slice yam
+3053: Add yam to frying pan.
+3054: Refrigerate yam
+3055: Remove strawberries leaves.
+3056: Rinse strawberries.
+3057: Put strawberries on a chopping board.
+3058: Peel banana
+3059: Dice banana.
+3060:  Clean coffee filter
+3061:  Add coffee to the filter
+3062: Fix coffee filter in the coffee maker
+3063:  Add water to the coffee maker
+3064: Place the coffee jug in coffee maker
+3065: Refrigerate strawberry
+3066: Add milk to mixture.
+3067: Add cream to mixture.
+3068: Stir mixture
+3069: boils water with pot
+3070: turn on stove top
+3071: pours boiled water into pot
+3072: adjusts heat temperature on stovetop
+3073: gathers ingredient
+3074: adds dumplings into pan
+3075: stores dumplings inside freezer
+3076: gathers ingredient
+3077: Adds sauce to recipe
+3078: stirs recipe
+3079: pours noodles into recipe
+3080: stores noodles into cabinets
+3081: stirs recipe
+3082: unwraps lettuce
+3083: adds unwrapped lettuce into recipe
+3084: dice cucumber
+3085: disposes lettuce waste
+3086: cuts cheese
+3087: stirs recipe
+3088: adds soy sauce 
+3089: cleans kitchen
+3090: adds cheese
+3091: breaks egg into recipe
+3092: stirs recipe with chopstick
+3093: gathers ingredients
+3094: adds sauce to recipe
+3095: stirs recipe
+3096: gathers serving plate
+3097: serves noodles into plate
+3098: adds sliced ingredients to noodles
+3099: peel off skin of ginger
+3100: cuts ginger into small sizes with knife
+3101: peel off bad parts of ginger
+3102: cut ginger into small sizes with knife
+3103: scrape off ginger peel with knife
+3104: cuts ginger into small pieces with knife
+3105: peel ginger skin with knife
+3106: cuts ginger into small sizes with knife
+3107: add green peas to blender cup
+3108: add grain to blender cup
+3109: add salt to blender cup
+3110: add water to ingredients in blender cup
+3111: meld ingredients with blender
+3112: saute pepper mix in pan
+3113: add oil to pepper mix
+3114: add curry leaves to pan
+3115: stir pepper mix in pan
+3116: add pan ingredients into grinded paste
+3117: combine ingredients with grinded paste
+3118: wash vegetables under running water
+3119: clean utensils
+3120: scrape off zucchini skin with peeler
+3121: dice zucchini
+3122: Cut bottle gourd
+3123: add pancake batter to the pan
+3124: dice bottle gourd
+3125: slice chilli pepper
+3126: add water to diced bottle gourd
+3127: add salt to diced bottle gourd
+3128: heat bottle gourd
+3129: heat oil in pan
+3130: add seasonings to oil
+3131: stir seasonings in oil
+3132: add diced zucchini to oil
+3133: stir diced zucchini in pan
+3134: add pepper to blender cup
+3135: add thyme to blender cup
+3136: add grain to blender cup
+3137: blend ingredients
+3138: rinse plate
+3139: add blended grain to plate
+3140: add water to pot
+3141: stir ingredients in pot
+3142: add oil to pot
+3143: stir ingredients in pot
+3144: add water to pot
+3145: stir ingredients in pot
+3146: add grain to zucchini stir fry
+3147: stir ingredients in pan
+3148: add water to pot of gourd
+3149: stir gourd mixture in pot
+3150: stir pancake batter in bowl
+3151: dish pancake in a food flask
+3152: add pancake batter to the pan
+3153: flip the pancake with a spatula
+3154: flip pancake with spatula
+3155: dish pancake in food flask
+3156: add pancake batter to pan
+3157: clean hands with towel
+3158: flip the pancake with a spatula
+3159: dish pancake in a food flask
+3160: add pancake batter to the pan
+3161: flip the pancake with a spatula
+3162: dish pancake in a food flask
+3163: add pancake batter to the pan
+3164: flip the pancake with a spatula
+3165: dish pancake in a food flask
+3166: add pancake batter to the pan
+3167: flip pancake with spatula
+3168: dish pancake in food flask
+3169: add pancake batter to pan
+3170: Add hot dogs to the mild
+3171: Add hot dogs to the spicy broth
+3172: Dispose carrot peels
+3173: Wipe kitchen countertop
+3174: Clean kitchen towel
+3175: Clean carrot
+3176: Peel sweet potato
+3177: Chop carrot
+3178: Peel sweet potato
+3179: Slice sweet potatoes
+3180: Put sliced sweet potatoes in baking pan
+3181: Add oil to sliced sweet potatoes in baking pan
+3182: Put sliced sweet potatoes in oven
+3183: Dispose waste on kitchen countertop
+3184: Wipe kitchen countertop
+3185: Clean hands with a towel
+3186: Peel white onion
+3187: Slice white onion
+3188: Peel garlic
+3189: Chop garlic
+3190: Dispose waste on kitchen countertop
+3191: Store remaining garlic in cabinet
+3192: Check the degree of heat in sauce pan
+3193: Add vegetables to sauce pan
+3194: Stir vegetable sauce
+3195: Add salt to vegetable sauce
+3196: Stir vegetable sauce
+3197: Remove pan baking from oven
+3198: Remove over roasted potatoes from baking pan
+3199: Put baking pan in oven
+3200: Peel red apple
+3201: Chop red apple
+3202: Peel red apple
+3203: Slice red apple
+3204: Peel red apple
+3205: Slice red apple
+3206: Peel red apple
+3207: Slice red apple
+3208: Peel red apple
+3209: Gather cake ingredients
+3210: Measure flour in mixing bowl
+3211: Slice green apples
+3212: Put sliced green apples in mixing bowl
+3213: Slice green apples
+3214: Put sliced green apples in mixing bowl
+3215: Add measured flour to mixing bowl
+3216: Add measured sugar to mixing bowl
+3217: Add measured evaporated milk to mixing bowl
+3218: Add measured oil to mixing bowl
+3219: Add butter to mixing bowl
+3220: Stir cake batter
+3221: Add evaporated milk to batter
+3222: Stir cake batter
+3223: Add cinnamon spice to batter
+3224: Stir cake batter 
+3225: Add chopped apples to cake batter
+3226: Stir cake batter
+3227: Add chopped apples to cake batter
+3228: Stir cake batter
+3229: Pour cake batter into mixing bowl
+3230: Pour baking powder into cake batter
+3231: Stir cake batter
+3232: Pour baking powder to cake batter
+3233: Stir cake batter
+3234: Pour cake batter into baking pan
+3235: Slice green apple
+3236: Arrange green apple slices on cake batter
+3237: Pour vanilla essence ion cake batter
+3238: Pour cinnamon spice on cake batter
+3239: Rinse whisk
+3240: Rinse cup
+3241: Measure milk into a pan
+3242: Pour pudding in the pan
+3243: Stir pudding
+3244: Stir pudding
+3245: Adjust heat
+3246: Stir pudding
+3247: Serve pudding on a plate
+3248: Stir pudding in the plate
+3249: Scrape pudding into the plate
+3250: Breaks nuts with a nut cracker
+3251: Breaks nuts with a nut cracker
+3252: Peels shell off the nuts
+3253: Breaks nuts with a nut cracker
+3254: Breaks nuts with a nut cracker
+3255: Breaks nuts with a nut cracker
+3256: Cut onion tip
+3257: Trash onion tip into a trash bag
+3258: Peel outer layer of the onion
+3259: Slice onion on the chopping board
+3260: Remove dirt from the center of the sliced onion
+3261: Slice onion on the chopping board
+3262: Peel out layer of the onion
+3263: Cut onion tip
+3264: Trash cut onion tip in trash bag
+3265: Peel out layer of the onion in a trash bag
+3266: slice onion on the chopping board
+3267: Remove dirt from the center of the sliced onion
+3268: Get a spoon
+3269: Stir minced meat with a spoon
+3270: Add dropped ingredient on the gas burner to the minced meat
+3271: Stir minced meat with a spoon
+3272: Adjust gas knob
+3273: Get pot from the cabinet
+3274: Add water to the pot
+3275: Put pot on the gas burner
+3276: Get rice from the cabinet
+3277: Pour rice into pot of water
+3278: Place rice on the kitchen countertop
+3279: Add salt to pot of rice on the gas burner
+3280: Place salt on the kitchen countertop
+3281: Adjust gas knob
+3282: Adjust gas knob
+3283: Stir minced meat on the gas burner
+3284: Cut garlic bag
+3285: Detach garlic bulb 
+3286: Get garlic mincer from the drawer
+3287: Mince garlic into the minced meat sauce
+3288: scrape minced garlic into the minced meat sauce
+3289: Remove garlic skin from the mincer
+3290: Mince garlic into the minced meat sauce
+3291: Scrape minced garlic into the minced meat sauce
+3292: Remove garlic skin from the mincer
+3293: Mince garlic into the minced meat sauce
+3294: Scrape minced garlic into the minced meat sauce
+3295: Remove garlic skin from the mincer
+3296: Stir minced meat sauce on the gas burner
+3297: Adjust the gas burner
+3298: Stir minced meat sauce on the gas burner
+3299: Add sliced vegetables to minced meat sauce
+3300: Stir minced meat sauce on the gas burner
+3301: Stir minced meat sauce on the gas burner
+3302: Add dropped ingredient on the gas top to the minced meat sauce
+3303: Collect dropped ingredient with spoon from gas top into the minced meat sauce
+3304: Stir minced meat sauce on the gas burner
+3305: Place containers on the cabinet
+3306: Trash dirt from countertop to trash bag
+3307: Trash dirt from the hand to the trash bag
+3308: Return garlic to garlic bag
+3309: Place garlic bag into the cabinet
+3310: Pour vegetable pieces from chopping board into the minced meat sauce
+3311: Place chopping board and garlic mincer in the sink
+3312: Place knife in the sink
+3313: Place container from countertop to the cabinet
+3314: Get tomato sauce, avocado and pack of cheese from the fridge to the counter top
+3315: Gather ingredients from the chiller
+3316: Stir boiling rice with spoon on the gas burner
+3317: Remove boiling rice from gas burner
+3318: Stir removed boiling rice on the gas top
+3319: Return rice to the gas burner
+3320: Stir boiling rice with spoon on the gas burner
+3321: Spread spinach on the tortillas
+3322: Get a grater
+3323: Grade cheese in a place
+3324: add flour to custard in a bowl
+3325: stir flour with custard to evenly mix
+3326: add flour to custard mixture in bowl
+3327: stir flour with custard to evenly mix
+3328: rinse hands with water
+3329: stir flour with custard to evenly mix
+3330: stir custard mixture in bowl
+3331: add sugar to custard mixture in bowl
+3332: stir custard mixture in bowl
+3333: untie spinach
+3334: cut spinach.
+3335: untie spinach
+3336: Grinds the wheat in the millstone
+3337: Grinds the wheat in the millstone
+3338: Cut banana tip
+3339: Remove banana peel
+3340: Slice banana
+3341: Put banana in bowl of water
+3342: Cut banana tip
+3343: Remove banana peel
+3344: Slice banana
+3345: Put banana in bowl of water
+3346: Dice bread
+3347: Add diced bread into bowl
+3348: Stir lasagna mixture
+3349: Add tomato paste
+3350: Add tomato sauce
+3351: Add milk to lasagna mixture
+3352: Stir lasagna mixture in bowl
+3353: Add salt to lasagna mixture
+3354: Add spices to lasagna mixture 
+3355: Stir lasagna mixture 
+3356: Mash lasagna mixture with hands
+3357: Add oil to lasagna mixture
+3358: Stir lasagna mixture
+3359: Put lasagna mixture in baking pan
+3360: Arrange lasagna in lasagna mixture
+3361: Add rice to a container
+3362: Add puff rice to a sieve
+3363: Remove dirt from the rice
+3364: Add rice to a container
+3365: Add rice to a container
+3366: Remove dirt from rice
+3367: Add rice to a container
+3368: Remove dirt from rice
+3369: Add rice in a container
+3370: Pour rice in a container
+3371: Remove dirt from rice
+3372: Add rice in a container
+3373: Remove dirt from rice
+3374: Pour rice in a container
+3375: Remove dirt from rice
+3376: Pour rice in a container
+3377: Pour rice in a sieve
+3378: Remove dirt from the rice
+3379: Pour rice in a container
+3380: Remove dirt from rice
+3381: Stir the oil
+3382: Add groundnut to the oil in the pan
+3383: Stir fry ground nut
+3384: Add green peas to the stir fried groundnut
+3385: Sort the recipe in the pan
+3386: Add  flakes to the recipe
+3387: Sort recipe in the pan
+3388: Stir fry green peas and flakes
+3389: Add green leaf to the oil
+3390: Stir fry green leaves in oil
+3391: Sort stir fried green leaf
+3392: Add garlic to the oil
+3393: Stir fry garlic
+3394: Add pepper to the recipe
+3395: Stir fry recipe
+3396: Add rice flakes to the recipe
+3397: Stir fry rice
+3398: Peel the mango
+3399: Slice the mango peels
+3400: Transfer the mango peels to a bowl
+3401: Peel the mango
+3402: Transfer the mango peels to the bowl
+3403: Peel the mango into a bowl
+3404: Peel the mango
+3405: Peel the mango
+3406: Dice the mango peels
+3407: Shuffle the mango slices
+3408: Dice the mango slices
+3409: Shuffle the mango slices
+3410: Dice the mango slices
+3411: Shuffle the mango slices
+3412: Dice the mango slice
+3413: Season the mango slices with salt
+3414: Spice the mango slices with pepper
+3415: Places a pan on cooker
+3416: turn on the cooker
+3417: Adds sugar to the pan
+3418: Spreads the sugar in the pan
+3419: Mix the sugar in the pan
+3420: mix the sugar in the pan
+3421: Pour sugar into a pan
+3422: spreads the sugar in the pan
+3423: Pours sugar into a pan
+3424: Spreads the sugar in the bowl
+3425: Add cooking syrup to the mixture in a bowl
+3426: Spreads the cooking syrup in the bowl
+3427: Adds condensed milk to the blender
+3428: Adds coconut water to the blender
+3429: Adds cooking syrup to the blender
+3430: Blends the ingredients
+3431: rinse bowl in the kitchen sink
+3432: Wipes the bowl with a tissue
+3433: pours ingredients into a bowl
+3434: Adds coconut water to the blender
+3435: Adds cream cheese to the blender
+3436: Blends the ingredients
+3437: Adds coconut water 
+3438: Blends the ingredients
+3439: Adds egg to the blender
+3440: Blends the ingredients
+3441: Whisk the mixture in the bowl
+3442: Adds condensed milk to the mixture in the bowl
+3443: Whisk the mixture in the bowl
+3444: Adds cooking syrup to the mixture
+3445: Whisk the mixture in the bowl
+3446: pours the mixture into a bowl
+3447: wipe table
+3448: put item in refrigerator
+3449: place pan on stovetop
+3450: heat milk
+3451: pour tea to the boiling water
+3452: discard trash
+3453: wash pan
+3454: arrange pan in rack
+3455: rinse blender
+3456: pour grains in blender
+3457: pour water in blender
+3458: blend grains
+3459: rinse pot
+3460: turn on cooker
+3461: pour ingredient in water
+3462: blend grains
+3463: drink tea
+3464: blend grains
+3465: drink tea
+3466: turn off blender
+3467: rinse bowl
+3468: pour blended grain in bowl
+3469: add water into blender
+3470: blend grain
+3471: pour blended grain in bowl
+3472: wash blender
+3473: pour milk
+3474: pour milk 
+3475: blend milk
+3476: pour milk into bowl
+3477: rinse blender
+3478: rinse lid
+3479: get bowl from cabinet
+3480: cut coconut into small pieces
+3481: blend coconut
+3482: get chopping board
+3483: rinse cucumber
+3484: cleans pan
+3485: rinse cucumber
+3486: cut cucumber
+3487: put cucumber in refrigerator
+3488: turn on blender
+3489: pour water into blender
+3490: turn on blender
+3491: turn off blender
+3492: wash bowl
+3493: rinse pack
+3494: add blended coconut into bowl
+3495: rinse blender
+3496: dice cucumber
+3497: rinse bowl
+3498: cut cucumber into smaller pieces
+3499: dispose dirt
+3500: rinse pan
+3501: stir boiling grain in pan
+3502: pour water
+3503: light cooker
+3504: pour ingredient
+3505: cover pan with lid
+3506: cleans table
+3507: clean table
+3508: open cellophane on dough pack
+3509: dispose cellophane
+3510: dice dough 
+3511: trash plastic
+3512: rinse pan
+3513: slice garlic
+3514: place pan on cooker
+3515: turn on cooker
+3516: light cooker
+3517: pour cooking oil in pan
+3518: pour salt
+3519: pour dough
+3520: stir stir fry dough in pan
+3521: pour cooking oil
+3522: stir stir fry dough in pan
+3523: pour pepper into blender
+3524: blend pepper
+3525: transfer blended pepper into bowl
+3526: wash blender
+3527: light on cooker
+3528: move around dough in pan
+3529: get milk bowl from fridge
+3530: transfer milk to another bowl
+3531: rinse bowl
+3532: screw up pot cover
+3533: sewer water to bowl
+3534: pour ingredient
+3535: pour water
+3536: move around ingredient in pan
+3537: move around dough in pan
+3538: regulate heat
+3539: move around dough in pan
+3540: get bowl
+3541: transfer stir fry dough to bowl
+3542: put food into bowl
+3543: place pot in sink
+3544: close pot
+3545: add oil to pan
+3546: return oil to shelf
+3547: close pot
+3548: wash out dishes
+3549: array dishes
+3550: array utensils on counter top
+3551: stir food
+3552: array utensils
+3553: wipe counter top
+3554: place pot on cooker
+3555: light on cooker
+3556: move around food
+3557: rinse pan
+3558: arrange utensils
+3559: stir food
+3560: add water to food in pan
+3561: stir food
+3562: pour ingredient
+3563: stir food
+3564: pour cooking oil
+3565: stir food
+3566: cover plate with lid
+3567: warm pan
+3568: stir food
+3569: protect hands
+3570: sewer water
+3571: Get chopping board 
+3572: sharpen kitchen knife
+3573: rinse eggplant
+3574: peel outer skin of garlic
+3575: dispose outer skin of garlic
+3576: chop garlic into small pieces
+3577: rinse chilli pepper
+3578: chop chilli pepper into small pieces
+3579: wrap left over chilli pepper in paper bag
+3580: measure rice on a kitchen scale
+3581: rinse rice
+3582: add hot water to rice in the pot
+3583: stir rice 
+3584: clean chopping board
+3585: Clean kitchen knife
+3586: clean vegetable crusher 
+3587: clear kitchen surface 
+3588: drain water from rice 
+3589: serve rice
+3590: serve vegetable sauce 
+3591: garnish rice with spring onions 
+3592: serve food on dining table 
+3593: peel outer skin of garlic
+3594: discard garlic peel 
+3595: chop garlic 
+3596: add chopped vegetables to pot 
+3597: crush garlic 
+3598: rinse plums
+3599: slice plums
+3600: stir vegetables
+3601: check rice
+3602: slice plums 
+3603: heat plums in the microwave 
+3604: sort spices
+3605: read recipe book
+3606: return soy sauce 
+3607: add turmeric to soup
+3608: add water to soup
+3609: clear kitchen surface 
+3610: discard rice pack 
+3611: store rice in plastic bag 
+3612: pick rice and put in pack 
+3613: drain colander 
+3614: dry kitchen utensils with towel 
+3615: cover pot with lid 
+3616: clean kitchen utensils 
+3617: clean sieve
+3618: wash chopping board 
+3619: clean chopping board
+3620: clean tin 
+3621: clean cups 
+3622: rinse sieve 
+3623: clean kitchen surface 
+3624: arrange cutlery on dining table 
+3625: clear kitchen surface 
+3626: Set the bowl
+3627: Set the measuring cup
+3628: Get the flour 
+3629: Measure the flour with the measuring cup
+3630: Add the flour to the bowl
+3631: Stir the flour with chop stick
+3632: Measure warm water
+3633: Add the water while mixing
+3634: Knead the dough with hands
+3635: Add boiled water
+3636: Knead dough with hands
+3637: Clear the bowl
+3638: Clear the cup
+3639: Adjust the bowl on the table
+3640: Clear the electric jug
+3641: Sprinkle flour on the countertop
+3642: Knead the dough on the countertop
+3643: Grease the bowl
+3644: Puts dough in the bowl
+3645: Grease the dough
+3646: Wet the napkin with water
+3647: Cover the dough with the wet napkin
+3648: Set the dough aside
+3649: Wipes hand with towel
+3650: Cover the cooking oil
+3651: Arrange the spoon in a cup
+3652: Wet the napkin
+3653: Apply spray on the countertop
+3654: Wipe the countertop 
+3655: Wash the napkin in the sink
+3656: Set the cutting tools on the table
+3657: Wash the spring onions
+3658: Cut the stem of the spring onions
+3659: Peel the spring onions
+3660: Chop the spring onions
+3661: Store the ingredients in a container
+3662: Set the pot on the cooker
+3663: Add oil
+3664: Add flour
+3665: Turn on the cooker
+3666: Stir the flour in the pot
+3667: Peel the carrot
+3668: Trash the peel in a bin
+3669: Slice carrot
+3670: Crack the egg
+3671: Add water to the egg
+3672: Add oil to the pan
+3673: Whisk the egg with a fork
+3674: Add the egg to the pan
+3675: Cut the bell pepper from the pedicel 
+3676: Dice the bell pepper
+3677: Place a pot on a scale
+3678: Turn on the scale
+3679: Pour seeds in the pan
+3680: Pour water into the pan
+3681: Put salt in ingredients
+3682: Mix ingredients
+3683: squeeze the batter in piping bag on the mat
+3684: Fill the piping bag with the batter
+3685: squeeze the batter in piping bag on the mat
+3686: Fill the piping bag with the batter
+3687: squeeze the batter in piping bag on the mat
+3688: cleans pipping bag
+3689: clean pipe
+3690: Peel onion
+3691: Slice onion
+3692: Slice onion
+3693: Pour onion into a pan
+3694: Peel sweet potatoes
+3695: Peel yam potato
+3696: Dice yam potato
+3697: Dice sweet potato
+3698: Move diced potatoes to a tray
+3699: Dice sweet potatoe
+3700: Moves diced potato to the tray
+3701: Sort diced potatoes in the tray
+3702: Pour oil on diced potatoes
+3703: Pour chilli pepper on the diced potaoes
+3704: Mix ingredients with hands
+3705: Dice carrot
+3706: Peel carrot
+3707: Dice carrot
+3708: Peel carrot
+3709: Dice carrot
+3710: Adjust heat
+3711: Pour diced carrot in a pan
+3712: Cut broccoli
+3713: Put broccoli in a fridge
+3714: Cut broccoli
+3715: Cut ginger
+3716: Peel garlic
+3717: Put diced broccoli in a pot
+3718: Mix ingredients
+3719: Pour a glass of water in the pot
+3720: Dice red chilli pepper
+3721: Remove seeds in the red chilli pepper
+3722: Dice red chilli pepper
+3723: Remove seeds in the red chilli pepper
+3724: Adjust cooker heat
+3725: Clear kitchen counter
+3726: Remove baked potatoes from an oven
+3727: Turn baked potatoes
+3728: Put baked potatoes in the oven
+3729: Pour curry powder in a bowl
+3730: Pour ground pepper into the bowl
+3731: Pour chili pepper into the bowl
+3732: Pour black ground pepper into the bowl
+3733: Pour chili pepper into the bowl
+3734: Sprinkle seasoning into the mix
+3735: Turn on scale
+3736: Measure rice on the scale
+3737: Put diced red chilli pepper into the pot
+3738: Grate garlic into the pot
+3739: Mix ingredient
+3740: Mix ingredients
+3741: Put spices in the ingredients
+3742: Mix ingredients
+3743: Put diced vegetables into the pot
+3744: Mix ingredients
+3745: Remove baked potatoes from a oven
+3746: Checked baked potatoes with a knife
+3747:  Adjust oven heat
+3748: Put baked potatoes in the oven
+3749: Pour curry in a plate
+3750: Pour black pepper into the plate
+3751: Pour chili pepper in the plate
+3752: Pour seasoning into pot
+3753: Mix ingredients
+3754: Put ketchup sauce into the pot
+3755: Mix ingredients
+3756: Put tomato paste into the pot
+3757: Mix ingredients
+3758: Mix ingredients
+3759: Taste ingredients
+3760: Remove baked ingredients from a oven
+3761: Turn baked potatoes
+3762: wash the pan 
+3763: add water to pan
+3764: boil water on cooker
+3765: add fish fillet into boiling water
+3766: adjust the heat of the oven
+3767: wash lettuce
+3768: add lettuce into the pan 
+3769: wash lettuce
+3770: add lettuce into the pan
+3771: wash lettuce
+3772: add lettuce into pan
+3773: wash pumpkin
+3774: dice pumpkin into smaller pieces
+3775: add pumpkin to pan 
+3776: wash meat
+3777: dice meat into smaller pieces
+3778: boil meat
+3779: adjust the heat of the cooker
+3780: wash bell pepper
+3781: dice black pepper
+3782: wash cucumber
+3783: dice cucumber
+3784: wash tomatoes
+3785: dice tomato
+3786: stir meat
+3787: adjust heat of the cooker
+3788: add soy sauce
+3789: add black pepper
+3790: add bay leaf
+3791: add garlic powder
+3792: add chili pepper
+3793: add bell pepper
+3794: add salt
+3795: add curry
+3796: add thyme
+3797: stir meat
+3798: adjust heat of the cooker
+3799: add water to meat
+3800: cover pot with lid
+3801: regulate cooker heat
+3802: pluck celery leaf 
+3803: dice celery into smaller pieces
+3804: wash ginger
+3805: dice ginger into smaller pieces
+3806: add chopped ginger into the meat
+3807: add soy sauce to vegetables
+3808: add sesame oil to vegetable
+3809: add salt to vegetable
+3810: taste vegetable soup
+3811: add crayfish powder
+3812: stir vegetable
+3813: add tomato paste
+3814: stir vegetable
+3815: scoops vegetable into pot
+3816: dispose trash
+3817: arrange bottles into fridge
+3818: dispose trash
+3819: wash pan
+3820: heat pan
+3821: wipe pan
+3822: break egg into a bowl
+3823: wash hand
+3824: whisk egg
+3825: add salt to egg
+3826: add locust bean to pan
+3827: add egg mixture to pan
+3828: stir egg mixture
+3829: add diced vegetables
+3830: add soy sauce
+3831: stir stir fry vegetables
+3832: stir fry vegetables
+3833: add salt to vegetables
+3834: stir fry vegetables
+3835: add tomato paste
+3836: stir vegetable
+3837: taste vegetables
+3838: stir vegetables
+3839: adjust heat of cooker
+3840: cover pan  with lid
+3841: clean surface of cooker
+3842: regulate cooker heat
+3843: add sliced beef in macaroni
+3844: add sliced liver to macaroni
+3845: regulate cooking gas heat
+3846: break raw egg in macaroni
+3847: rinse hand under tap
+3848: add milk in macaroni
+3849: stirs macaroni in pot
+3850: add milk in macaroni
+3851: add pepper in macaroni
+3852: grates cheese into macaroni
+3853: stir macaroni in pot
+3854: grate cheese into macaroni
+3855: stir macaroni in pot
+3856: add  seasoning powder in macaroni
+3857: stir macaroni in pot
+3858: cover macaroni pot with lid
+3859: regulate cooking gas heat
+3860: dispose egg shell in trash bin
+3861: store cheese in fridge
+3862: add tomato puree to minced beef in pot 
+3863: stir tomato puree in pot 
+3864: add tomato puree to sauce in pot 
+3865: stir sauce in pot 
+3866: add seasoning to sauce in pot 
+3867: stir sauce in pot 
+3868: add salt to sauce in pot 
+3869: stir sauce in pot 
+3870: cover pot with lid 
+3871: Turn pasta on the gas
+3872: Check the doneness of the gas
+3873: Regulate the heat temperature of the gas
+3874: Add boiled pasta to sauce
+3875: Stir pasta with sauce
+3876: Dish pasta in a plate
+3877: Dish pasta in a plate
+3878: Dish pasta in a plate
+3879: Dish pasta in a plate
+3880: Dish pasta in a plate
+3881: Dish pasta in a plate
+3882: Dish pasta in a plate
+3883: Dish pasta in a plate
+3884: Dispose remnants
+3885: Arrange kitchen countertop
+3886: Remove baked bread from the oven
+3887: Dish baked bread in the oven
+3888: Dispose squeezed lemon in the trash bin.
+3889: Place cups on a table.
+3890: Get lemons from the refrigerator.
+3891: Cut lemons into halves.
+3892: Squeeze juice from lemon with a juice extractor.
+3893: Dispose squeezed lemon in the trash bin.
+3894: Squeeze juice from lemon with a juice extractor.
+3895: Dispose squeezed lemon in the trash bin.
+3896: Squeeze juice from lemon with a juice extractor.
+3897: Add sugar to the cups of lemon juice.
+3898: Add syrup to the cup of lemon juice.
+3899: add tea bag to cup.
+3900: Add hot water to cup.
+3901: Add baking soda.
+3902: Stir flour with spoon.
+3903: Add baking powder.
+3904: Stir flour with spoon.
+3905: remove scale from cupboard.
+3906: Add cheese to scale.
+3907: Knead dough with spoon.
+3908: add tea bag to cup.
+3909: Add hot water to cup.
+3910: add baking soda
+3911: Stir flour with spoon.
+3912: Add baking powder.
+3913: Stir flour with spoon.
+3914: drop eggs on table.
+3915: rinse jug.
+3916: crack eggs into a bowl.
+3917: check recipe book.
+3918: add milk to the egg
+3919: beat eggs.
+3920: remove scale from cupboard.
+3921: Add cheese to scale.
+3922: pours a blended coconut into a plate
+3923: pours grated coconut into the blender
+3924: Adds blended crayfish to the coconut in the blender
+3925: Adds chilli pepper to the coconut in the blender
+3926: Blends the coconut in the blender
+3927: Adds water to the coconut in the blender
+3928: Blends the coconut in the blender
+3929: Picks a shredder from the kitchen cabinet
+3930: Shreds the coconut with a shredder
+3931: drops a bowl of water on the table
+3932: Opens a flour container
+3933: Pours flour into a cup
+3934: Closes the flour container
+3935: Adds nutmeg to the flour mixture
+3936: Adds salt to the flour mixture
+3937: Adds milk to the flour mixture
+3938: stirs the mixture with hands
+3939: Adds water to mixture
+3940: stirs the mixture with hands
+3941: Adds water to mixture
+3942: stirs the mixture with hands
+3943: Adds water to mixture
+3944: stirs the mixture with hands
+3945: Adds milk to the flour mixture
+3946: stirs the mixture with hands
+3947: Adds the shredded coconut to the mixture
+3948: stirs the mixture with hands
+3949: Pours flour into the mixture
+3950: stirs the mixture with hands
+3951: Covers the mixture with a tray
+3952: picks some container from the kitchen cabinet
+3953: Adds seasoning to the pan
+3954: Adds seasoning to the pan
+3955: Adds chilli pepper to the pan
+3956: turns on the stovetop
+3957: mixes the ingredients together in the pan
+3958: cleans the surface with a napkin
+3959: Pours a puffed rice into the pan
+3960: mixes the ingredients together in the pan
+3961: Adds the grated coconut to the pan
+3962: mixes the ingredients together in the pan
+3963: adjusts the heat on the stovetop
+3964: Adds water to the puffed rice
+3965: Turns on the stove top
+3966: peels a garlic with hands
+3967: Rinses the garlic
+3968: disposes the outer skin of the garlic
+3969: plucks the vegetable
+3970: dispose the stalk of the vegetable
+3971: Scrapes the flour in the dough mixer with a knife
+3972: rinses the spoon
+3973: mixes the ingredients together in the pan
+3974: Covers the pot
+3975: pours the garlic paste into a plate
+3976: blends the garlic with a blender
+3977: Pours the garlic paste into pan
+3978: turn on the stove top
+3979: mixes the ingredients together in the pan
+3980: mixes the ingredients together in the pan
+3981: turn on the gas cooker
+3982: Boils water in a pot
+3983: Stirs the mixture with his hands
+3984: Adds water to the mixture
+3985: Stirs the mixture with his hands
+3986: Places dough into the pot
+3987: Stirs the mixture with his hands
+3988: covers the pan
+3989: Places dough into the pot
+3990: Covers the pot
+3991: Cleans the kitchen surface with a napkin
+3992: washes the knife
+3993: places the pot of puffed rice on the gas cooker
+3994: turn on the gas cooker
+3995: Adds water from the puffed rice to the blender
+3996: adds the grated coconut to the puffed rice
+3997: Adds the water from the blender to the coconut plate
+3998: Adds water from the coconut plate to the pot of puffed rice
+3999: rinses the knife in the sink

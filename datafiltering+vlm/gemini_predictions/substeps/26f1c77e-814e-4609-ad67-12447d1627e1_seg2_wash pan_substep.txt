@@ -1,0 +1,12 @@
+wash pan
+discard water
+dry pan
+open lid
+turn_on stove
+place pan
+add sausages
+turn_over sausages
+chop sausages
+cut sausages
+place pan
+heat pan

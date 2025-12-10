@@ -1,0 +1,5 @@
+get pan
+fill pan
+put pan
+turn_on hob
+add salt

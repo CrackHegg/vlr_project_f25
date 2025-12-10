@@ -1,0 +1,6 @@
+get plate
+wash plate
+place pan
+turn_on stove
+add oil
+heat pan

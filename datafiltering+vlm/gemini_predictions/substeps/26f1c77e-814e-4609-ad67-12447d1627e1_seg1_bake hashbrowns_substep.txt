@@ -1,0 +1,5 @@
+take_out baked beans
+open bag
+take out baked beans
+put baked beans on tray
+put tray in oven

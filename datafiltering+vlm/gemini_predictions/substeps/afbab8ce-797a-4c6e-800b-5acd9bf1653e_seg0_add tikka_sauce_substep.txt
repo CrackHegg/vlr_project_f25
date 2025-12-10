@@ -1,0 +1,14 @@
+open jar
+pour sauce
+close jar
+open jar
+pour sauce
+place jar
+place lid
+close jar
+open jar
+pour sauce
+place jar
+place lid
+pour sauce
+close jar

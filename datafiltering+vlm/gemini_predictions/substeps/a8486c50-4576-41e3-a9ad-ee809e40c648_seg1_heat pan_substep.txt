@@ -1,0 +1,4 @@
+pour oil
+turn_on stove
+heat pan
+pour oil into pan

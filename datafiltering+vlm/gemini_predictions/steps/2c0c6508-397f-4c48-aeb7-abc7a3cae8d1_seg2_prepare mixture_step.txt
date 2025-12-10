@@ -1,0 +1,2 @@
+scoop avocado
+prepare mixture

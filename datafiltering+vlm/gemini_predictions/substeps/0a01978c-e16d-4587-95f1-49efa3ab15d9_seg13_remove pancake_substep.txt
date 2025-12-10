@@ -1,0 +1,4 @@
+remove food
+transfer food
+place fork
+place spoon

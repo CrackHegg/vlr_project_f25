@@ -1,0 +1,5 @@
+wash pot lid
+turn_off water
+set pot lid
+get towel
+dry pot lid

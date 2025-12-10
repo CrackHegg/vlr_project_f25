@@ -1,0 +1,15 @@
+set pan
+get bhindi
+set bhindi
+get bread
+set bread
+get quorn
+set quorn
+open cabinet
+close cabinet
+open cabinet
+close cabinet
+open cabinet
+get sauce
+place sauce
+close cabinet

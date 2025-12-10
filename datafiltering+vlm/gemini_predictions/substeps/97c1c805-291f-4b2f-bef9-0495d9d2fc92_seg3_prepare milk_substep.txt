@@ -1,0 +1,4 @@
+mix cream
+cut chocolate
+add chocolate to cream
+stir cream

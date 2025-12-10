@@ -1,0 +1,7 @@
+open bag
+scoop out flour
+put flour in bowl
+scoop out flour
+put flour in bowl
+scoop out flour
+put flour in bowl

@@ -1,0 +1,7 @@
+scoop_out potatoes
+transfer potatoes
+add herbs
+spread herbs
+scoop_out potatoes
+transfer potatoes
+add herbs
